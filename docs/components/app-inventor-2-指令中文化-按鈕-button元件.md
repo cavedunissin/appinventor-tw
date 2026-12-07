@@ -24,9 +24,9 @@ Button.Image：取得 Button  的 底圖。
 
 Set Button.Image：設定 Button  的底圖。
 
-!
+![](/images/6d63f279ccdf512c.png)
 
-!
+![](/images/528df17f3a7283bf.png)
 
 Enabled
 
@@ -44,9 +44,9 @@ Button.Text：取得 Button  的文字內容。
 
 Set Button.Text：設定 Button  的文字內容。
 
-!
+![](/images/33cc84d40ac9daac.png)
 
-!
+![](/images/7fba86ea2efbb1b5.png)
 
 FontBold
 
@@ -84,7 +84,7 @@ Set Button.TextColor：設定 Button  的文字顏色。
 
 Button.Text Color：取得 Button  現在的文字顏色。
 
-!
+![](/images/1196e9987646da57.png)
 
 事件 
 
@@ -92,9 +92,9 @@ Click() 
 
 When Button.Click：當使用者點擊並放開按鈕時，執行 do 區塊中的指令。
 
-!
+![](/images/0286ff5cb70cb347.png)
 
-!
+![](/images/72359b4fb20a87e1.png)
 
 GotFocus() 
 
@@ -108,12 +108,12 @@ Button.Width：取得按鈕現在寬度(integer)
 
 Set Button.Width：設定按鈕寬度 
 
-!
+![](/images/1a42e0ba5021cdec.png)
 
 LostFocus() 
 
 當指頭移出按鈕，代表不能點選本按鈕時呼叫本事件。
 
-!
+![](/images/d7b4d92efed09833.png)
 
-!
+![](/images/5175203ee1af5621.png)

@@ -14,7 +14,7 @@ title: "Linkit 7697 - WiFi LED控制"
 
 完成如下圖
 
-!
+![](/images/79bde1616fc1f702.png)
 
 ### App Inventor
 
@@ -31,11 +31,11 @@ title: "Linkit 7697 - WiFi LED控制"
 
 完成後如下圖：
 
-!
+![](/images/25b0cb5de32cc72c.png)
 
-!
+![](/images/b2cc46349f349b54.png)
 
-!
+![](/images/63441584ae849ed0.png)
 
 #### Blocks
 
@@ -51,7 +51,7 @@ STEP2   副程式用於設定URL與顯示訊息
 
 在sendData副程式中，我們會把送進來的參數分別用於7697的網址(組合結果：http://192.168.1.73/R，不同字元對應不同動作)與要顯示的訊息。最後再呼叫Web.Get來呼叫LinkIt 7697所產生的網址即可。
 
-!
+![](/images/b8fc69c0b301eebe.png)
 
 STEP3   各顏色燈光按鈕
 
@@ -65,7 +65,7 @@ STEP3   各顏色燈光按鈕
   - Button_W(白燈)：white 與 /R
   - Button_off(紅燈)：Red 與 /o   (小寫的o~)
 
-!
+![](/images/6f766957271904d4.png)
 
 ### LinkIt 7697Wifi範例：
 
@@ -135,21 +135,21 @@ void led(int R, int G, int B) {
 
   請先確認7697端程式已經執行，並開啟Serial Monitor來看7697的IP為何。將App Inventor中的ip變數值改好之後執行(由於本範例並非使用藍牙，所以模擬器也可執行)。
 
-!
+![](/images/2aff798ea23583bf.png)
 
 008
 
   確認好IP之後，先開啟瀏覽器，您所使用的裝置需與7697位於同一個網段之下才行喔，如以下的192.168.1.73。
 
-!
+![](/images/fb0508eec1d9b919.png)
 
 007
 
 開啟app吧，設定IP成功畫面如下圖左，點選各個按鈕可以看到畫面右上角的label會顯示對應的訊息，您的RGB LED順利亮起來了嗎？
 
-!
+![](/images/8fabc30337936263.png)
 
-!
+![](/images/3f18376d3b5f6048.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1g7M7twMc2VHtOI2c6WVu43mLpeEu0Hoj)

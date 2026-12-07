@@ -42,7 +42,7 @@ Texting.Message : 取得欲發送的簡訊內容。
 
 set Texting.Message : 設定欲發送的簡訊內容。
 
-!
+![](/images/db1627d5cf89b6e4.png)
 
 ReceivingEnabled
 
@@ -52,7 +52,7 @@ Texting.ReceivingEnabled：取得接收簡訊功能現在是否可使用(boolean
 
 Set Texting.ReceivingEnabled：設定接收簡訊功能為可/不可使用
 
-!
+![](/images/fa2768a077bbeb30.png)
 
 事件
 
@@ -60,9 +60,9 @@ MessageReceived(Text number, Text message Text)
 
 when Texting.MessageReceived : 收到簡訊時呼叫本事件，參數 number 代表寄件人電話號碼，messageText 代表簡訊內容。
 
-!
+![](/images/d63f31b61e10ad24.png)
 
-!
+![](/images/fb672c6308fccc9e.png)
 
 PhoneNumber 
 
@@ -78,6 +78,6 @@ SendMessage
 
 Texting.SendMessage : 向 PhoneNumber 屬性中所指定的電話號碼發送一封簡訊，簡訊內容是在 Message 屬性中設定。
 
-!
+![](/images/22fd695b5987f2f2.png)
 
-!
+![](/images/94a6152b8be2179e.png)

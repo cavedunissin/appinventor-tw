@@ -12,8 +12,8 @@ title: "如何使用App Inventor存取mindsensors設備"
 
 Ls是指 Low Speed, 也就是I2C介面的低速數位通訊介面標準. 只要接在NXT機器人上且符合I2C規格的裝置都可以透過 LsRead/LsWrite 來進行讀寫. 至於每次存取的資料長度就要參照詳細的產品規格. (這一定會寫得很清楚, 但不是件太容易的事情).
 
-!
+![](/images/f870baf748a12def.jpg)
 
 現在MindSensor已經將其產品的App Inventor 函式庫都寫好了, 還等什麼？ 快打開電源來玩玩看吧!
 
-!
+![](/images/1bc4fd9796cffc27.jpg)

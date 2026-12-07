@@ -22,9 +22,9 @@ TakePicture
 
 Camera.TakePicture : 啟動 Android 裝置上的相機並進行拍照。
 
-!
+![](/images/38fd3ea856e3155b.png)
 
-!
+![](/images/779a38408303d2f2.png)
 
 事件
 
@@ -32,4 +32,4 @@ AfterPicture
 
 WhenCamera.AfterPicture : 拍照完成後呼叫本事件，image 這個字串參數代表剛剛所拍照片儲存於 Android 裝置中的位置，可用來呼叫這張照片。
 
-!
+![](/images/78d85dd007f9a10c.png)

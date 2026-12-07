@@ -28,27 +28,27 @@ Pitch
 
 OrientationSensor.Pitch：回傳裝置的俯仰角。
 
-!
+![](/images/572cebebc49a3228.png)
 
 Roll
 
 OrientationSensor.Roll：回傳裝置的滾翻角。
 
-!
+![](/images/5ecb8abfbbc4d597.png)
 
 Magnitude
 
 OrientationSensor.Magnitude：回傳一個介於 0 到 1 之間的小數來代表目前裝置的傾斜程度，您可以想像一個小球在裝置上的滾動速度來表示這個數值的變化情況。
 
-!
+![](/images/b3832975cd9bf834.png)
 
 Angle
 
 OrientationSensor.Angle：回傳一個角度值代表目前裝置的傾斜角，也就是說如果我們在裝置上放一個小球，Angle 可以告訴我們球該往那邊滾動。
 
-!
+![](/images/3915e3e2ec1a3ab4.png)
 
-!
+![](/images/d2ea41510867588a.png)
 
 Enable
 
@@ -64,12 +64,12 @@ OrientationChanged（number azimuth, number pitch, number roll）
 
 when OrientationSensor.OrientationChanged : 姿態改變時呼叫本事件。
 
-!
+![](/images/98a356256e4cb298.png)
 
-!
+![](/images/fc0d2c18c12ca060.png)
 
 Azimuth
 
 OrientationSensor.Azimuth：回傳裝置的方位角。
 
-!
+![](/images/1c3fc78636756f88.png)

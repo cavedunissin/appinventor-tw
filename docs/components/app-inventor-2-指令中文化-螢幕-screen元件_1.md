@@ -30,7 +30,7 @@ BackgroundImage
 
 例如：點選Scrollable，那麼它所代表的就是螢幕是否能捲動，是一個True或False的布林(Boolean)值。
 
-!
+![](/images/f274a704f4a27a7a.png)
 
 設定Screen1的各種屬性 
 
@@ -40,9 +40,9 @@ CloseScreenAnimation
 
 設定關閉螢幕的動畫，分別有六種：Default(預設)、Fade(淡出)、Zoom (縮放)、SlideHorizontal(水平滑出)、SlideVertical(垂直滑出)、None(無動畫)。
 
-!
+![](/images/607ac833f6d63d34.png)
 
-!
+![](/images/7f494dd9f19a0e39.png)
 
 事件(Events) 
 
@@ -62,9 +62,9 @@ ScreenOrientation
 
 設定螢幕的方向，分別有五種：Unspecified(未指定)、Portrait(垂直)、Landscape(水平)、Sensor(感應器感測)、User(使用者自訂)。 
 
-!
+![](/images/231298017975b760.png)
 
-!
+![](/images/29d0593c1d3fbc86.png)
 
 ErrorOccurred(Component component, text functionNmae,number errorNumber, text message)
 
@@ -104,22 +104,22 @@ Width / Height
 
 螢幕的寬度 / 高度。
 
-!
+![](/images/d07db9c4462b216a.png)
 
 Initialize()
 
 當螢幕初始化時，便執行do區塊內的動作，可運用在一些前置性的操作上。
 
-!
+![](/images/150dad506b7baa69.png)
 
 OtherScreenClosed(text otherScreenName, any result)
 
 當其他螢幕被關閉並且控制權回到這個螢幕時，便執行do區塊內的動作。
 
-!
+![](/images/9aab91300cabbbaf.png)
 
 ScreenOrientationChanged()
 
 當螢幕的方向改變時，便執行do區塊內的動作。
 
-!
+![](/images/a091f35cdf05f994.png)

@@ -30,7 +30,7 @@ Image1.Height  : 取得Image現在高度(integer)
 
 Set Image1.Height : 設定Image高度
 
-!
+![](/images/fbdd78ccb644b5a1.png)
 
 Width 
 
@@ -40,9 +40,9 @@ Image1.Width : 取得Image現在寬度(integer)
 
 Set Image1.Width : 設定Image寬度
 
-!
+![](/images/64963ed4d15a4b6a.png)
 
-!
+![](/images/114abf99a58584da.png)
 
 Visible
 
@@ -52,4 +52,4 @@ Image1.Visible ：取得 Image 現在是否可被看見(boolean)
 
 Set Image1.Visible：設定 Image 為可/不可被看見
 
-!
+![](/images/f7e959e8bfc9022f.png)

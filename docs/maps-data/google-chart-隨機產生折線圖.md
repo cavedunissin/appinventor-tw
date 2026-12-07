@@ -12,11 +12,11 @@ title: "Google Chart 隨機產生折線圖"
 
 2. 點選 [隨機顯示圖表] 按鈕，就會送出指令給 Google Chart API 並取回圖表囉！
 
-!
+![](/images/18d7a03d5f41f85a.png)
 
-!
+![](/images/72fe5af094b0f0f5.png)
 
-!
+![](/images/39a0f10fdbd0daf2.png)
 
 請注意本範例尚未根據隨機資料筆數這件事進行調整，意即如果要調整資料筆數的話就要重新啟動程式，否則會發生資料筆數不同而取不到資料的當機狀況，期待您可以完成這個功能與我們分享，我們會準備神秘小禮物給您！
 
@@ -30,7 +30,7 @@ firstGen 布林變數，用來判斷是否為第一次產生資料，請看2.說
 
 data 文字變數，用來指定 Google Chart API 的 chd欄位內容，本範例重點在此，請看 3. 說明。
 
-!
+![](/images/e739361b31a86da2.png)
 
 2. [初始化資料] 按鈕
 
@@ -38,7 +38,7 @@ data 文字變數，用來指定 Google Chart API 的 chd欄位內容，本範�
 
 如果不做這個區分的話，每次初始化資料都是重新加入一串資料，整個 List 就會愈來愈長啦！請特別注意。
 
-!
+![](/images/3742cb5ba9011e68.png)
 
 3. [隨機顯示圖表] 按鈕
 
@@ -54,7 +54,7 @@ data 文字變數，用來指定 Google Chart API 的 chd欄位內容，本範�
 
 最後再呼叫 WebViewer 元件來載入這個 url 就好了，完工啦！
 
-!
+![](/images/cb386f378b722be1.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1-Ah477kzv6OrhQVp8I3JQ7UZbQBiMFOx)

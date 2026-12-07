@@ -26,9 +26,9 @@ Slider.ThumbPosition：取得拖動條的初始位置。
 
 Set Slider.ThumbPosition：設定拖動條的初始位置。
 
-!
+![](/images/efc62d2f6377da5d.png)
 
-!
+![](/images/c545e30e6e204151.png)
 
 Visible 
 
@@ -46,9 +46,9 @@ Slider.ColorRight：取得拖動條右邊的顏色。
 
 Set Slider.ColorRight：設定拖動條右邊的顏色。
 
-!
+![](/images/6b8c3815e7890ff1.png)
 
-!
+![](/images/67e881298cacb69a.png)
 
 Width
 
@@ -68,7 +68,7 @@ Slider.MaxValue：取得拖動條的最大值。
 
 Set Slider.MaxValue：設定拖動條的最大值。
 
-!
+![](/images/47203e2456f683b2.png)
 
 事件
 
@@ -76,9 +76,9 @@ PositionChanged(number thumbPosition)
 
 when Slider.PositionChanged : 當拖動條的值發生變化則觸發此事件
 
-!
+![](/images/5ef3241ce3f32177.png)
 
-!
+![](/images/95c742e6cec52d8f.png)
 
 MinValue
 
@@ -90,4 +90,4 @@ Slider.MinValue：取得拖動條的最小值。
 
 Set Slider.MinValue：設定拖動條的最小值。
 
-!
+![](/images/1ffb4a9b4fd7adf7.png)

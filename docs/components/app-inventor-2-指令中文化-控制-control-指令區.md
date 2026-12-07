@@ -10,11 +10,11 @@ if 、if/else與if / else if…
 
 請不要忽視左上角那個藍色小方塊，神奇的地方在這裡，它整合了if/else與if / else if…等功能。請如下圖操作即可自行製作各種判斷結構。
 
-!
+![](/images/410c0b027f226ed5.png)
 
-!
+![](/images/3348a10c06aa5a33.png)
 
-!
+![](/images/c09404d698dc247f.png)
 
 for each (number)
 

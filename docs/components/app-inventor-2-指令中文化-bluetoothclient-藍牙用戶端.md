@@ -20,15 +20,15 @@ Disconnect
 
 BluetoothClient.Disconnect：中斷藍牙連線。
 
-!
+![](/images/50bab6b8dfd5df81.png)
 
 IsDevicePaired(text address)
 
 BluetoothClient.IsDevicePaired：檢查指定位址的藍牙裝置是否已配對。
 
-!
+![](/images/2a13b145da967842.png)
 
-!
+![](/images/e1ec933483360949.png)
 
 ReceiveSigned1ByteNumber
 
@@ -40,9 +40,9 @@ AddressesAndNames
 
 BluetoothClient.AddressesAndNames : 取得已配對藍牙裝置的名稱 / 位址清單。
 
-!
+![](/images/dece822c01d2fa3d.png)
 
-!
+![](/images/919d3a4934537dbe.png)
 
 ReceiveSigned2ByteNumber()
 
@@ -54,15 +54,15 @@ Available
 
 BluetoothClient.Available : 取得當下的Android裝置上是否可使用藍牙。
 
-!
+![](/images/bfa5a8d3828f4407.png)
 
 ReceiveSigned4ByteNumber()
 
 BluetoothClient.ReceiveSigned4ByteNumber：從所連接的藍牙裝置接收4 位元組長度的有號數。
 
-!
+![](/images/74721060ed32e3f2.png)
 
-!
+![](/images/cfa37ea4b0658926.png)
 
 CharacterEncoding 
 
@@ -76,9 +76,9 @@ ReceiveSignedBytes(number numberOfBytes)
 
 BluetoothClient.ReceiveSignedBytes：從所連接的藍牙裝置接收多個有號位元組值。如果numberOfBytes小於 0，將持續讀取直到收到一個界定字元為止。
 
-!
+![](/images/43a5ddf1a83c5567.png)
 
-!
+![](/images/0015b65e74b72f24.png)
 
 DelimiterByte 
 
@@ -94,9 +94,9 @@ BluetoothClient.ReceiveText：從所連接的藍牙裝置接收一個字串。�
 
 從所連接的藍牙裝置接收一個字串。如果 numberOfBytes 小於 0，將持續讀取直到收到一個delimiter byte value為止。
 
-!
+![](/images/237d90ebcccdb5d5.png)
 
-!
+![](/images/8629655a179e7c8e.png)
 
 ReceiveUnsigned1ByteNumber()
 
@@ -108,9 +108,9 @@ Enabled
 
 BluetoothClient.Enabled：取得藍牙用戶端現在是否可使用(boolean)
 
-!
+![](/images/6fe15ffaf9d49fdf.png)
 
-!
+![](/images/98ad57d4cae768a3.png)
 
 ReceiveUnsigned2ByteNumber()
 
@@ -124,15 +124,15 @@ BluetoothClient.HighByteFirst：取得高位元組資料優先的排序方式。
 
 Set BluetoothClient.HighByteFirst：設定高位元組資料優先的排序方式。 
 
-!
+![](/images/e7fe08e177e84231.png)
 
 ReceiveUnsigned4ByteNumber()
 
 BluetoothClient.ReceiveUnsigned4ByteNumber：從所連接的藍牙裝置接收4位元組長度的無號數。
 
-!
+![](/images/17ee5de3023966b4.png)
 
-!
+![](/images/3989bd8d8522691d.png)
 
 IsConnected
 
@@ -144,9 +144,9 @@ ReceiveUnsignedBytes(number numberOfBytes)
 
 BluetoothClient.ReceiveUnsignedBytes：從所連接的藍牙裝置接收多個無號位元組值。如果numberOfBytes小於 0，將持續讀取直到收到一個界定字元為止。
 
-!
+![](/images/de65f2f6bf66f8e1.png)
 
-!
+![](/images/120fe7ca75dd5d90.png)
 
 Send1ByteNumber(text number) 
 
@@ -158,15 +158,15 @@ BytesAvailableToReceive
 
 BluetoothClient.BytesAvailableToReceive：回傳在不塞車情況下的可接收位元組數（估計值）。
 
-!
+![](/images/b155c37373097301.png)
 
 Send2ByteNumber(text number) 
 
 BluetoothClient.Send2ByteNumber : 對已連接的藍牙裝置發送2位元組長度的數字。
 
-!
+![](/images/b5ceed21c9242f7a.png)
 
-!
+![](/images/05a37eb4ab03a842.png)
 
 Connect(text address) 
 
@@ -178,9 +178,9 @@ Send4ByteNumber(text number)
 
 BluetoothClient.Send4ByteNumber : 對已連接的藍牙裝置發送4位元組長度的數字。
 
-!
+![](/images/692fab21dfdd523e.png)
 
-!
+![](/images/8339474570b631c4.png)
 
 SendBytes(list list) 
 
@@ -194,12 +194,12 @@ BluetoothClient.ConnectWithUUID：和指定位址及UUID（Universally Unique Id
 
 樂高NXT 機器人的UUID 皆為00001101-0000-1000-8000-00805F9B34FB。
 
-!
+![](/images/1a995058ba346459.png)
 
 SendText(text text) 
 
 BluetoothClient.SendText : 對已連接的藍牙裝置發送字串。
 
-!
+![](/images/af6db1ab23529c40.png)
 
-!
+![](/images/7b1f90cf33d5630c.png)

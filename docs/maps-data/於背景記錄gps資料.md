@@ -24,17 +24,17 @@ Designer
 
 1. 按下Start_Button按鈕啟動Task1任務，Task1從startValue取得傳入參數，用來設定Clock1.TimerInterval屬性，同時也將TimerEnabled、TimerAlwaysFires都設定為True，開始定期啟動。
 
-!
+![](/images/ef2bcf93e8d03a38.png)
 
 2. 每次Clock1啟動，就會將目前時間，連同"MsgName”標題一併打包起來，送給Screen程式
 
-!
+![](/images/b3210847dfd032b1.png)
 
-!
+![](/images/fed2ce5276be7f6d.png)
 
 3. Task1區域完整程式如下
 
-!
+![](/images/0a38947698f0a54e.png)
 
 新增一個task命名為Task1
 
@@ -44,9 +44,9 @@ Designer
 
 若按下 [2.Stop] 就會中止service
 
-!
+![](/images/2a66f084255e8813.png)
 
-!
+![](/images/65da4f7a2c057350.png)
 
 放置不可視元件Clock、ApplicationMessenger，並且命名為Task_ApplicationMessenger
 
@@ -60,9 +60,9 @@ Designer
 
 程式碼加入如下圖紅框內程式，就是把時間加上LocationSensor1的緯度與經度資料，整理成字串，傳送給Screen1程式顯示
 
-!
+![](/images/0b9edc06322e4ad8.png)
 
-!
+![](/images/31b86954b570f70d.png)
 
 Blocks
 
@@ -74,13 +74,13 @@ Blocks
 
 2.按下Start_Button按鈕，就啟動Task1這個任務，並且把Interval_TextBox1.Text的參數傳給Task1。接著在Label1顯示訊息 "Service Start….”
 
-!
+![](/images/b28804764c316d45.png)
 
 執行後畫面如下，有了經緯度資料了
 
-!
+![](/images/51a85a62e756986e.png)
 
-!
+![](/images/b394dd97c95fb886.png)
 
 3.按下Stop_Button，就停止Task1任務，同時在Label1顯示訊息 "Service Stop”
 
@@ -88,9 +88,9 @@ Blocks
 
 5. Screen區域完整的程式如下
 
-!
+![](/images/8893f22871836eb8.png)
 
-!
+![](/images/a9d851a586deb73c.png)
 
 寫入手機的 txt 檔
 
@@ -106,14 +106,14 @@ Blocks
 
 3. 然後再把ldata的訊息存到根目錄下的檔案內 /gpsdata.txt
 
-!
+![](/images/710fc3870cc994c5.png)
 
-!
+![](/images/7998f6a217c250bf.png)
 
 Task1完整程式如下圖
 
-!
+![](/images/b083eb64bc12202b.png)
 
 啟動程式後，按下 [1.Start] 按鈕啟動服務，過一會兒，再到根目錄下找到 gpsdata.txt，打開檔案看到內容如下圖。 如果不要操作時，記得要按下 [2.Stop] 按鈕，不然Task1可是會一直運作，GPS是相當耗電的。
 
-!
+![](/images/0d1f8adb80effdfd.png)

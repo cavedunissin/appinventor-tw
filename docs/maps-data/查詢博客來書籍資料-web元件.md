@@ -10,9 +10,9 @@ title: "查詢博客來書籍資料 Web元件"
 
 一筆書籍的搜尋資料會從 &lt;div class="input_buy"&gt; 這個標籤開始，您可以看看一筆資料裡面有什麼東西。以下是 Web.GotText 事件內容，就是不停地分割再分割。直到找到對應的內容為止。例如書名會出現在第一個  title = 這個字串後面。出版日期與出版社則是跟在 mid_publish 這個字串後面，仔細找找就可以找到。本文的做法比較基礎，您可以改用 Web 元件的 HtmlTextDecode方法來試試看喔！
 
-!
+![](/images/bb35a562316d72e8.png)
 
-!
+![](/images/d4bce354cbbb184d.png)
 
 一筆博客來網路書店的搜尋語法會長這樣：
 
@@ -24,11 +24,11 @@ title: "查詢博客來書籍資料 Web元件"
 
 首先在按下 Button 時，把 TextBox 的內容塞進 Url 中，再用 Web 元件去取得網頁內容即可。(請注意在此變數名稱 json 只是初步使用，本範例並非為 json格式)。
 
-!
+![](/images/06ea66b3c9e695d3.png)
 
-!
+![](/images/99ba7379e8562395.png)
 
-!
+![](/images/b2530e9924c3c985.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/10aaN0xvcQ8kihtTg4swx7-WwPeT985Tq)

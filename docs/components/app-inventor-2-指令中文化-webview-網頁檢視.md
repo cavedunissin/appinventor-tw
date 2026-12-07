@@ -38,21 +38,21 @@ Visible
 
 本項需設為真，才能在螢幕上看到本元件。
 
-!
+![](/images/daaf90dbbb29f8e5.png)
 
 WebViewString
 
 取得 WebView 的字串，可透過 Javascript 在 WebView 中，以 window.AppInventor 物件來檢視。
 
-!
+![](/images/0258459f5611a7fb.png)
 
 Width
 
 元件寬度 （x軸像素）。
 
-!
+![](/images/f47c2d52730d5f2e.png)
 
-!
+![](/images/7a839c8557bd9c73.png)
 
 方法
 
@@ -64,9 +64,9 @@ CurrentUrl
 
 當下檢視頁面的 URL 。如果新頁面是藉由追蹤連結來檢視的話，本項目可能會和首頁 Home URL 不一樣。
 
-!
+![](/images/69e378b4ac1bf4f1.png)
 
-!
+![](/images/82994b9817d31be4.png)
 
 CanGoForward()
 
@@ -76,15 +76,15 @@ FollowLinks
 
 設定當在 WebViewer 中點擊連結時，是否要追蹤該連結。如果追蹤的話，您就能在 GoBack 與 GoForward 指令在瀏覽器歷史檢視清單中移動。
 
-!
+![](/images/3dd82bac278c208c.png)
 
-!
+![](/images/e2d1d0fb5d9dd68a.png)
 
 ClearLocations()
 
 清除已儲存的位置存取許可。
 
-!
+![](/images/ba00028c2f3fc047.png)
 
 Height
 
@@ -92,9 +92,9 @@ GoBack()
 
 回到歷史檢視清單中的上一個頁面。如果沒有的話則無動作。
 
-!
+![](/images/58aabc82f8062aed.png)
 
-!
+![](/images/1e1a4663b29250db.png)
 
 HomeUrl
 
@@ -104,9 +104,9 @@ GoForward()
 
 回到歷史檢視清單中的前一個頁面。如果沒有的話則無動作。
 
-!
+![](/images/66a98c4d009ad616.png)
 
-!
+![](/images/91c97e675858277c.png)
 
 GoHome()
 
@@ -116,9 +116,9 @@ PromptforPermission
 
 如果本項為 True，就會以快顯示窗詢問使用者是否要開放地理位置(geolocation) API 的權限。如果為 False，則視為權限已開放。
 
-!
+![](/images/32cd069e9054e459.png)
 
-!
+![](/images/498ca1161a922fd0.png)
 
 GoToUrl(text url)
 
@@ -128,4 +128,4 @@ UsesLocation (只能在 Designer 頁面中設定)
 
 設定是否可讓 app 有使用 Javascript geolocation API 的權限。本屬性只能在 Desinger 頁面中設定。
 
-!
+![](/images/2551a290d830f3f8.png)

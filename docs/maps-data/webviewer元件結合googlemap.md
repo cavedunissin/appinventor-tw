@@ -18,7 +18,7 @@ title: "WebViewer元件結合GoogleMap"
 
 將地圖在中正紀念堂(25.03091,121.50437)置中, 點擊小標籤之後就會顯示[Hello~]小視窗
 
-!
+![](/images/4a3bebe484147b04.jpg)
 
 下圖語法:[ http://maps.google.com/maps/api/staticmap?center=25.03091,121.50437&amp;zoom=18&amp;size=640x640&amp;sensor=false&amp;maptype=roadmap&amp;markers=color:blue%7Clabel:C%7C25.03091,121.50437](http://maps.google.com/maps/api/staticmap?center=25.03091,121.50437&zoom=18&size=640x640&sensor=false&maptype=roadmap&markers=color:blue%7Clabel:C%7C25.03091,121.50437)    (請注意 Google Static Map 已需要 API key 才能一定次數以下免費呼叫，請自行申請API key 即可)，例如：
 
@@ -38,7 +38,7 @@ maptype=roadmap : 地圖型態為街道圖, 您可以改為 roadmap, satellite(�
 
 markers=color:blue%7Clabel:C%7C25.03091,121.50437 : 在25.03091,121.50437處加入大頭針, 藍色, 標籤文字C.
 
-!
+![](/images/a6a0ff1578cef211.jpg)
 
 在一張圖中放入兩個大頭針
 
@@ -46,7 +46,7 @@ markers=color:blue%7Clabel:C%7C25.03091,121.50437 : 在25.03091,121.50437處加�
 
 &amp;markers=color:blue|label:S|25.03091,121.50437   --&gt;在25.03091,121.50437處放置一個藍色，標籤為S的大頭針。
 
-!
+![](/images/48467dd9551f0ddc.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1oxffUDlVKUFqn2y93HgxHxmmekjw5YON)

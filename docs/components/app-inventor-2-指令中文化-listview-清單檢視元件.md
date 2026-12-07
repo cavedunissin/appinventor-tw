@@ -22,15 +22,15 @@ SelectionIndex
 
 如果要將本項目設為小於1或是大於 ListView 項目數量的數值的話，SelectionIndex 會被設為0，且 Selection 會被設為一空白文字。
 
-!
+![](/images/4ebf6b45e319470f.png)
 
 ShowFilterBar
 
 設定 ShowFilterBar 是否可視。True 則可視，False 則隱藏。
 
-!
+![](/images/05ea3b1f1f00f94d.png)
 
-!
+![](/images/d06cd70cc21d14fc.png)
 
 ElementsFromString
 
@@ -40,15 +40,15 @@ Visible
 
 本項需設為真，才能在螢幕上看到本元件。
 
-!
+![](/images/445a67b04a3ba584.png)
 
-!
+![](/images/956c8ef30d9daf4e.png)
 
 Height
 
 元件高度（y軸像素）。
 
-!
+![](/images/00142b52806bc148.png)
 
 Width
 
@@ -58,9 +58,9 @@ Selection
 
 選擇清單元素。
 
-!
+![](/images/7f1f8afb00c7b5c1.png)
 
-!
+![](/images/73c5017ea6636583.png)
 
 事件
 
@@ -68,4 +68,4 @@ Selection
 
 #### 當使用者選取清單中某個元素之後，呼叫本事件。所選的元素內容就是 Selection 欄位。
 
-!
+![](/images/61385b7536470231.png)

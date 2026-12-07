@@ -6,7 +6,7 @@ title: "MIT App Inventor Hackathon 2020"
 
 [MIT App Inventor Hackathon 2020](https://hack2020.appinventor.mit.edu/)[
 
-!
+![](/images/c5aa14948ebe970b.png)
 
 ](http://appinventor.mit.edu/)
 

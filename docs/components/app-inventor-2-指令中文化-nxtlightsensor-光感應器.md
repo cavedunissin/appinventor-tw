@@ -36,9 +36,9 @@ NxtLightSensor.WithinRangeEventEnabled：取得當光值介於BottomOfRange 與T
 
 Set NxtLightSensor.WithinRangeEventEnabled：設定當光值介於BottomOfRange 與TopOfRange 之間時，是否呼叫WithinRange 事件。
 
-!
+![](/images/dc849a5f3d16fa7c.png)
 
-!
+![](/images/24cbf9fb7528b12a.png)
 
 AboveRangeEventEnabled
 
@@ -56,7 +56,7 @@ NxtLightSensor.BottomOfRange：取得BelowRange、WithinRange 和AboveRange 等�
 
 Set NxtLightSensor.BottomOfRange：設定BelowRange、WithinRange 和AboveRange 等事件的最小值。
 
-!
+![](/images/f2434baf227ae173.png)
 
 事件
 
@@ -64,9 +64,9 @@ BelowRange
 
 when NxtLightSensor.BelowRange : 光值已經低於指定範圍。
 
-!
+![](/images/11b973f4bb2f01c4.png)
 
-!
+![](/images/2b8166fce4115ab4.png)
 
 TopOfRange
 
@@ -80,15 +80,15 @@ WithinRange
 
 when NxtLightSensor.WithinRange : 光值介於指定範圍之間。
 
-!
+![](/images/503ba340ed52b7bc.png)
 
 AboveRange
 
 when NxtLightSensor.AboveRange : 光值已經高於指定範圍。
 
-!
+![](/images/9760ad0228c9ca2e.png)
 
-!
+![](/images/00b83ebe4a8e1de3.png)
 
 BelowRangeEventEnabled
 
@@ -104,6 +104,6 @@ GetLightLevel
 
 NxtLightSensor.GetLightLevel : 回傳光值強度，這是一個介於0 到1023 之間的整數，如果回傳-1 代表無法讀取光值。
 
-!
+![](/images/9ad3a4835a0db78f.png)
 
-!
+![](/images/8a564dc01782fef5.png)

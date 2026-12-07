@@ -30,13 +30,13 @@ Pause
 
 Sound.Pause : 暫停播放音效檔
 
-!
+![](/images/a78afd587e091318.png)
 
 Play
 
 Sound.Play : 開始播放音效檔。
 
-!
+![](/images/227d9c866a83b0db.png)
 
 Resume 
 
@@ -44,9 +44,9 @@ Resume
 
 Sound.Resume : 重新播放已暫停之音效檔。
 
-!
+![](/images/de554d729c3231f5.png)
 
-!
+![](/images/25656de35026f134.png)
 
 Stop 
 
@@ -60,12 +60,12 @@ Sound.Sourse : 取得 Sound 播放的時間長度
 
 Set Sound.Sourse : 設定 Sound 播放的時間長度
 
-!
+![](/images/2952a4930c850c06.png)
 
 Vibrate(number millisecs) 
 
 Sound.Vibrate : 使手機震動，需指定震動時間，單位為毫秒。
 
-!
+![](/images/ee12db5016aca6f6.png)
 
-!
+![](/images/6170ecbc06b077e2.png)

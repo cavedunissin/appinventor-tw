@@ -59,11 +59,11 @@ features:
 
 [
 
-!
+![](/images/10d0addd5c83efb9.jpg)
 
 ](https://www.robotkingdom.com.tw/product/mit-app-inventor-codi-bot/)[
 
-!
+![](/images/95e2c5a794c110fd.jpg)
 
 ](http://appinventor.mit.edu/explore/master-trainers.html#tseng)
 
@@ -75,20 +75,20 @@ CAVEDU 為[ MIT App Inventor](http://appinventor.mit.edu/explore/) 的正式教�
 
 [CAVEDU教育團隊](http://www.cavedu.com/) 2021[
 
-!
+![](/images/ace1384b0a3cd5ff.jpg)
 
 ](http://shop.robotkingdom.com.tw/books/android-app-inventor-703.html)[
 
-!
+![](/images/8a14ebe47d22e23e.jpg)
 
 ](https://www.tqcplus.org.tw/BookDetail.aspx?CODE=ybXE8pkaiG%20rFL2csyusaQ==)
 
 [
 
-!
+![](/images/ab5e56558374b3fe.png)
 
 ](http://www.cavedu.com/)[
 
-!
+![](/images/b4ed66a696db4da3.png)
 
 ](https://www.facebook.com/groups/181478879867472/)

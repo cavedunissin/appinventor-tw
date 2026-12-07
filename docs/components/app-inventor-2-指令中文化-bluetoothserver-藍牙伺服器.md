@@ -20,15 +20,15 @@ Disconnect
 
 BluetoothServer.Disconnect：中斷藍牙連線。
 
-!
+![](/images/a95fe6eca737aea5.png)
 
 ReceiveSigned1ByteNumber
 
 BluetoothServer.ReceiveSigned1ByteNumber：從所連接的藍牙裝置接收1位元組長度的有號數。
 
-!
+![](/images/1f65ce6e73b9c6c8.png)
 
-!
+![](/images/7e177ba36f617aaa.png)
 
 ReceiveSigned2ByteNumber
 
@@ -40,9 +40,9 @@ Available
 
 BluetoothServer.Available : 取得當下的Android裝置上是否可使用藍牙。
 
-!
+![](/images/1cb2d139424d354e.png)
 
-!
+![](/images/1abb054ed4c11818.png)
 
 ReceiveSigned4ByteNumber
 
@@ -56,15 +56,15 @@ BluetoothServer.CharacterEncoding：取得收發訊息時的字元編碼。
 
 Set BluetoothServer.CharacterEncoding：設定收發訊息時的字元編碼。
 
-!
+![](/images/8b394ce1c2844ed0.png)
 
 ReceiveSignedBytes(number numberOfBytes) 
 
 BluetoothServer.ReceiveSignedBytes：從所連接的藍牙裝置接收多個有號位元組值。如果numberOfBytes小於 0，將持續讀取直到收到一個界定字元為止。
 
-!
+![](/images/50a277ef42dd4eb5.png)
 
-!
+![](/images/dd5737e0a41ad33a.png)
 
 DelimiterByte
 
@@ -78,9 +78,9 @@ ReceiveText(number numberOfBytes)
 
 BluetoothServer.ReceiveText：從所連接的藍牙裝置接收一個字串。如果numberOfBytes小於 0，將持續讀取直到收到一個界定字元為止。
 
-!
+![](/images/e8fb093337faaa1b.png)
 
-!
+![](/images/a4f830eb79668ad8.png)
 
 ReceiveUnsigned1ByteNumber
 
@@ -92,15 +92,15 @@ Enabled 
 
 BluetoothServer.Enabled：取得藍牙用戶端現在是否可使用(boolean)
 
-!
+![](/images/f2c11162c7ff4599.png)
 
 ReceiveUnsigned2ByteNumber
 
 BluetoothServer.ReceiveUnsigned2ByteNumber：從所連接的藍牙裝置接收2 位元組長度的無號數。
 
-!
+![](/images/9b996b1d4cbcfa28.png)
 
-!
+![](/images/fb0c999c35570274.png)
 
 HighByteFirst
 
@@ -114,9 +114,9 @@ ReceiveUnsigned4ByteNumber
 
 BluetoothServer.ReceiveUnsigned4ByteNumber：從所連接的藍牙裝置接收4 位元組長度的無號數。
 
-!
+![](/images/68a014d79db6ddb5.png)
 
-!
+![](/images/7438548cbafaafa0.png)
 
 ReceiveUnsignedBytes(number numberOfBytes) 
 
@@ -128,9 +128,9 @@ IsAccepting
 
 BluetoothServer.IsAccepting：取得是否允許BluetoothClient的連線要求。
 
-!
+![](/images/fb112ecfd552c54f.png)
 
-!
+![](/images/3313c963bbc9d5d4.png)
 
 Send1ByteNumber(text number) 
 
@@ -142,9 +142,9 @@ IsConnected
 
 BluetoothServer.IsConnected：取得是否已建立藍牙連線。
 
-!
+![](/images/1062f11c226a7e69.png)
 
-!
+![](/images/818ed436e231aa37.png)
 
 Send2ByteNumber(text number) 
 
@@ -156,15 +156,15 @@ ConnectionAccepted
 
 when BluetoothServer.ConnectionAccepted : 當藍牙連線要求已被接受時呼叫本事件。
 
-!
+![](/images/15efe942b6a3923e.png)
 
 Send4ByteNumber(text number) 
 
 BluetoothServer.Send4ByteNumber：對已連接的藍牙裝置發送4位元組長度的數字。
 
-!
+![](/images/22c1b3b6f4f9f338.png)
 
-!
+![](/images/a0572ab0237291cc.png)
 
 方法
 
@@ -176,9 +176,9 @@ SendBytes(list list)
 
 BluetoothServer.SendBytes：對已連接的藍牙裝置發送位元組清單，即byte array。
 
-!
+![](/images/3ca31636c28a2247.png)
 
-!
+![](/images/6973aae3dc370e4e.png)
 
 SendText(text text) 
 
@@ -188,9 +188,9 @@ AcceptConnectionWithUUID(text serviceName, text uuid)
 
 BluetoothServer.AcceptConnectionWithUUID：接收由指定UUID 發起的連線要求。
 
-!
+![](/images/973e1be83578ab36.png)
 
-!
+![](/images/f7ad3db24156a86c.png)
 
 StopAccepting
 
@@ -200,6 +200,6 @@ BytesAvailableToReceive()
 
 BluetoothServer.BytesAvailableToReceive：回傳在不塞車情況下的可接收位元組數（估計值）。
 
-!
+![](/images/4857505f09fb7525.png)
 
-!
+![](/images/c269f4325db29633.png)

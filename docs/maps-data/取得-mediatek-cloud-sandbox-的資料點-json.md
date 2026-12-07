@@ -12,9 +12,9 @@ title: "取得 Mediatek Cloud Sandbox 的資料點 (JSON)"
 
 1. 點選[更新資料] 按鈕之後可以看到本次 request 所有資料，這還是 JSON text 尚未轉成 list 。
 
-!
+![](/images/a0bad242e5bd7e9c.png)
 
-!
+![](/images/0643f5f70729cb2c.png)
 
 這是我的 test device 設為public 之後的畫面，其中 DCT60FBv 就是 deviceID。連結：[http://mcs.mediatek.com/public/devices/DCT60FBv](http://mcs.mediatek.com/public/devices/DCT60FBv)
 
@@ -32,9 +32,9 @@ title: "取得 Mediatek Cloud Sandbox 的資料點 (JSON)"
 
 在點選 [檢視資料清單] 這個 listpicker 之前就已經把資料格式轉好了，可以看到如下結果：
 
-!
+![](/images/ecaba1c2e604c4a6.png)
 
-!
+![](/images/51842ad9b4b5386b.png)
 
 根據 MCS 的 API 說明，取得最新一筆資料點的語法如下，會直接回傳 JSON 的資料格式，如此一來就可以用 App Inventor 的 Web Component 搭配 JsonTextDecode  方法幫我們轉成陣列，這樣就方便多啦！
 
@@ -44,9 +44,9 @@ title: "取得 Mediatek Cloud Sandbox 的資料點 (JSON)"
 
 點選第三個元素之後就可以看到成功取得 longitude 這個 data channel 下的最新一筆資料點了，您也來試試看吧！
 
-!
+![](/images/8d3871f9481eeee5.png)
 
-!
+![](/images/c403009e7ef0a541.png)
 
 也可以加入 ?limit=x 來取得最新x筆資料：
 
@@ -54,7 +54,7 @@ title: "取得 Mediatek Cloud Sandbox 的資料點 (JSON)"
 
 如果用 jsoneditoronline.org 這類型的 JSON 檢視網站來看的話，您會對MCS 資料點的格式更清楚喔
 
-!
+![](/images/b40180cff337b891.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1sqI-em5JkqBDIy1H9bcJYPZghTu5JFsn)

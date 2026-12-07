@@ -20,7 +20,7 @@ Label（標籤）、HorizontalArrangement（水平排列）、Button（按鈕）
 
 4. User Interface 元件區新增一個Label（標籤），將元件名稱改為「Label_info」，在右側的Properties屬性欄中將FontSize欄位改為「20」，其餘不變，在依序新增以上所需的Label（標籤）。
 
-!
+![](/images/44972e84a3c1f083.png)
 
 5. User Interface 元件區新增一個Notifier（通知元件），Connectivity 元件區新增一個 ActivityStarter(啟動活動)，Sensors元件區新增一個LocationSensor(位置感應器)。
 
@@ -58,15 +58,15 @@ K. Built-In --&gt; Variables --&gt; set global loc to指令 --&gt; to欄位為C.
 
 L. Screen --&gt; LocationSensor1 --&gt; when LocationSensor1.LocationChanged事件，改變GPS定位紀錄為C.組合。
 
-!
+![](/images/6ac5171d47ad7351.png)
 
-!
+![](/images/893443fd793a5337.png)
 
-!
+![](/images/56fc60838b370cc0.png)
 
-!
+![](/images/b273f779597553ff.png)
 
-!
+![](/images/1242818f7f30fda6.png)
 
 手機模擬畫面展示：
 
@@ -74,21 +74,21 @@ L. Screen --&gt; LocationSensor1 --&gt; when LocationSensor1.LocationChanged事�
 
 2. 點選Blocks Editor右上方的 "Connect to Device..." ，接著點選"Emulator 5554" 或您的裝置將程式安裝到指定裝置. 安裝時電話圖樣會變成黃色並閃動。
 
-!
+![](/images/fae8fe6f386e4d23.jpg)
 
-!
+![](/images/89d54c8e6421633e.jpg)
 
 3. 請將模擬器解鎖（很容易忘記這一步）就可以看到程式了。
 
 4. 啟動程式後直接取得經緯度座標並顯示，點選「前往地圖」按鈕後先跳出確認視窗。
 
-!
+![](/images/a83d5617122ea94c.png)
 
-!
+![](/images/3d96b8c945ddd7ee.png)
 
 5. 順利啓動Google Map並定位到台北101。
 
-!
+![](/images/45f6add44e3c34e6.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1ZE4AXmyU2dRDGM-xL5LO1NZMGVqm5eEO)

@@ -90,12 +90,12 @@ lookup in pairs (請參閱右圖)
 
 如果清單中沒有這樣的一對，本指令會回傳 "notFound" 代表沒有找到。如果 pairs 並非一對對的清單，則本操作會產生錯誤。
 
-!
+![](/images/ed86576367430a6c.png)
 
-!
+![](/images/5a2e61555fe56da8.png)
 
-!
+![](/images/3a31f52f67bb6a09.png)
 
-!
+![](/images/1ea3aad04c8dc7c7.png)
 
-!
+![](/images/fdfcce888a48b63f.png)

@@ -6,7 +6,7 @@ title: "binaryclock 二進位時鐘"
 
 可愛的二進位時鐘
 
-!
+![](/images/94d406d38e559e18.png)
 
 來看看影片
 

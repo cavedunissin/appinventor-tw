@@ -12,7 +12,7 @@ title: "Micro:bit 事件"
 
   - BluetoothDevice – 連接至micro:bit 裝置之BluetoothLE元件。
 
-!
+![](/images/404289eb9ad591b9.png)
 
 ### 方法
 
@@ -28,21 +28,21 @@ title: "Micro:bit 事件"
 
       - temperature_period_value ([number](http://appinventor.mit.edu/explore/ai2/support/blocks/math.html#number)) — The new reporting period for the micro:bit's 溫度感測器.
 
-!
+![](/images/d67a3fbd8cc0db42.png)
 
-!
+![](/images/48ab99938e1678cf.png)
 
-!
+![](/images/fb868b45354023f1.png)
 
-!
+![](/images/6ffb9b371048116c.png)
 
-!
+![](/images/6b0d0e3e77ba6bf4.png)
 
-!
+![](/images/60312b3e57463c16.png)
 
-!
+![](/images/408f1bc3509f631d.png)
 
-!
+![](/images/8863fee2d197d90e.png)
 
 ### 事件
 
@@ -66,10 +66,10 @@ title: "Micro:bit 事件"
 
       - temperature_period_value ([number](http://appinventor.mit.edu/explore/ai2/support/blocks/math.html#number)) — The new reporting interval for the micro:bit's 溫度感測器。
 
-!
+![](/images/0c9b7ebacddc0f00.png)
 
-!
+![](/images/9382738f2fbc1004.png)
 
-!
+![](/images/842242c0702a6ab2.png)
 
-!
+![](/images/e70d3738b8c6f5dc.png)

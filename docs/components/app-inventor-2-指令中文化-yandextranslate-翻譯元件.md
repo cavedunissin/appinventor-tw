@@ -30,6 +30,6 @@ title: "App Inventor 2 指令中文化 YandexTranslate 翻譯元件"
 
 #### 請注意：Yandex.Translate 會試著去偵測來源語言 (您所要翻譯的語言)。您也可強制指定來源語言，舉例來說，es-ru 會指定西班牙語 (Spanish) 至俄語 (Russian ) 的翻譯。
 
-!
+![](/images/bb6aa360bd720822.png)
 
-!
+![](/images/2f5f19f1edf9e26c.png)

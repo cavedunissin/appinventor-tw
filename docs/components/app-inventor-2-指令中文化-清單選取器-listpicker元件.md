@@ -32,7 +32,7 @@ ListPicker1.Width  : 取得 ListPicker 現在寬度(integer)
 
 Set ListPicker1.Width : 設定 ListPicker 寬度
 
-!
+![](/images/9ecdc676dde61ad7.png)
 
 Text 
 
@@ -42,9 +42,9 @@ ListPicker1.Text ：取得 ListPicker 的文字內容。
 
 Set ListPicker1.Text ：設定 ListPicker 的文字內容。
 
-!
+![](/images/3c3634b53f8baf5e.png)
 
-!
+![](/images/7c7092fcf3c34ad4.png)
 
 TextAlignment 
 
@@ -62,9 +62,9 @@ ElementsFromString
 
 Set ListPicker1.ElementsFromString : 將清單內容指定為ListPicker元件的項目。
 
-!
+![](/images/0a01f9faf24d4d0a.png)
 
-!
+![](/images/9ab654cb7494f9c6.png)
 
 Enabled
 
@@ -82,9 +82,9 @@ ListPicker1.Visible ： 取得ListPicker 現在是否可被看見(boolean)
 
 Set ListPicker1.Visible ： 設定 ListPicker 為可/不可被看見
 
-!
+![](/images/bd26fcca381802ea.png)
 
-!
+![](/images/29707a8d23fd0e0d.png)
 
 BackgroundColor
 
@@ -100,9 +100,9 @@ AfterPicking
 
 When ListPicker1.AfterPicking : 使用者點選ListPicker中某項目完成後呼叫本事件。
 
-!
+![](/images/5952aee248faba3a.png)
 
-!
+![](/images/b09be014cd8aa6d7.png)
 
 FontBold
 
@@ -132,18 +132,18 @@ BeforePicking
 
 When ListPicker1.BeforePicking : 使用者點選ListPicker，但還沒點選某項目時呼叫本事件。
 
-!
+![](/images/c636bdfad24d31a4.png)
 
 GotFocus
 
 當指頭移到ListPicker之上，代表現在可以點選本元件時呼叫本事件。
 
-!
+![](/images/1d173befa2235260.png)
 
-!
+![](/images/ebd05124444b62f4.png)
 
 LostFocus
 
 當指頭移出ListPicker，代表不能點選本元件時呼叫本事件。
 
-!
+![](/images/e57e60a5a8fbd2b4.png)

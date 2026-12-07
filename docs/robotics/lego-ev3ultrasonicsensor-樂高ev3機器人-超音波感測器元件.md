@@ -14,19 +14,19 @@ SetCmUnit
 
 以公分來讀取距離
 
-!
+![](/images/42ed747658f01bcb.png)
 
 SetInchUnit
 
 以英吋來讀取距離
 
-!
+![](/images/d2dc496af249059a.png)
 
 AboveRangeEventEnable
 
 啟動或關閉超音波感測器的高於上限事件，true為啟動，false為關閉
 
-!
+![](/images/773891ffd01b1d4c.png)
 
 事件
 
@@ -38,9 +38,9 @@ BelowRangeEventEnable
 
 啟動或關閉超音波感測器的低於下限事件，true為啟動，false為關閉
 
-!
+![](/images/2660243348f46ca6.png)
 
-!
+![](/images/933278d3448edc49.png)
 
 BluetoothClient
 
@@ -50,9 +50,9 @@ BelowRange
 
 量測距離低於下限時，呼叫本事件
 
-!
+![](/images/0a0ddd61c5ea6a08.png)
 
-!
+![](/images/524b271157ae9c33.png)
 
 BottomOfRange
 
@@ -62,9 +62,9 @@ WithinRange
 
 量測距離落於上限與下限之間時，呼叫本事件
 
-!
+![](/images/78e7e5c3df34c1b5.png)
 
-!
+![](/images/ba14a122a90ff4ec.png)
 
 TopOfRange
 
@@ -76,18 +76,18 @@ GetDistance
 
 讀取現在的超音波感測器讀數，回傳值範圍介於0~254，預設單位為公分，也可改為英吋。(-1代表無法讀取感測器)
 
-!
+![](/images/2d3c9918e6518a7c.png)
 
 Unit
 
 設定距離量測單位，以字串指定為"cm"或"inch"
 
-!
+![](/images/6e58e8211397fc35.png)
 
-!
+![](/images/d090909e56140aa3.png)
 
 WithinRangeEventEnable
 
 啟動或關閉超音波感測器的低於下限事件，true為啟動，false為關閉
 
-!
+![](/images/66e528c9cbed89a5.png)

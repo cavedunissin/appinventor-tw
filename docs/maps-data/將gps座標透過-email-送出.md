@@ -20,9 +20,9 @@ title: "將GPS座標透過 email 送出"
 
 程式主畫面
 
-!
+![](/images/3ec59031aeea6818.png)
 
-!
+![](/images/bef4e5d279b64f7e.png)
 
 點選[寄信]按鈕之後會詢問您所要使用的郵件軟體，在此請選擇Gmail
 
@@ -36,19 +36,19 @@ body= --&gt;郵件內文
 
 在此使用 TextBox.Text，或者您可自行寫成固定值。
 
-!
+![](/images/86effaeaebe19c1e.png)
 
 可以看到相關的參數都填好了，快點發出求救信吧
 
-!
+![](/images/38341211c9bc3091.png)
 
-!
+![](/images/f7aab3cbfe500af1.png)
 
 按下按鈕或是甩動手機都會呼叫這個副程式。
 
-!
+![](/images/dae71e44c27454f5.png)
 
-!
+![](/images/68f5bfc49815b7c7.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1au9tV6VKBOxAjAbShkVObhFpvxUShqWi)

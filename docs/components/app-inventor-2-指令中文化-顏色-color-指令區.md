@@ -16,9 +16,9 @@ basic color blocks 基礎顏色方塊
 
 當您點擊方塊中央的顏色時，會有一個包含了 70 種顏色快顯視窗，供您自由選擇。點擊新顏色之後，原本的顏色就被換掉了。
 
-!
+![](/images/0d627bfc254b6d9b.png)
 
-!
+![](/images/9cec0cd165cbe62b.png)
 
 make color 產生顏色
 
@@ -44,13 +44,13 @@ color = color - top (16^8)
 
 您可以延伸閱讀 [[隨機改變顏色](http://www.appinventor.tw/randomcolor)] 這個範例。
 
-!
+![](/images/3ee2b4d6e5d28adf.png)
 
-!
+![](/images/6104a64037d48fba.png)
 
 如果覺得很麻煩的話，也可以直接使用 make color 指令直接指定 RGB 與透明度四個參數就可以了，效果是一樣的。
 
-!
+![](/images/d15a8a41e330ffef.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1tzr2JbNGYPpddIPTQhc6H-6IaIo-l6yT)

@@ -6,7 +6,7 @@ title: "[App Inventor IoT ] Lesson 2: Arduino 101 LED fading (PWM)"
 
 The second article of operating App Inventor of BLE with Arduino 101 is here! This series of articles describe how to use App Inventor of BLE (Bluetooth Low Energy) to interact with the Arduino 101 development board in various ways.[ You must import BLE component(.aix) as an extension](http://appinventor.mit.edu/extensions/) before using it. A screenshot of the actual app execution is shown below.
 
-!
+![](/images/badc6924bbc2b4b8.png)
 
 <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/ihMyDoxapBQ" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
@@ -20,7 +20,7 @@ Designer Page
 
 Here a Slider that is used to control the brightness of the LED, along with Clock components that regularly send the position of the slider pointer to Arduino 101 through BLE components. The position of the slider pointer is also displayed in the TextBox. You cannot use the original BluetoothClient components to communicate with Arduino because of the difference in the communication protocol.
 
-!
+![](/images/1d6210428c0694e0.png)
 
 Blocks
 
@@ -30,15 +30,15 @@ In the Initializing window use BluetoothLE1 to scan for available devices, which
 
 Next, click the ConnectButton and in the ConnectButton.Click window choose BluetoothLE1 to connect to the specified device. Type in your Arduino 101 bluetooth address here (98:4F…). Please modify the address string according to your Arduino 101.
 
-!
+![](/images/f925b98413bd581c.png)
 
-!
+![](/images/93be5f5bcdf850f5.png)
 
 2. Connection confirmed
 
 BluetoothLE1.connected window will be called after the connection is established, as shown below.
 
-!
+![](/images/a326e49400de1bb2.png)
 
 3. Continuous Transmission Signal
 
@@ -48,13 +48,13 @@ Use the Clock.Timer command to accomplish the following two tasks with a time in
 
 · Use BluetoothLE1.WriteIntValue command to send out the pointer position, then with this information Arduino 101 will control the brightness of the LED via the analogWrite command. Type in “19B10011-E8F2-537E-4F6C-D104768A1214″ in both service_uuid and characteristic_uuid columns. Arduino 101 uses this parameter as its BLE service.
 
-!
+![](/images/d8386466040c9fdf.png)
 
 4. Disconnect
 
 When you press the Button_Disconnect button (Button_Disconnect.Click window), BluetoothLE1 component will disconnect with the specified device (Arduino 101).
 
-!
+![](/images/f8826fdea1b35e17.png)
 
 Arduino 101 Code
 

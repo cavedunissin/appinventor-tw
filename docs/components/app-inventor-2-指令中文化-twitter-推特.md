@@ -106,7 +106,7 @@ Username
 
 Twitter.Username：已授權的使用者名稱，如果回傳值為空代表沒有這一位使用者。
 
-!
+![](/images/9ab8c5c7aa94bc74.png)
 
 事件
 
@@ -114,13 +114,13 @@ DirectMessagesReceived(list messages)
 
 when Twitter.DirectMessagesReceived：當所有藉由 RequestDirectMessages 方法所查詢的訊息都收到時，呼叫本事件。
 
-!
+![](/images/281b92311d7128e2.png)
 
 Twitter FollowersReceived(list followers)
 
 when Twitter.FollowersReceived：當所有藉由 RequestFollowers 方法所查詢的追蹤者名單都收到時，呼叫本事件。
 
-!
+![](/images/53c575a5a32cfdf6.png)
 
 FriendTimelineReceived(list user-messages-list) 
 
@@ -130,25 +130,25 @@ when Twitter.FriendTimelineReceived：當所有藉由 RequestFriendTimeline 方�
 
 （username），第二個則是該使用者的狀態（status）。
 
-!
+![](/images/3c9f8180178bbdc0.png)
 
 IsAuthorized
 
 when Twitter.IsAuthorized：當應用程式使用 Authorize 方法且成功登入時呼叫本事件。或者在登入之後使用CheckAuthorized 方法也會呼叫本事件。本事件成功呼叫後即可使用 Twitter 元件中的所有方法。
 
-!
+![](/images/e5598d39867b0a54.png)
 
 MentionsReceived(list mentions) 
 
 when Twitter.MentionsReceived：當所有藉由 RequestMentions 方法所查詢之提到使用者最新消息（mention）時，呼叫本事件。
 
-!
+![](/images/144e65694bab769e.png)
 
 SearchSuccessful(list searchResults) 
 
 when Twitter.SearchSuccessful：當 SearchTwitter 方法成功完成一次搜尋時，呼叫本事件。
 
-!
+![](/images/68e3e65561cf0265.png)
 
 方法
 
@@ -158,7 +158,7 @@ Twitter.Tweet：特定的使用者傳送推文，如果超過160個字符將被�
 
 說明 : 此方法只有在 IsAuthorized 觸發後才可以被呼叫，這代表使用者已經成功登錄到Twitter。
 
-!
+![](/images/7d2f9560a8c0b77b.png)
 
 TweetWithImage(text status, text ImagePath)
 
@@ -166,27 +166,27 @@ Twitter.TweetWithImage：特定的使用者傳送推文並附帶上傳給 TwitPi
 
 說明 : 此方法只有在 IsAuthorized 觸發後才可以被呼叫，這代表使用者已經成功登錄到Twitter。 
 
-!
+![](/images/1b0fb2079649a560.png)
 
 Authorize
 
 Twitter.Authorize：本方法會顯示 Twitter 的登入頁面，使用者可由此登入。當使用者成功登入之後會呼叫 IsAuthorize 事件。
 
-!
+![](/images/9660212a23185698.png)
 
 CheckAuthorized
 
 Twitter.CheckAuthorized：回傳使用者是否已登入。如果已登入，也會呼叫 IsAuthorize 事件。
 
-!
+![](/images/fa365c6b51375129.png)
 
 DeAuthorize
 
 Twitter.DeAuthorize：讓使用者從應用程式中登出。使用者需要再次登入才能使用 Twitter 元件的方法，例如SearchTwitter 方法。
 
-!
+![](/images/dbbd21d47162da64.png)
 
-!
+![](/images/221c9dd61c405f21.png)
 
 ConsumerKey 
 
@@ -200,15 +200,15 @@ DirectMessage(Text user, Text message)
 
 Twitter.DirectMessage：對指定使用者 user 發送訊息 message。
 
-!
+![](/images/b38bd5481fd4a12e.png)
 
 Follow(Text user) 
 
 Twitter.Follow：追蹤指定使用者 user。
 
-!
+![](/images/d2b17e005b67b799.png)
 
-!
+![](/images/07709f0918cd247a.png)
 
 ConsumerSecret 
 
@@ -224,15 +224,15 @@ RequestDirectMessages
 
 Twitter.RequestDirectMessages：取得最新的訊息。
 
-!
+![](/images/c5fb5443a7ee35f5.png)
 
 RequestFollower
 
 Twitter.RequestFollower：取得指定使用者的追隨者清單。
 
-!
+![](/images/4859fa51ce6f93fa.png)
 
-!
+![](/images/177b960007a56dbe.png)
 
 DirectMessages
 
@@ -244,9 +244,9 @@ Twitter.RequestFriendTimeline：取得您在時間軸上最新的 20 則消息�
 
 回傳清單的每一個元素都是一個包含兩個元素的清單，其中第一個元素為發佈者名稱（username），第二個則是消息內容（status message）。
 
-!
+![](/images/202472577bb89007.png)
 
-!
+![](/images/714b8dcabaf01605.png)
 
 Followers
 
@@ -256,9 +256,9 @@ RequestMentions
 
 Twitter.RequestMentions：取得有提到使用者的消息。
 
-!
+![](/images/801a8fe467d3d98a.png)
 
-!
+![](/images/6778e02fa26a02d2.png)
 
 FriendTimeline
 
@@ -268,9 +268,9 @@ SearchTwitter(Text query)
 
 Twitter.SearchTwitter：將指定文字 query 在 Twitter 中進行一次搜索。
 
-!
+![](/images/aa9865090f81eca5.png)
 
-!
+![](/images/9165d07b1a50fd4c.png)
 
 Mentions
 
@@ -280,12 +280,12 @@ StopFollowing(Text user)
 
 Twitter.StopFollowing：停止追蹤指定使用者 user。
 
-!
+![](/images/e46aa989b4df4c64.png)
 
-!
+![](/images/7976ce35745958f0.png)
 
 SearchResults
 
 Twitter.SearchResults：執行一次 Twitter 搜索後的結果。
 
-!
+![](/images/b602376fa87e25f9.png)

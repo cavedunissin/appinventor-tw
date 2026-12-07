@@ -30,7 +30,7 @@ Sharing.ShareFileWithMessage : 在已安裝在手機上的任何適合的 app �
 
 選好 app 之後就會直接嵌入該訊息與檔案。
 
-!
+![](/images/65531cc70f48ff8e.png)
 
 ShareMessage(text message)
 
@@ -38,6 +38,6 @@ Sharing.ShareMessage : 在已安裝在手機上的任何適合的 app 之間分�
 
 選好 app 之後就會直接嵌入該訊息。
 
-!
+![](/images/e9d94be3e6ccee6c.png)
 
-!
+![](/images/da23aa853a0ffa36.png)

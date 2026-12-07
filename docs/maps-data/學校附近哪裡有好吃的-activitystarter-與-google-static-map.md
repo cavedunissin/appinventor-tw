@@ -18,37 +18,37 @@ title: "學校附近哪裡有好吃的 - ActivityStarter 與 Google Static Map"
 
 以下是所有畫面：
 
-!
+![](/images/9e7d90a096aa71fc.png)
 
-!
+![](/images/e5afdf79b1118ff1.png)
 
-!
+![](/images/591cca2659ca91c5.png)
 
-!
+![](/images/ef7d96f3c41e38a4.png)
 
-!
+![](/images/19569fe1213e89cb.png)
 
 本範例將學校首頁與各餐廳資訊都用獨立的 Screen 來管理，因此除了原本的 Screen1 之外，還有 ScreenA~ ScreenF 共7個Screen元件。點選主畫面中的按鈕(顏色圈圈)就可以跳轉到該頁面。在此使用 open another screen 指令。
 
-!
+![](/images/385e343a1117c9ec.png)
 
-!
+![](/images/d69cc3da91ed8fa8.png)
 
-!
+![](/images/e6ef0ceb976139ba.png)
 
 八方雲集的官方網站與Facebook 粉絲頁
 
-!
+![](/images/1bdd902a84e940f8.png)
 
-!
+![](/images/36f1aca41da755d7.png)
 
-!
+![](/images/ac8c4cbb09e54e72.png)
 
 以ScreenA (台北城市科技大學)為例，可再點選按鈕來開啟[網站](http://www.tpcu.edu.tw/bin/home.php)與[Facebook 粉絲頁](https://zh-tw.facebook.com/seetpcu)，都是使用 ActivityStarter 來做到。
 
-!
+![](/images/71715955d6aab0b1.png)
 
-!
+![](/images/861fa1920c291790.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1OCm7ioUqDwcM98cQBZAZG_tYxc86EFyl)

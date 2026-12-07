@@ -24,15 +24,15 @@ KeepRunningOnPause
 
 本屬性如設為真，即便當app 本身處於背景時一樣會繼續偵測接近度。
 
-!
+![](/images/3f776fd2641584a4.jpg)
 
 Distance
 
 回傳物體與裝置之間距離（單位為公分）
 
-!
+![](/images/48d87a240af2e8c5.jpg)
 
-!
+![](/images/630f7b29cf2cec70.jpg)
 
 事件
 
@@ -48,12 +48,12 @@ AccelerometerSensor.Enabled：取得接近度感應器現在是否可使用(bool
 
 Set AccelerometerSensor.Enabled：設定接近度感應器為可/不可使用
 
-!
+![](/images/31d4b1e4625ecd42.jpg)
 
-!
+![](/images/2219dccc07502163.jpg)
 
 MaximumRange
 
 回傳本裝置的接近度感應器的最大偵測範圍
 
-!
+![](/images/6bf859f9bfe208eb.jpg)

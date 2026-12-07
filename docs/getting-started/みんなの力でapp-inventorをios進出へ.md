@@ -45,9 +45,9 @@ iOSバージョンサがMIT App Inventorにとってなぜ重要なのですか�
 
 MIT App Inventorチームは、AndroidとiOSのギャップを克服することを約束しており、あなたのサポートを楽しみにしています。
 
-!
+![](/images/4ec09b9c9a40bf64.png)
 
-!
+![](/images/cd91a0ff7c191653.png)
 
 様々なお礼
 

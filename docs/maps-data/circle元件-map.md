@@ -44,19 +44,19 @@ Click
 
 當circle被點選時，呼叫本事件。
 
-!
+![](/images/2c876729daaebb9e.png)
 
 Drag
 
 DragRuns during drag operations.
 
-!
+![](/images/92a7a06aa2b57190.png)
 
 LongClick
 
 Runs after the user long clicks on the circle but does not trigger a drag. Note that this event will only trigger if[ Draggable](http://ai2.appinventor.mit.edu/reference/components/maps.html#Circle.Draggable) is false.
 
-!
+![](/images/570918e16c671093.png)
 
 StartDrag
 
@@ -78,4 +78,4 @@ SetLocation(number latitude, number longitude)Moves the center of the circle to 
 
 ShowInfoboxShows the info box for the circle if it is not visible. Otherwise, this method has no effect. This method can be used to show the info box even if[ EnableInfobox](http://ai2.appinventor.mit.edu/reference/components/maps.html#Circle.EnableInfobox) is false.
 
-!
+![](/images/4fdf73839935db97.png)

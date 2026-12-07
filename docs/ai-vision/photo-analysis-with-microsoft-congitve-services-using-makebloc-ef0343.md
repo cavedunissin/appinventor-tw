@@ -73,7 +73,7 @@ After that is CamVision.AfterComputerVisionResult event, and give back the infor
 
 Please notice that is you give a wrong Api key value (either typing error or wrong API key), this app will not get the correct information.
 
-!
+![](/images/9d01eb36d2cf3288.png)
 
 Please check Computer Vision, you can see the limit of free trail is 5,000 transactions per month, 20 per minute (quite enough I think).
 

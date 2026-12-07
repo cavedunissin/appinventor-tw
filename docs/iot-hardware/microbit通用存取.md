@@ -14,7 +14,7 @@ title: "Micro:bit通用存取"
 
   - BluetoothDevice – 連接至micro:bit 裝置之BluetoothLE元件。
 
-!
+![](/images/87544f1f63fdcf04.png)
 
 ### 方法
 
@@ -22,19 +22,19 @@ title: "Micro:bit通用存取"
 
   - ReadAppearance – ??。成功讀取之後會自動呼叫DFUControlReceived事件。
 
-!
+![](/images/8a6aaf6ff6b6b628.png)
 
 - 
 
   - ReadDeviceName – ??。成功讀取之後會自動呼叫DFUWroteDFUControl事件。
 
-!
+![](/images/17f441c5a28ce7df.png)
 
 - 
 
   - ReadPeripheralPreferedCnnectionParameteres – ??。成功讀取之後會自動呼叫DFUWroteDFUControl事件。
 
-!
+![](/images/8a7fed0b82fbd08b.png)
 
 ### 事件
 
@@ -46,7 +46,7 @@ title: "Micro:bit通用存取"
 
       - Category([?](http://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ??
 
-!
+![](/images/9276acd5d5144396.png)
 
 - 
 
@@ -56,7 +56,7 @@ title: "Micro:bit通用存取"
 
       - Name(?ext) — ??。
 
-!
+![](/images/9b7dd8a29e907083.png)
 
 PeripheralPreferedCnnectionParameteresReceived – ??就會自動呼叫本事件。
 
@@ -69,4 +69,4 @@ PeripheralPreferedCnnectionParameteresReceived – ??就會自動呼叫本事件
   - Slave_Latency([?](http://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ?
   - Connection_Supervision_Timeout_Multiplier([?](http://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ?
 
-!
+![](/images/69a6dba889e1cafa.png)

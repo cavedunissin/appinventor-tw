@@ -10,13 +10,13 @@ title: "Canvas 移動圖案與判斷手指移動方向"
 
 使用Flung事件中的X方向速度 (xvel) 與 Y方向速度 (yvel) 來判斷手指頭移動方向，並顯示 Up, Down, Right, Left 等資訊。
 
-!
+![](/images/43fdbf4c748fd9b0.png)
 
-!
+![](/images/a32e252fa48bc339.png)
 
 在Dragged事件中來畫線 ( DrawLine指令) 並移動 ImageSprite元件 (MoveTo指令).
 
-!
+![](/images/f70494eac413da27.png)
 
 如果 xvel 絕對值大於 yvel 絕對值，代表水平移動量大於垂直移動量，視為水平移動。反之則垂直移動。
 
@@ -24,9 +24,9 @@ title: "Canvas 移動圖案與判斷手指移動方向"
 
 使用 Notifier 在手指頭往上移動時，跳出一個視窗來顯示資訊 (ShowMessageDialog) 。
 
-!
+![](/images/b0c1dde7295844af.png)
 
-!
+![](/images/e44dc999eec2b8a9.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/15CHQ5XBKcdqzWzMfyatUJEWjUCmZxdUs)

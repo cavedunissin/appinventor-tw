@@ -58,7 +58,7 @@ HorizontalArrangement.Width : 取得 HorizontalArrangement 現在寬度(integer)
 
 Set HorizontalArrangement.Width : 設定 HorizontalArrangement 寬度
 
-!
+![](/images/1e4964888fdf38a1.png)
 
 AlignHorizontal
 
@@ -68,7 +68,7 @@ HorizontalArrangement.Height : 取得 HorizontalArrangement 現在的水平對�
 
 Set HorizontalArrangement.Height : 設定 HorizontalArrangement 的水平對齊方式
 
-!
+![](/images/53cce23a9f58ad28.png)
 
 AlignVertical
 
@@ -78,9 +78,9 @@ HorizontalArrangement.Height : 取得 HorizontalArrangement 現在的垂直對�
 
 Set HorizontalArrangement.Height : 設定 HorizontalArrangement 的垂直對齊方式
 
-!
+![](/images/b2f21cc6763c14d6.png)
 
-!
+![](/images/c44ee2c19072190a.png)
 
 Height
 
@@ -90,4 +90,4 @@ HorizontalArrangement.Height : 取得 HorizontalArrangement 現在高度(integer
 
 Set HorizontalArrangement.Height : 設定 HorizontalArrangement 高度
 
-!
+![](/images/a141744481538d91.png)

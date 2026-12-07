@@ -20,9 +20,9 @@ AfterGetting(Text result)
 
 SpeechRecognizer.AfterGetting : 在辨識器產生文字資料之後發出訊號，這個參數代表產生的文字資料。
 
-!
+![](/images/4fb9ac96c6085548.png)
 
-!
+![](/images/0a119abbd56c97da.png)
 
 方法
 
@@ -36,6 +36,6 @@ BeforeGettingText()
 
 SpeechRecognizer.BeforeGettingText : 在辨識器呼叫之前發出訊號。
 
-!
+![](/images/da195b7318395d1e.png)
 
-!
+![](/images/c94601a3eb991bf1.png)

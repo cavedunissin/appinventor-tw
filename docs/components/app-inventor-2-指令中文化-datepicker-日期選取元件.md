@@ -22,9 +22,9 @@ TextColor
 
 設定文字顏色。
 
-!
+![](/images/f6f617682322397c.png)
 
-!
+![](/images/3cd2325713784791.png)
 
 Visible
 
@@ -34,9 +34,9 @@ Day
 
 使用 DatePicker 所選取的最後一次 Day 日期數。
 
-!
+![](/images/0beeb9950ae42253.png)
 
-!
+![](/images/a6dbaa27e691e969.png)
 
 Width
 
@@ -46,9 +46,9 @@ Enabled
 
 本項需設定為真，才可使用本元件。
 
-!
+![](/images/a3398d05c512b690.png)
 
-!
+![](/images/a22fa070ddaa9f20.png)
 
 Year
 
@@ -58,9 +58,9 @@ FontBold
 
 設定文字粗體。 
 
-!
+![](/images/4fa26e4f8aa1b2a5.png)
 
-!
+![](/images/689d8b7398e62bff.png)
 
 事件
 
@@ -72,9 +72,9 @@ FontItalic
 
 設定文字斜體。
 
-!
+![](/images/4b2005e97bc134c6.png)
 
-!
+![](/images/ef740ecfa485b804.png)
 
 GotFocus()
 
@@ -84,9 +84,9 @@ FontSize
 
 設定文字大小。 
 
-!
+![](/images/d64d14b23263ca27.png)
 
-!
+![](/images/830f9592513fcd00.png)
 
 LostFocus()
 
@@ -100,9 +100,9 @@ Height
 
 元件高度（y軸像素）。 
 
-!
+![](/images/9e580f639aa3281c.png)
 
-!
+![](/images/6a9451a0aa2b2d68.png)
 
 TouchDown()
 
@@ -112,9 +112,9 @@ Image
 
 設定圖片。
 
-!
+![](/images/dce3b9d1120822ea.png)
 
-!
+![](/images/2e95624501f8c0d7.png)
 
 TouchUp()
 
@@ -124,9 +124,9 @@ Month
 
 使用 DatePicker 所選取的最後一次 Month 月數。請注意 1 代表一月，2代表二月，...12 代表十二月。
 
-!
+![](/images/1eda318bbc39e21f.png)
 
-!
+![](/images/e9c845c809c5287d.png)
 
 方法
 
@@ -138,9 +138,9 @@ MonthInText
 
 回傳使用 DatePicker 所選取的最後一次月份名稱，資料型態為文字。
 
-!
+![](/images/8cff7aff13907437.png)
 
-!
+![](/images/da644494616300aa.png)
 
 Shape(只能在Designer頁面設定)
 
@@ -154,12 +154,12 @@ SetDateToDisplay(number year, number month, number day)
 
 讓使用者設定當 DataPicker 畫面跳出來時，所要顯示的日期。month 欄位可輸入1-12，day 欄位則是 1-31。
 
-!
+![](/images/c96d0742360e5e18.png)
 
-!
+![](/images/dd1caf2d1c22035e.png)
 
 Text
 
 設定顯示文字。
 
-!
+![](/images/145c40bb080d73b0.png)

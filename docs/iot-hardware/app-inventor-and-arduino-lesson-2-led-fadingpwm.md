@@ -56,7 +56,7 @@ First you must pair the Bluetooth module with your Android phone. After you conn
 
 There is only BTList which is enabled when you first open the app. Please click BTList, it will show all paired Bluetooth devices on your phone.
 
-!
+![](/images/a6eb6eee2819b8fc.png)
 
 Please click the name of your module, it should take 1~2 seconds to connect and back the main screen. You can see drag the slider from left to right, you should see LED is fading. Please click the [Disconnect] button when you don't want to play anymore, this will disconnect the connection of your phone and bluetooth module and the module's LED will flashing again.
 

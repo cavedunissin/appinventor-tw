@@ -25,7 +25,7 @@ More topics: 
 
 ### 3. Potentiometer (or other similar analog input component you have). Take potentiometer for example, please connect the central pin to Arduino 101's A0 analog pin. Other two pins are connected to Arduino 101's 5V and GND pins. Please note that potentiometer is a non-polarity components therefore the difference you connect the right-hand side pin to Arduino 101's 5V or GND pin is that you get the readings increasing/decreasing when you turn the knob CW.
 
-!
+![](/images/8149ce084ef3ee65.jpg)
 
 App Inventor
 
@@ -81,7 +81,7 @@ service_uuid and characteristic_uuid are also specified in the sketch as “19B1
 
 When click Button_Disconnect, we will set disconnect varaible to true, which will trigger BluetoothLE.DisconnectWithAddress)in Clock1.Timer event (STEP3). 
 
-!
+![](/images/f2acc99760e425df.png)
 
 ### Complete Arduino 101 sketch
 

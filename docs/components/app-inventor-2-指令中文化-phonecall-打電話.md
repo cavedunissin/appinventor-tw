@@ -38,7 +38,7 @@ IncomingCallAnswered(text phoneNumber)
 
 來電已被回覆時呼叫本事件，text參數為來電的電話號碼。
 
-!
+![](/images/72cf50f93a7ae6f4.png)
 
 PhoneCallEnded(number status, text phoneNumber)
 
@@ -46,15 +46,15 @@ PhoneCallEnded(number status, text phoneNumber)
 
 number表示通話結束的狀態，如果狀態為1，來電未接或遭拒絕，如果狀態為2，來電在掛斷之前已被回覆，如果狀態為3，來電被對方掛斷，text參數為來電的電話號碼。
 
-!
+![](/images/7beff405d17c5e62.png)
 
 PhoneCallStarted(number status, text phoneNumber)
 
 通話開始時呼叫本事件，number表示通話的狀態，如果狀態為1，表示播放來電鈴聲中，如果狀態為2，表示已經撥通，text參數為來電的電話號碼。
 
-!
+![](/images/1e1e7389186cf09c.png)
 
-!
+![](/images/593b5b73e3fa5d42.png)
 
 方法
 
@@ -62,4 +62,4 @@ MakePhoneCall
 
 PhoneCall.MakePhoneCall : 對 PhoneNumber 屬性中指定的電話號碼撥打一通電話。
 
-!
+![](/images/110540740568b256.png)

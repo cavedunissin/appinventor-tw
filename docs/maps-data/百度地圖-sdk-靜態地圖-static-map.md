@@ -27,23 +27,23 @@ title: "百度地圖 SDK - 靜態地圖 static map"
 
 Designer 頁面：很簡單，只有 Button、WebViewer 與 LocationSensor 而已
 
-!
+![](/images/00dbc98e83a5272f.png)
 
-!
+![](/images/cf4b883ed7453f15.png)
 
 Blocks：
 
 宣告一個副程式方便管理更新地圖的作業。會把當下的座標顯示在 Screen 的狀態列，也會呼叫 WebViewer 來更新畫面
 
-!
+![](/images/ef86ef296ab2a6ca.png)
 
 來看看北京水立方！
 
 觸發的事件有兩種：按鈕強制更新與 LocationSensor 自動更新(60秒) ，不建議太頻繁更新不燃手機會很耗電喔
 
-!
+![](/images/a64e0a1804ed0b56.png)
 
-!
+![](/images/6faafe1eae05210f.png)
 
 執行畫面：
 
@@ -51,15 +51,15 @@ Blocks：
 
 [http://api.map.baidu.com/staticimage?center=116.395479,39.99904&amp;width=400&amp;height=400&amp;zoom=17&amp;markers=116.395479,39.99904](http://api.map.baidu.com/staticimage?center=116.395479,39.99904&width=400&height=400&zoom=17&markers=116.395479,39.99904)
 
-!
+![](/images/561b6bcad68b07ce.png)
 
-!
+![](/images/8e9b08a2225844f2.png)
 
 路徑
 
 [http://api.map.baidu.com/staticimage?center=116.395479,39.99904&amp;width=400&amp;height=400&amp;zoom=17&amp;markers=116.395479,39.99904&amp;paths=116.395479,39.99904;116.395509,39.99754&amp;pathStyles=0xff0000,5,1](http://api.map.baidu.com/staticimage?center=116.395479,39.99904&width=400&height=400&zoom=17&markers=116.395479,39.99904&paths=116.395479,39.99904;116.395509,39.99754&pathStyles=0xff0000,5,1)
 
-!
+![](/images/0cc876c8d82daf43.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1ej_3vKgG4xoc6md-inpysb674n0MmABR)

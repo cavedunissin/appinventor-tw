@@ -20,7 +20,7 @@ Please assemble you robot like Figure 1. If your robot is somehow different, don
 
 This robot need no sensors. Power on your EV3 and pair it with you Android phone (default key: 1234). You can check whether robot’s EV3 is on by the bluetooth icon at the upper-left screen corner.
 
-!
+![](/images/f5006d31b916b06a.png)
 
 Figure 1. dual-wheel robot platform
 
@@ -34,7 +34,7 @@ For connection, a listpicker is used to selected paired bluetooth device, your L
 
 You can see there are five buttons to make robot move forward, backward, turn left, turn right and stop. We also add a slider to adjust motor power (0~100). Please add more interesting moves to your robot~
 
-!
+![](/images/cf54a10a4afd966e.png)
 
 Figure 2. Designer
 
@@ -48,7 +48,7 @@ First we use a variable (power) to represent motor power, with initial value 100
 
 In ListPickerConnect.BeforePicking event, we have to set its element to BluetoothClient1.AddressAndNames. After that we can connect(BluetoothClient1.Connect) our paired EV3 in ListPickerConnect.AfterPicking event. If connect sucessfully, Listpicker will be set to unable, but other button will be set to enabled for user to operate. (Figure 3).
 
-!
+![](/images/aac6431215aad74c.png)
 
 Figure 3. Initialze and connection
 
@@ -58,13 +58,13 @@ Except for Button Stop, other four buttons will call Ev3Motors1.RotateSyncInDura
 
 Notice that everytime you click the button will let robot do something for 2 seconds, you can modify the millisecond field or change to RotateSyncIndefinitely command. It will let your robot more gentle。
 
-!
+![](/images/be51cf8c9c8fd4b4.jpg)
 
 Figure 4. RotateSyncIndefinitely command
 
 As for Button_Backward, we simply multiply variable power with -1 to make motors turn in the opposite direction (same power). Your robot will then move backward (Figure 5).
 
-!
+![](/images/021d08a871648aa7.png)
 
 Figure 5. Forward and backward.
 
@@ -98,17 +98,17 @@ App starts up like Figure 9, please click  Connect listpicker and select your E
 
 Click Disconnect button to closebluetooth connection with EV3,
 
-!
+![](/images/0d9f3babbe0349aa.png)
 
-!
+![](/images/d9e34c7537bc25b5.png)
 
-!
+![](/images/4bae89b389b4b190.png)
 
-!
+![](/images/216a541fa3086034.png)
 
 [
 
-!
+![](/images/f0673a991009f6fb.png)
 
 ](https://i1.wp.com/blog.cavedu.com/wp-content/uploads/2016/04/Screenshot_2016-04-15-14-50-53-02.png)
 

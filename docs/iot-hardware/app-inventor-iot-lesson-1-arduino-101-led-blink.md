@@ -43,7 +43,7 @@ Familiar, right? You will use this kind of interface frequently along our tutori
 
 5. *BluetoothLE (non visible): experimental components for BLE communication. Please import BLE .aix file to your AI2 project.
 
-!
+![](/images/0cc9c1aee952f039.png)
 
 How to play:
 
@@ -63,13 +63,13 @@ While initializing(Screen1.Initializing event), BluetoothLE1 component will scan
 
 When you click the Button_Connect (ConnectButton_Connect.Click event),  BluetoothLE1 component will try to connect the specified device, we put our Arduino 101's bluetooth address here (98:4F:EE:0F and TextBox.Text for less user input, total 12 digits). Please check your Arduino 101 for the real address.
 
-!
+![](/images/752eab0badb618cb.png)
 
 2. Connection confirmed
 
 BluetoothLE1.connected event will be called after the connection is established, we show "Connected" on Label1 and adjust other components to be usable.
 
-!
+![](/images/b1f754d23a6737a6.png)
 
 3. Control LED with 1,0
 
@@ -81,13 +81,13 @@ Please notice that service_uuid and characteristic_uuid should use “19B10010-E
 
 You can change the trigger event to sensor value, Google Speech recognizer, slider... etc, or add more case in Arduino sketch to interface more I/O. Example:  [[App Inventor IoT ] Lesson 4: 4-axis robotarm](http://www.appinventor.tw/ble_lesson4_robotarm)
 
-!
+![](/images/c2dd79d233f9bb5e.png)
 
 4. Disconnect
 
 When you press the Button_Disconnect button(Button_Disconnect.Click event), BluetoothLE1 component will close the connection with specified device (Arduino 101) and set all the components to initial state. You can connect to Arduino 101 once again.
 
-!
+![](/images/6f093b7d5d6a7c44.png)
 
 ### Arduino 101
 

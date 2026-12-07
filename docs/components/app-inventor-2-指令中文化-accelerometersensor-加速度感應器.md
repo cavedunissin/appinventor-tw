@@ -28,7 +28,7 @@ ZAccel
 
 AccelerometerSensor.Z : 取得加速度感應器之Z軸變化量。
 
-!
+![](/images/47f4071f79d0be20.png)
 
 MinimumInterval
 
@@ -38,9 +38,9 @@ AccelerometerSensor.MinimumInterval : 取得加速度感應器之最小感測頻
 
 Set AccelerometerSensor.MinimumInterval : 設定加速度感應器之最小感測頻率。
 
-!
+![](/images/1472228e80f6f5bd.png)
 
-!
+![](/images/7241346395be14d0.png)
 
 Sensitivy
 
@@ -58,9 +58,9 @@ AccelerometerSensor.Enabled：取得加速度感應器現在是否可使用(bool
 
 Set AccelerometerSensor.Enabled：設定加速度感應器為可/不可使用
 
-!
+![](/images/5fabacdcb8096dcf.png)
 
-!
+![](/images/3d3d135c51f7992a.png)
 
 事件
 
@@ -74,9 +74,9 @@ XAccel
 
 AccelerometerSensor.X : 取得加速度感應器之Ｘ軸變化量。
 
-!
+![](/images/ff8c3bddb4f0c8cd.png)
 
-!
+![](/images/6b97d8e04238dfc4.png)
 
 YAccel
 
@@ -88,6 +88,6 @@ Shaking()
 
 when AccelerometerSensor.Shaking : 當 Android 裝置時正被搖動時會持續呼叫本事件。
 
-!
+![](/images/2040c04037db136a.png)
 
-!
+![](/images/1cced4db6db1505a.png)

@@ -18,9 +18,9 @@ HtmlTextDecode(text htmlText)
 
 對指定 HTML 文字進行解碼。像&amp;amp;、&amp;lt;、&amp;gt;、&amp;apos; 以及 &amp;quot; 這樣的 HTML字元會被解析為 &amp;, &lt;, &gt;, ', 與 "。像 &amp;#xhhhh 與 &amp;#nnnn 會被解析為對應的字元。
 
-!
+![](/images/09100e146372f020.png)
 
-!
+![](/images/9f540a4080ec3ea7.png)
 
 JsonTextDecode(text jsonText)
 
@@ -34,9 +34,9 @@ Request header 為一個包含兩個子清單的清單。
 
 每個子清單的第二個元素則是該 request header 的欄位名稱；第二個元素則是該 request header 的欄位值，可能是單一值或是一個包含多值的清單。
 
-!
+![](/images/d58ee63f0733ece0.png)
 
-!
+![](/images/87418add19d4a1aa.png)
 
 PostFile(text path)
 
@@ -48,9 +48,9 @@ ResponseFileName
 
 用來儲存網頁回應的檔案名稱。如果 SaveResponse 欄位設訂為 true 但未指定 ResponseFileName 的話，就會自動產生新的檔名。
 
-!
+![](/images/419fce1c740bae5a.png)
 
-!
+![](/images/a443887b3d8cd570.png)
 
 PostText(text text)
 
@@ -62,9 +62,9 @@ SaveResponse
 
 設定是否要將網頁回應存在檔案中。
 
-!
+![](/images/1c5a9dba2a852ef3.png)
 
-!
+![](/images/2ac82c54ebbc9e6f.png)
 
 Url
 
@@ -76,7 +76,7 @@ PostTextWithEncoding(text text, text encoding)
 
 ResponseFileName 屬性可用來指定該檔案檔名。如果 SaveResponse 屬性為 false，就會呼叫 GotText 事件。
 
-!
+![](/images/9954925796e10d3f.png)
 
 事件
 
@@ -84,9 +84,9 @@ GotFile(text url, number responseCode, text responseType, text fileName)
 
 執行完一次網路取得檔案之後，呼叫本事件。
 
-!
+![](/images/b9fa454ed1b72e24.png)
 
-!
+![](/images/b8b6c361ead5ff4e.png)
 
 PutFile(text path)
 
@@ -98,9 +98,9 @@ GotText(text url, number responseCode, text responseType, text responseContent)
 
 執行完一次網路取得文字檔案之後，呼叫本事件。
 
-!
+![](/images/171e7277239f7870.png)
 
-!
+![](/images/9d62551a89494e2e.png)
 
 PutText(text text)
 
@@ -114,9 +114,9 @@ text BuildRequestData(list list)
 
 將一個包含兩個子清單的清單(一對對的[名稱/值])轉為像onverts a list of two-element sublists, representing name and value pairs, to a string formatted as application/x-www-form-urlencoded media type，可用來傳給 PostText。
 
-!
+![](/images/2f9cbddbba2802da.png)
 
-!
+![](/images/348e045b8ecdd417.png)
 
 PutTextWithEncoding(text text, text encoding)
 
@@ -128,9 +128,9 @@ ClearCookies()
 
 清除本 Web 元件的所有 cookies。
 
-!
+![](/images/0b67a4cddf8f0961.png)
 
-!
+![](/images/a7c192674038f4cf.png)
 
 Delete()
 
@@ -142,9 +142,9 @@ text UriEncode(text text)
 
 將指定文字進行編碼，讓它可用在 URL之中。
 
-!
+![](/images/48440f7f02ea458b.png)
 
-!
+![](/images/b3cc12ec54294122.png)
 
 Get()
 
@@ -152,4 +152,4 @@ Get()
 
 ResponseFileName 屬性可用來指定該檔案檔名。如果 SaveResponse 屬性為 false，就會呼叫 GotText 事件。
 
-!
+![](/images/54dcdb1d4c545cbf.png)

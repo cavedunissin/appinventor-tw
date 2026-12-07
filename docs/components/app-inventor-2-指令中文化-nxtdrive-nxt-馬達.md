@@ -36,21 +36,21 @@ MoveBackward(number power, number distance)
 
 NxtDrive.MoveBackward：讓機器人以指定電力power 後退指定距離distance，距離是由WheelDiameter 屬性計算求得馬達每轉1 度時的實際前進長度。
 
-!
+![](/images/93eeffc7f6329caa.png)
 
 TurnClockwiseIndefinitely (number power)
 
 NxtDrive.TurnClockwiseIndefinitely：讓機器人持續以指定電力 power 順時針前進，電力範圍為-100~100
 
-!
+![](/images/381d80f72a86dcb7.png)
 
 TurnCounterClockwiseIndefinitely (number power)
 
 NxtDrive.TurnCounterClockwiseIndefinitely：讓機器人持續以指定電力 power 逆時針前進，電力範圍為-100~100
 
-!
+![](/images/f33de8cb06561025.png)
 
-!
+![](/images/6fbd1f63837116ae.png)
 
 Stop
 
@@ -62,18 +62,18 @@ MoveForwardIndefinitely(number power)
 
 NxtDrive.MoveForwardIndefinitely：讓機器人持續以指定電力power 前進，電力範圍為-100~100，請注意此處電力如輸入負數，會使馬達反轉（機器人後退）。電力為0 時馬達靜止。
 
-!
+![](/images/e7173ec318083ba2.png)
 
 MoveBackwardIndefinitely(number power)
 
 NxtDrive.MoveBackwardIndefinitely：讓機器人持續以指定電力power 後退，電力範圍為-100~100，請注意此處電力如輸入負數，會使馬達反轉（機器人前進）。電力為0 時馬達靜止。
 
-!
+![](/images/89e239caa5f715e1.png)
 
-!
+![](/images/03c5ec3b8fab7df4.png)
 
 MoveForward(number power, number distance)
 
 NxtDrive.MoveForward：讓機器人以指定電力power 前進指定距離distance，距離是由WheelDiameter 屬性計算求得馬達每轉1 度時的實際前進長度。
 
-!
+![](/images/a40f5c58633d6dc1.png)

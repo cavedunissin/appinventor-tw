@@ -12,33 +12,33 @@ Hardware 
 
   Compared with other Arduino boards with their onboard LED of D13, LinkIt 7697’s onboard LED is D7. In this project, we are going to control this LED by App Inventor. Or you can connect a bigger LED (or relay module) with the help of a breadboard, like below:
 
-!
+![](/images/8404f838a1792cb3.png)
 
 Arduino IDE Setup
 
 1. Frist get Arduino IDE 1.8.x version, download the .zip file, unzip and click arduino.exe to open the IDE. From File / Preference menu, enter the link below to Additional Boards Manager URLs field: http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json
 
-!
+![](/images/ee8b1fb791ecb6f1.png)
 
 2. Open Tools/ Board/ Board Manager, then search “7697” and install the latest version of 7697 SDK.
 
-!
+![](/images/b91b0a587de73776.png)
 
 3. Download and install CP2102N driver(Windows / MAC/OSX) , then check the COM port in your Device manager. Check if you can see a “Silicon Labs CP210 USB to UART Bridge(COMXX)”, this is the COM port number of your LinkIt 7697.
 
 Finally go back to Arduino IDE, check if IDE had recognized your LinkIt 7697 successfully from Tools/Port menu. For MAC user, it should be something like “/dev/tty.usbserialXXX…”
 
-!
+![](/images/e51633fafd363702.png)
 
 Get the BLE address of LinkIt 7697
 
 1. For safety reason, not every board marked its Bluetooth address on its board (Arduino 101 is an exception). In Arduino IDE, first set the board to “LinkIt 7697” then open example “SimplePeripheral” from File/Examples/LBLE menu.
 
-!
+![](/images/f67bd54b6d3414bb.png)
 
 2. Compile and upload to your LinkIt 7697 then open Arduino IDE’s Serial Monitor, should see similar image like below. The [XX:XX:XX:XX:XX:XX] 12-digit string is the Bluetooth address of your LinkIt 7697, we have to modify the addr variable value of your AI2 project. Later we will use the same .ino to receive command from App Inventor.
 
-!
+![](/images/9b16b5d6cfe1089b.png)
 
 App Inventor
 
@@ -58,7 +58,7 @@ Designer
 
    After some adjusting, your designer should be like this. Don’t have to be exactly the same, feel free to modify:
 
-!
+![](/images/1f32c7de3c96372b.png)
 
 Blocks
 
@@ -80,31 +80,31 @@ When connected successfully (BluetoothLE.Connected event), we show related messa
 
 When you touch the button (Button_open.TouchDown event), first we show related message and send out a number 1 by BluetoothLE.WriteIntValue method. Notice that the service_uuid and characteristic_uuid must be identical with what in Arduino sketch. LinkIt 7697 will put its digital pin #7 to HIGH voltage level, therefore the LED is turned on.
 
-!
+![](/images/65db06595758a88a.png)
 
-!
+![](/images/cb4d6810bf1e5799.png)
 
-!
+![](/images/9b6090ddf9219ab8.png)
 
-!
+![](/images/eb6ac8847cd87a37.png)
 
 5. Turn off LED when you no longer touch the button
 
 We are doing almost exactly the same when you remove finger off the button (Button_open.TouchUp event) except sending out number 0 instead of 1. LinkIt 7697 will put its digital pin #7 to LOW voltage level, therefore the LED is turned off.
 
-!
+![](/images/1504b07baf635b48.png)
 
 6. Click to start recognizing speech
 
 SpeechRecognizer will ready to receive any voices(SpeechRecognizer.GetText) when Button_Speech is clicked, you screen will show up a Google microphone icon, you can say “light on” and “light off” for now.
 
-!
+![](/images/270fc1ad96c67a9f.png)
 
 In SpeechRecognizer.AfterGettingText event, we check whether the processed result(one at a time) by Google is matched with what we set: “light on” and “light off”. If it is “light on”, then send out a number 1 by BluetoothLE.WriteIntValue method; and if it is “light off” then send out number 0.
 
 Any idea? Here we just change the trigger of App Inventor, LinkIy 7697 is still wait 0/1 to toggle its pin. You can extend the same idea to other trigger events like orientation sensor or someone is give a call (PhoneCall.PhoneCallStarted event).
 
-!
+![](/images/cf958c8a52637b3f.png)
 
 7. Disconnect
 
@@ -112,7 +112,7 @@ The Bluetooth connection will be disconnected if you click the Button_connect or
 
 Arduino code
 
-!
+![](/images/d72bd7198067eb92.png)
 
 /*
 

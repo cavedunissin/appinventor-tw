@@ -56,7 +56,7 @@ VerticalArrangement.Width : 取得 VerticalArrangement 現在寬度(integer)
 
 Set VerticalArrangement.Width : 設定 VerticalArrangement 寬度
 
-!
+![](/images/e11c697560f3bb47.png)
 
 AlignHorizontal
 
@@ -66,7 +66,7 @@ VerticalArrangement.Height : 取得 VerticalArrangement 現在的水平對齊方
 
 Set VerticalArrangement.Height : 設定 VerticalArrangement 的水平對齊方式
 
-!
+![](/images/f7b63998f1c8f23a.png)
 
 AlignVertical
 
@@ -76,9 +76,9 @@ VerticalArrangement.Height : 取得 VerticalArrangement 現在的垂直對齊方
 
 Set VerticalArrangement.Height : 設定 VerticalArrangement 的垂直對齊方式
 
-!
+![](/images/63cb3c6b6510169c.png)
 
-!
+![](/images/d9803c538380e70c.png)
 
 Height
 
@@ -88,4 +88,4 @@ VerticalArrangement.Height : 取得 VerticalArrangement 現在高度(integer)
 
 Set VerticalArrangement.Height : 設定 VerticalArrangement 高度
 
-!
+![](/images/81a550ecd9115f52.png)

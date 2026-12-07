@@ -18,9 +18,9 @@ PS: 可練習使用procedureWithResult, 但本次作業無需使用procedureWith
 
 已附上範例程式(本頁下方), 請大家自由擴充功能.
 
-!
+![](/images/bc980d93a6c343e9.png)
 
-!
+![](/images/5b92fbc1184b36c4.jpg)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1kxcZVcranG3C2P-PIC1GEjdukzOgPXNg)

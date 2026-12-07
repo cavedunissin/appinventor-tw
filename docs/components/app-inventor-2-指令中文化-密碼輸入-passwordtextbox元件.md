@@ -38,7 +38,7 @@ Set PasswordTextBox1.TextColor ： 設定 PasswordTextBox 的文字顏色。
 
 PasswordTextBox1.TextColor ： 取得 PasswordTextBox 現在的文字顏色。
 
-!
+![](/images/226b1b44a3c51731.png)
 
 Text
 
@@ -48,9 +48,9 @@ PasswordTextBox1.Text ：取得 PasswordTextBox 的文字內容。
 
 Set PasswordTextBox1.Text ：設定 PasswordTextBox 的文字內容。
 
-!
+![](/images/5da26390f95ff007.png)
 
-!
+![](/images/ea0bd21b700ae62a.png)
 
 Hint 
 
@@ -68,9 +68,9 @@ PasswordTextBox1.Eabled : 取得 PasswordTextBox 現在是否可使用(boolean)
 
 Set PasswordTextBox1.Eabled : 設定 PasswordTextBox 為可/不可使用
 
-!
+![](/images/c92ae6bd9107e48e.png)
 
-!
+![](/images/d9347ac28fb496ba.png)
 
 Visible 
 
@@ -104,7 +104,7 @@ PasswordTextBox1.Height : 取得 PasswordTextBox 現在高度(integer)
 
 Set PasswordTextBox1.Height : 設定 PasswordTextBox 高度
 
-!
+![](/images/cdd37fec93da7e0d.png)
 
 事件 
 
@@ -112,9 +112,9 @@ GotFocus() 
 
 When PasswordTextBox1.GotFocus : 當指頭移到PasswordTextBox之上，代表現在可以點選本元件時呼叫本事件。
 
-!
+![](/images/97388fbaf30df037.png)
 
-!
+![](/images/51291e04a1fb84ef.png)
 
 LostFocus() 
 
@@ -128,6 +128,6 @@ PasswordTextBox1.Width : 取得 PasswordTextBox 現在寬度(integer)
 
 Set PasswordTextBox1.Width : 設定 PasswordTextBox 寬度
 
-!
+![](/images/1aee53db36fac5e4.png)
 
-!
+![](/images/39dee591d857d1fd.png)

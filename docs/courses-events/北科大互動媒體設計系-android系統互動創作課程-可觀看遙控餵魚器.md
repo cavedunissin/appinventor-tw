@@ -16,9 +16,9 @@ title: "可觀看遙控餵魚器"
 
 (4) 透過手機網路觀看魚缸的情況
 
-!
+![](/images/68ecdbe8226e3ecf.png)
 
-!
+![](/images/b18a8cd28cccbd7e.png)
 
 APP icon    主頁功能選項
 

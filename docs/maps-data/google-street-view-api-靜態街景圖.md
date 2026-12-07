@@ -12,9 +12,9 @@ title: "Google Street View API 靜態街景圖"
 
 請參考[WebView結合GoogleMap](/maps-data/webviewer元件結合googlemap) 這篇教學喔
 
-!
+![](/images/bea01e61dcd91ac7.jpg)
 
-!
+![](/images/adae6de287d45a9e.png)
 
 參數說明如下: 
 
@@ -30,11 +30,11 @@ title: "Google Street View API 靜態街景圖"
 
 顯示模式則可以選擇[街道圖、衛星圖、混合圖]，這是替換掉 Google Static Map 中的 maptype 參數。本範例感謝健行科大資管系吳同學提供
 
-!
+![](/images/ca4ce008339f6aae.jpg)
 
-!
+![](/images/d7de01454e095953.png)
 
-!
+![](/images/675b7f225d51dd43.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1s7mRnzs15bK0MB9_kc8e2621d26yRz5D)

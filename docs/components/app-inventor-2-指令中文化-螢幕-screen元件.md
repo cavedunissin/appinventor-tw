@@ -26,7 +26,7 @@ Height 
 
 Screen1.Height  : 取得 Screen 現在高度(integer)
 
-!
+![](/images/8f94af80646add6b.png)
 
 Width 
 
@@ -34,9 +34,9 @@ Width 
 
 Screen1.Width  : 取得 Screen 現在寬度(integer)
 
-!
+![](/images/a18cc45cacc30246.png)
 
-!
+![](/images/6f21ebf2314f0b66.png)
 
 Image
 
@@ -52,9 +52,9 @@ Initialize 
 
 When Screen1.Initialize : 應用程式一啟動時就同步呼叫本事件，本事件可用來初始化某些變數以及執行一些前置性的操作。
 
-!
+![](/images/ad06895f1019d154.png)
 
-!
+![](/images/173014b1ea99cf7a.png)
 
 ErrorOccurred
 
@@ -82,9 +82,9 @@ Screen1.Scrollable : 取得 Screen 現在是否可上下捲動(boolean)
 
 Set Screen1.Scrollable : 設定 Screen 為可/不可上下捲動
 
-!
+![](/images/2de30cf7844e2c4e.png)
 
-!
+![](/images/dfd2061e449e8402.png)
 
 When Screen1.ErrorOccurred  : 應用程式發生錯誤時呼叫本事件。ErrorOccurred 事件可處理的錯誤（不太多）包括： 
 
@@ -116,4 +116,4 @@ Screen1.Title ：取得螢幕左上角的文字內容。
 
 Set Screen1.Title ：設定螢幕左上角的文字內容。
 
-!
+![](/images/ec1cb17bfc438108.png)

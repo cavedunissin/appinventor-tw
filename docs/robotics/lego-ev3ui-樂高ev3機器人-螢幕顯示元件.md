@@ -16,9 +16,9 @@ DrawRect
 
 讀取
 
-!
+![](/images/0b8d172edba0f5cf.png)
 
-!
+![](/images/38a517ca3a04f2b7.png)
 
 FillScreen
 
@@ -28,9 +28,9 @@ DrawIcon
 
 讀取
 
-!
+![](/images/1242ff877779f557.png)
 
-!
+![](/images/333248df07facc10.png)
 
 BluetoothClient
 
@@ -40,12 +40,12 @@ DrawLine
 
 讀取
 
-!
+![](/images/4d13ccb52b241468.png)
 
-!
+![](/images/5d9990a0330dfb9d.png)
 
 DrawPoint
 
 讀取
 
-!
+![](/images/421c61beea26aef0.png)

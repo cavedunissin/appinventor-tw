@@ -8,7 +8,7 @@ App Inventor + IoT:
 
 Wi-Fi RGB LED control with LinkIt 7697
 
-!
+![](/images/4e262c78488f2a4f.png)
 
 (including Arduino IDE setup)
 
@@ -32,17 +32,17 @@ Hardware
 
     - [http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json](http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json)
 
-!
+![](/images/8e1f5c681e3bcc17.png)
 
-!
+![](/images/52a73a7da12696c9.png)
 
 - 
 
   1. Open Tools/ Board/ Board Manager, then search “7697” and install the latest version of 7697 SDK.
 
-!
+![](/images/008724b4b0b093a0.png)
 
-!
+![](/images/96cb7e7f56b8ce68.png)
 
 - 
 
@@ -50,9 +50,9 @@ Hardware
 
 Finally, go back to the Arduino IDE, check to see if it recognizes your LinkIt 7697 successfully in the Tools/Port menu. For MAC users, it should be something like “/dev/tty.usbserialXXX…”  For Windows users, it should look like the figure below.
 
-!
+![](/images/7a3b44a1a2cde464.png)
 
-!
+![](/images/7c8fb03e7e43cab9.png)
 
 Hardware Assembly
 
@@ -71,13 +71,13 @@ Hardware Assembly
 
 Your finished project should look like the picture below:
 
-!
+![](/images/773433b418a957ff.png)
 
 Physical photo of this project:
 
 added later
 
-!
+![](/images/d1cc13aa0626f037.jpg)
 
 .
 
@@ -115,7 +115,7 @@ Then add it to the project by dragging it into the Viewer.
 
   After some adjusting, your designer should look like this. It doesn’t have to be exactly the same, feel free to modify the color and placement of buttons:
 
-!
+![](/images/6ded8c09a6414329.png)
 
 Blocks
 
@@ -127,7 +127,7 @@ Let’s take a look of our blocks step by step:
 
    Please replace the value with what you get from Arduino’s Serial Monitor. This is LinkIt 7697’s IP address after connection to the Internet.
 
-!
+![](/images/30bfa6932d0da151.png)
 
 - 
 
@@ -135,7 +135,7 @@ Let’s take a look of our blocks step by step:
 
 Button_setIP is used to update LinkIt 7697’ IP.   This is very convenient when you want to control more than one LinkIt board. When you click the button (Button_setIP.Click event), it will check whether the TextBox is empty. If so, then it will set the Textbox’s content to the Web component’s Url (LinkIt 7697’s IP address).  If not, it will show a message that tells the user to input LinkIt IP in the form of "XXX.XXX.XXX.XXX", such as "192.168.1.73".
 
-!
+![](/images/6d46a0922efae269.png)
 
 - 
 
@@ -143,11 +143,11 @@ Button_setIP is used to update LinkIt 7697’ IP.   This is very convenient whe
 
 Here we use a procedure to manage what we send and message update when we click each button. Please add a procedure and click the blue gear to add two parameters. Rename this procedure to "sendData", and two parameters as "message" and "command", which means the message parameter is used to update the label and command parameter is used to send different command to LinkIt 7697.
 
-!
+![](/images/9abf62969fe1fdfc.png)
 
 The command parameter of the sendData procedure will be combined with the IP variable into a complete URL, like "http://192.168.1.73/R."  The last letter is a different command sent to LinkIt 7697. Finally we use the Web component to get this URL, by sending out a specific text to LinkIt 7697.
 
-!
+![](/images/89ed0284ca9e73d6.png)
 
 - 
 
@@ -163,13 +163,13 @@ The command parameter of the sendData procedure will be combined with the IP var
   - /W: white light
   - /o: light off
 
-!
+![](/images/93b1d0a9ceb032e1.png)
 
 Arduino code
 
 Please download code[ here](http://iot.appinventor.mit.edu/assets/samples/WIFI_7697_LED.ino) and upload to your LinkIt 7697. Press the "Upload" right-arrow button, this will compile and upload the Arduino sketch in Arduino IDE to your LinkIt 7697. Please make sure you see the "done uploading" message in the console below.
 
-!
+![](/images/a72d650ae860c1a7.png)
 
 Tips
 
@@ -177,11 +177,11 @@ Make sure your LinkIt 7697 is running correctly as a Webserver. Open Serial Moni
 
 Modify App Inventor’s IP variable value with this, then click each button to see the different colors lighting up!
 
-!
+![](/images/f446f2f78cfc19b7.png)
 
 Outside of App Inventor, open a web browser with LinkIt 7697’s ip address and you can see a webpage hosted by LinkIt 7697. Click each "here" to control the LED light color. Note: Your PC or any device to open this webpage and LinkIt 7697 must under the same network.
 
-!
+![](/images/3a48e99de65215ae.png)
 
 Tips
 
@@ -193,9 +193,9 @@ Brainstorming
 
   1. Try to light up RGB LED with different colors, such as red and blue lighting up together to shine in purple.
 
-!
+![](/images/5b079b77f7c604be.png)
 
-!
+![](/images/7028e803104be542.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1tycCRZtT9rFj-9wBG4PbUgj7dlCpj-ZL)

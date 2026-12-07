@@ -17,9 +17,9 @@ Designer頁面：
 - Button：按鈕取回資料
 - Web：負責取回指令網址的資料
 
-!
+![](/images/f9e0f9c04523b899.jpg)
 
-!
+![](/images/e7d7ec98661a0a38.png)
 
 source code 請於本頁面下方下載：
 
@@ -47,13 +47,13 @@ Blocks頁面：
 
 （這樣不算是太聰明的作法，請期待第二版吧）
 
-!
+![](/images/9f76cf9aacdc701f.png)
 
 根據 Facebook 的定義，按讚的欄位名稱為 likes，所以跟在其後的數字就是按讚數了。您可根據本範例來取得各欄位內容，非常方便。
 
 <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/piz6jcv59LE" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
-!
+![](/images/f9e77100584c0197.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1uFgX9Nu-DvP4zZvU1Fod1scK_UjscFI2)

@@ -20,6 +20,6 @@ AfterRecording(text clip)
 
 #### 錄製影片，完畢後呼叫 AfterRecoding 事件。
 
-!
+![](/images/fec0e3972af5cf32.png)
 
-!
+![](/images/d819ff532698b8f7.png)

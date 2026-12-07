@@ -8,6 +8,6 @@ title: "Google Static Map 繪製兩點直線"
 
 首先
 
-!
+![](/images/2985700eba720a7a.png)
 
-!
+![](/images/9ffe2e37837b3f19.png)

@@ -24,15 +24,15 @@ Facebook網頁採用JSON格式進行資料交換，JSON的意思是JavaScript Ob
 
 2. 接著在for each迴圈中，我們一樣使用contains指令，去找看看json清單中哪一個元素包含了”like”這個字串，如果找到了就把它的2號元素取出來，這樣就是按讚數啦！一樣是藉由for each迴圈的number變數來掃描整個清單。
 
-!
+![](/images/d6368889acd3e2c1.png)
 
-!
+![](/images/f8cac3e47bb9d69c.png)
 
 顯示JSON解碼結果
 
 執行效果則完全相同，差別只在於解析資料的方法而已。
 
-!
+![](/images/45585d89efc5231f.png)
 
 執行畫面
 

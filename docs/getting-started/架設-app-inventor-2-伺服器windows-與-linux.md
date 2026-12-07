@@ -51,7 +51,7 @@ dev_appserver.sh是App Engine SDK提供的程式，我們另外提供--address�
 
 ./appengine-java-sdk-*/bin/dev_appserver.sh --address=localhost --port=8888 appengine/build/war
 
-!
+![](/images/fe5600d2df23bcaf.png)
 
 ## 於 Linux 作業系統建置 App Inventor 2 伺服器
 

@@ -8,4 +8,4 @@ Canvas畫布元件 / Sprite動畫元件於 2012/9/11的V129版更新後，新增
 
 當手指快速揮過Canvas或ImageSprite元件的時候就會觸發Flung事件，除了回傳手指坐標之外，還會回傳X, Y方向的速度，這樣就不用自己算得很辛苦了。
 
-!
+![](/images/c70b05bf19e125e6.png)

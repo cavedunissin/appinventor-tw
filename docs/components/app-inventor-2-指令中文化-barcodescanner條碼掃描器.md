@@ -22,9 +22,9 @@ AfterScan(text result)
 
 when BarcodeScanner.AfterScan : 掃描結束後呼叫本事件。
 
-!
+![](/images/2e4b653b8e7492ac.png)
 
-!
+![](/images/6267ef57dadd0aa3.png)
 
 方法
 
@@ -32,4 +32,4 @@ DoScan()
 
 BarcodeScanner.DoScan : 開始掃描。
 
-!
+![](/images/a26de177bd99294b.png)

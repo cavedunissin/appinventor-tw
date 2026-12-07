@@ -32,17 +32,17 @@ title: "互動式餐點抉擇裝置 Android / App Inventor"
 
 無法更改為接收腳位(RX)，其實是那些腳位並不支援更改為接收腳位。
 
-!
+![](/images/bd0e20236cb215b4.jpg)
 
-!
+![](/images/b9de563b5cacbb6d.jpg)
 
-!
+![](/images/dce8d4a5d5a87c4c.jpg)
 
 ▲硬體設備
 
-!
+![](/images/0ea760fca973bfcf.png)
 
-!
+![](/images/bb6b49d4fef89997.png)
 
 ▲App Inventer程式碼
 

@@ -62,7 +62,7 @@ PM2.5濃度
 
 裝置ID
 
-!
+![](/images/c62a4b31a64a211f.png)
 
 #### Designer頁面
 
@@ -81,11 +81,11 @@ PM2.5濃度
 
 測站名稱為自訂，所以不一定可由測站名稱看出所在地，但是透過Google Map定位就很方便囉
 
-!
+![](/images/da64c2dbc4832286.png)
 
-!
+![](/images/8b7daa8244fb4bca.png)
 
-!
+![](/images/d942b845e2c1ecf8.png)
 
 #### Blocks頁面
 
@@ -95,17 +95,17 @@ PM2.5濃度
 
 [http://www.jsoneditoronline.org/?url=http%3A%2F%2Fnrl.iis.sinica.edu.tw%2FLASS%2Flast-all-airbox.json](http://www.jsoneditoronline.org/?url=http%3A%2F%2Fnrl.iis.sinica.edu.tw%2FLASS%2Flast-all-airbox.json)
 
-!
+![](/images/23bceecb51165f0c.png)
 
-!
+![](/images/1e1a2e5c0f6f2609.png)
 
-!
+![](/images/0f76ea42552e35c1.png)
 
 2. 指定 ListPicker內容
 
 點選 ListPicker 之前，把其元素（Elements）指定為temp陣列內容。由於尚未取得資料，所以在此先把 Button_Map設為無法點選，否則開啟Google Map 會有錯誤。
 
-!
+![](/images/ac7aa075289848b7.png)
 
 3. 點選後取出相關資訊
 
@@ -115,9 +115,9 @@ PM2.5濃度
 
 最後把 Button_Map 設為可點選，代表準備好把經緯度資料傳給 Google Map了。
 
-!
+![](/images/46840531e7d1b268.png)
 
-!
+![](/images/77a172642866971f.png)
 
 相關資料
 
@@ -128,13 +128,13 @@ PM2.5濃度
 
 - [中央氣象局紫外線強度資料查詢](http://www.appinventor.tw/uv_alert)
 
-!
+![](/images/b9f8cac7c80eca08.png)
 
 4.開啟Google Map
 
 按下[Button_Map] 就會將 ActivityStarter 的DataUri 設為 “geo:0,0?q=” + Label_loc.Text，就是把測站經緯度資料傳給 Google Map，這樣就可以把該測站的位置開啟於手機的 Google Map
 
-!
+![](/images/a5b2973185562a78.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1whCax8iIgaRyWA9qY3HDfq2HQ3Rz6fC4)

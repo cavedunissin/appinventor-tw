@@ -34,7 +34,7 @@ Set EmailPicker.TextColor  ：設定 EmailPicker 的文字顏色。
 
 EmailPicker.TextColor ：取得 EmailPicker 現在的文字顏色。
 
-!
+![](/images/f98d69e7e591f75f.png)
 
 Hint 
 
@@ -44,9 +44,9 @@ EmailPicker.Hint ：取得 EmailPicker 提示的文字內容。
 
 Set EmailPicker.Hint ：設定 EmailPicker 提示的文字內容。
 
-!
+![](/images/258cd4dd0d29637f.png)
 
-!
+![](/images/8e20e23278bd468c.png)
 
 Visible
 
@@ -64,9 +64,9 @@ EmailPicker.BackgroundColor : 取得 EmailPicker 背景顏色
 
 Set EmailPicker.BackgroundColor : 設定 EmailPicker 背景顏色
 
-!
+![](/images/29391741c3893e53.png)
 
-!
+![](/images/36c5f2feac6bbbbb.png)
 
 Height
 
@@ -88,7 +88,7 @@ FontSize
 
 設定文字大小。
 
-!
+![](/images/7043f9e98ee28aee.png)
 
 Width
 
@@ -98,9 +98,9 @@ EmailPicker.Width：取得 EmailPicker 現在寬度(integer)
 
 Set EmailPicker.Width：設定 EmailPicker 寬度
 
-!
+![](/images/bc4b8c19fb3383c5.png)
 
-!
+![](/images/04c328ffc2e7c85a.png)
 
 FontTypeface
 
@@ -120,9 +120,9 @@ GotFocus
 
 when EmailPicker.GotFocus : 當指頭移到 EmailPicker 之上，代表現在可以點選本元件時呼叫本事件。
 
-!
+![](/images/43ea0a63ea38bf74.png)
 
-!
+![](/images/1dc59ea9245e1c1d.png)
 
 LostFocus
 
@@ -132,4 +132,4 @@ TextAlignment
 
 設定文字對齊（左、中、右）。
 
-!
+![](/images/bb5acf8341435b45.png)

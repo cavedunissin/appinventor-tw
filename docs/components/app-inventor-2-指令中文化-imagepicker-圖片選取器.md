@@ -28,7 +28,7 @@ ImagePicker.Visible ：取得 ImagePicker 現在是否可被看見(boolean)
 
 Set ImagePicker.Visible：設定 ImagePicker 為可/不可被看見
 
-!
+![](/images/f3dd0482e813858b.png)
 
 Height
 
@@ -38,9 +38,9 @@ ImagePicker.Height：取得 ImagePicker 現在高度(integer)
 
 Set ImagePicker.Height：設定 ImagePicker 高度
 
-!
+![](/images/cd34e8ee40d9930c.png)
 
-!
+![](/images/5a29e20544a43312.png)
 
 Enabled
 
@@ -58,9 +58,9 @@ ImagePicker.Width：取得 ImagePicker 現在寬度(integer)
 
 Set ImagePicker.Width：設定 ImagePicker 寬度
 
-!
+![](/images/80121b483e670c77.png)
 
-!
+![](/images/498ecdd218cd0c4c.png)
 
 FontBold
 
@@ -70,9 +70,9 @@ ShowFeedback
 
 於背景設定一個視覺化的按鈕
 
-!
+![](/images/941646594b792ed9.png)
 
-!
+![](/images/d3a5d42d8e8e328c.png)
 
 FontItalic
 
@@ -84,9 +84,9 @@ Open
 
 Call ImagePicker.Open :開啟 Imagepicker，效果同使用者親自點選一樣。
 
-!
+![](/images/2038b7bceeded060.png)
 
-!
+![](/images/be60d26915401bbc.png)
 
 FontSize
 
@@ -102,9 +102,9 @@ AfterPicking
 
 AfterPicking : 使用者點選 ImagePicker 中某項目完成後呼叫本事件。
 
-!
+![](/images/d628d590e315cb6f.png)
 
-!
+![](/images/5a2bbe0b900e726e.png)
 
 FontTypeface
 
@@ -122,15 +122,15 @@ BeforePicking
 
 BeforePicker : 使用者點選 ImagePicker，但還沒點選某項目時呼叫本事件。
 
-!
+![](/images/868080816416e270.png)
 
 GotFocus
 
 GotFocus : 當指頭移到 ImagePicker 之上，代表現在可以點選本元件時呼叫本事件。
 
-!
+![](/images/6fadb95a7ed95496.png)
 
-!
+![](/images/01a0e3d537bc98bb.png)
 
 Text
 
@@ -144,9 +144,9 @@ LostFocus 
 
 LostFocus : 當指頭移出 ImagePicker，代表不能點選本元件時呼叫本事件。
 
-!
+![](/images/3736c920da78b7d4.png)
 
-!
+![](/images/afbc20056a75d3ba.png)
 
 TouchDown(number x, number y)
 
@@ -164,12 +164,12 @@ Set ImagePicker.TextColor  ：設定 ImagePicker 的文字顏色。
 
 ImagePicker.TextColor ：取得 ImagePicker 現在的文字顏色。
 
-!
+![](/images/da904990c5d60668.png)
 
 TouchUp(number x, number y)
 
 When ImagePicker.Up : 當使用者點擊 ImagePicker，手指離開 ImagePicker 時回傳（x,y）座標代表使用者手指離開的位置。
 
-!
+![](/images/caa8c098dbbb025d.png)
 
-!
+![](/images/5af096755b90f544.png)

@@ -166,11 +166,11 @@ void loop() {  //重複執行區塊
 
 連接方式
 
-!
+![](/images/1e79b8fd6ff40ea7.png)
 
 實際畫面
 
-!
+![](/images/d022bd22bff2160b.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/14dQRo_1_LuGQKS66cR5chKAcKTKNtkzb)

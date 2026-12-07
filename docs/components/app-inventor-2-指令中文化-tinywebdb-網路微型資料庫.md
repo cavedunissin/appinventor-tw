@@ -24,9 +24,9 @@ WebServiceError(text message)
 
 when TinyWebDB.WebServiceError : 表示與網路伺服器通訊時信號發生錯誤。
 
-!
+![](/images/aeb96615af358cb2.png)
 
-!
+![](/images/66a6a78c5963754f.png)
 
 方法
 
@@ -34,7 +34,7 @@ GetValue(text tag)
 
 TinyWebDB.GetValue : 要求網路伺服器取得指定標籤下的指定數值，如果該標籤下沒有儲存任何數值，則網路伺服器會自行決定要回傳什麼，此元件會接收任何回傳的資料。
 
-!
+![](/images/1618b4f0b4112f2b.png)
 
 事件
 
@@ -46,12 +46,12 @@ StoreValue(text tag, any valueToStore)
 
 TinyWebDB.StoreValue : 要求網路伺服器儲存指定標籤下的指定數值。
 
-!
+![](/images/3633ecb8b19051a3.png)
 
-!
+![](/images/399c10e908272a55.png)
 
 ValueStored()
 
 when TinyWebDB.ValueStored : 表示 ValueStored 伺服器請求的事件已達成。
 
-!
+![](/images/8d01f5d9bb352508.png)

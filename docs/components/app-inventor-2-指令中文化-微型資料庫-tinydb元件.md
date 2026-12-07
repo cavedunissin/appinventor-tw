@@ -40,24 +40,24 @@ GetTags
 
 TinyDB1.GetTags : 取得現在的標籤
 
-!
+![](/images/970a5a85253f86cc.png)
 
 GetValue
 
 TinyDB1.GetValue : 取得指定標籤下的資料，tag 參數必須是為文字字串；如果其下沒有任何資料，則傳回valueIfTagNotThere下的字串。
 
-!
+![](/images/f5fbccc8a7a67f63.png)
 
 StoreValue
 
 TinyDB1.StoreValue : 在指定標籤下的儲存一筆資料，tag 參數必須是為文字字串；valueToStore 可以為字串或清單。
 
-!
+![](/images/c6e083eb3906d944.png)
 
-!
+![](/images/ba842c7d82163599.png)
 
 ClearTag
 
 TinyDB1.ClearTag : 清除標籤，tag 參數必須是為文字字串
 
-!
+![](/images/f0f68f0f5b709463.png)

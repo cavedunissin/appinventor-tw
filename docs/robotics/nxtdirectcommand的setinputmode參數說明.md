@@ -16,7 +16,7 @@ title: "NxtDirectCommand的SetInputMode參數說明"
 
 延伸閱讀：[[CAVE專欄] 輕鬆使用Android裝置控制樂高機器人：感測器面板](http://pansci.tw/archives/15625)
 
-!
+![](/images/3b58e63df329d1a2.jpg)
 
 詳細參數請看以下說明：
 

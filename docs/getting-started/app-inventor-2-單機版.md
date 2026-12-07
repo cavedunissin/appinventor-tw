@@ -10,10 +10,10 @@ title: "App Inventor 2 單機版"
 
 2. 在解壓縮的資料夾中點選 WinStartAIServer.cmd 即可，會跳出一個 cmd 視窗，最後看到 [Dev App Server is running] 就啟動了
 
-!
+![](/images/8b4bb832e449460f.jpg)
 
-!
+![](/images/f4f400497a60940c.png)
 
 3.  在瀏覽器中輸入 localhost:8888  就可以登入任意帳號，登入後即可看到熟悉的 App Inventor 介面。您可以下載 .aia 原始檔，如果要包 .apk 要另外執行 WinStartBuildServer.cmd，但是包 .apk 檔的時間會比較久。
 
-!
+![](/images/205f1a9b91facd20.jpg)

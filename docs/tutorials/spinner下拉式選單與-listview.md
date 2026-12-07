@@ -10,11 +10,11 @@ source code 請在本頁面下方下載
 
 執行程式之後，點選Spinner 就可以看到其內容，請注意在此無法客製化Spinner內容。
 
-!
+![](/images/9c965eb1f65ed826.png)
 
-!
+![](/images/27b58ca40a1c84dd.png)
 
-!
+![](/images/3eb61123d85f8d9c.png)
 
 Spinner 與 ListView 都需要用一個 List 作為其內容。您可以直接寫好或是在程式中動態加入都可以。
 
@@ -22,9 +22,9 @@ Spinner 與 ListView 都需要用一個 List 作為其內容。您可以直接�
 
 ListView 需要設定高度，不然會沒辦法看到所有的內容。不過別擔心，ListView是可以上下拉動的。
 
-!
+![](/images/2708d080e327fad4.png)
 
-!
+![](/images/b303286d8aeedf02.png)
 
 Spinner 被點選之後，使用Notifier 來跳出一個小視窗來顯示所選擇的結果。
 

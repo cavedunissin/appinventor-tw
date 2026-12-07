@@ -40,7 +40,7 @@ PhoneNumberPicker.Text ：取得 PhoneNumberPicker 的文字內容。
 
 Set PhoneNumberPicker.Text ：設定 PhoneNumberPicker 的文字內容。
 
-!
+![](/images/565974ac1066fe99.png)
 
 TextAlignment
 
@@ -54,9 +54,9 @@ Set PhoneNumberPicker.TextColor  ：設定 PhoneNumberPicker 的文字顏色。
 
 PhoneNumberPicker.TextColor ：取得 PhoneNumberPicker 現在的文字顏色。
 
-!
+![](/images/e56d37f3baf40bbe.png)
 
-!
+![](/images/5f1e8820eb7f1d7b.png)
 
 PhoneNumberList
 
@@ -72,9 +72,9 @@ PhoneNumberPicker.Visible ：取得 PhoneNumberPicker 現在是否可被看見(b
 
 Set PhoneNumberPicker.Visible：設定 PhoneNumberPicker 為可/不可被看見
 
-!
+![](/images/ba3e8ddda815b8c6.png)
 
-!
+![](/images/a7e101fff7e58380.png)
 
 ShowFeedback
 
@@ -88,7 +88,7 @@ PhoneNumberPicker.Height：取得 PhoneNumberPicker 現在高度(integer)
 
 Set PhoneNumberPicker.Height：設定 PhoneNumberPicker 高度
 
-!
+![](/images/2469cf6fbb1f144d.png)
 
 Enabled
 
@@ -98,9 +98,9 @@ PhoneNumberPicker.Enabled：取得 PhoneNumberPicker 現在是否可使用(boole
 
 Set PhoneNumberPicker.Enabled：設定 PhoneNumberPicker 為可/不可使用
 
-!
+![](/images/68617d4211282039.png)
 
-!
+![](/images/cadc0300ee12675f.png)
 
 Width
 
@@ -118,9 +118,9 @@ PhoneNumberPicker.Image：取得 PhoneNumberPicker 的底圖。
 
 Set PhoneNumberPicker.Image：設定 PhoneNumberPicker 的底圖。
 
-!
+![](/images/e4db684950e73267.png)
 
-!
+![](/images/829dccceb44de2c9.png)
 
 方法
 
@@ -136,9 +136,9 @@ PhoneNumberPicker.BackgroundColor : 取得 PhoneNumberPicker 背景顏色
 
 Set PhoneNumberPicker.BackgroundColor : 設定 PhoneNumberPicker 背景顏色
 
-!
+![](/images/24e8031b8630b454.png)
 
-!
+![](/images/bda7fff9ab25b022.png)
 
 事件
 
@@ -152,9 +152,9 @@ ContactName
 
 PhoneNumberPicker.ContactName : 取得聯絡人名稱。
 
-!
+![](/images/fe2b98b966194049.png)
 
-!
+![](/images/3ece1fc04eb26deb.png)
 
 BeforePicking()
 
@@ -166,15 +166,15 @@ EmailAddress
 
 PhoneNumberPicker.EmailAddress : 取得聯絡人的電子郵件地址。
 
-!
+![](/images/bb5896dc48b22dcb.png)
 
 GotFocus()
 
 when PhoneNumberPicker.GotFocus : 當指頭移到 PhoneNumberPicker 之上，代表現在可以點選本元件時呼叫本事件。
 
-!
+![](/images/bd60806677041d72.png)
 
-!
+![](/images/4dfbd7abc21b258a.png)
 
 PhoneNumber
 
@@ -186,9 +186,9 @@ LostFocus()
 
 when PhoneNumberPicker.GotFocus : 當指頭移出 PhoneNumberPicker，代表不能點選本元件時呼叫本事件。
 
-!
+![](/images/73f756b299f42542.png)
 
-!
+![](/images/a267fa3816a0bb8f.png)
 
 Picture
 
@@ -200,15 +200,15 @@ TouchDown(number x, number y)
 
 When PhoneNumberPicker.TouchDown : 當使用者點擊 PhoneNumberPicker 時，手指放置在 PhoneNumberPicker 上，並讓手指留在那裏，回傳（x,y）座標代表使用者所點擊的位置。
 
-!
+![](/images/24ecbe25de44f8d3.png)
 
 FontBold
 
 設定文字粗體。
 
-!
+![](/images/80b4d47da83e7ce6.png)
 
-!
+![](/images/70810b601ba5e106.png)
 
 TouchUp(number x, number y)
 
@@ -218,12 +218,12 @@ FontItalic
 
 設定文字斜體。
 
-!
+![](/images/23d97864deda6fd0.png)
 
-!
+![](/images/e878e72b9f538abe.png)
 
 FontSize
 
 設定文字大小。
 
-!
+![](/images/d12045af7bd8f520.png)

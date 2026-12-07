@@ -6,11 +6,11 @@ title: "機器人自走車"
 
 說明:使用AppInventor經由Bluetooth控制Motoduino自走車
 
-!
+![](/images/a21a5842018c0bcc.png)
 
 Motoduino端程式如附件Mduino_car.txt
 
-!
+![](/images/8f3161d576a1fb15.png)
 
 由BluetoothClient.SendText傳送方向指令到Motoduino端，接收後進行動作
 

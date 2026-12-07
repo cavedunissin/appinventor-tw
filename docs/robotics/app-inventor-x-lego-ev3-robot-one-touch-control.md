@@ -22,15 +22,15 @@ Core component of this project:
   1. rubber tires, x2
   1. Lego parts
 
-!
+![](/images/1779b98962e06f50.png)
 
-!
+![](/images/a554659407759c68.png)
 
-!
+![](/images/974809b4c348b331.png)
 
 Please assemble your robot like Figure 1, if you are not familiar with Lego brick,[ please check this assembly tutorial](https://docs.google.com/a/cavedu.com/viewer?a=v&pid=sites&srcid=Y2F2ZWR1LmNvbXxsYWJ8Z3g6NWEzNmI2YTIwYTExZTNlMg) (use lesser parts) or[ Lego Official TRACK3R building tutorial](https://lc-www-live-s.legocdn.com/r/www/r/mindstorms/-/media/franchises/mindstorms%202014/downloads/bi/31313_track3r_2016.pdf?l.r2=746618505) (use far more parts). If your robot looks a little different, that’s fine.  Just make sure the two motors (attach to port B and C) are on the opposite side of robot. This kind of robot base is called a differential drive platform because the robot’s behavior can be easily adjusted according to the motor speed. For instance, the robot will go forward with both motors moving at the same speed and will turn right with the left motor moving a little slower than the right motor.
 
-!
+![](/images/de137e7c8ebc9e69.png)
 
 Figure 1a. dual-wheel robot platform     
 
@@ -38,21 +38,21 @@ Figure 1b. Use tracks to make your robot cooler (Image source: Lego.com)
 
 Take a look of a real cool Lego robot!  
 
-!
+![](/images/5caabb08ca4effda.png)
 
-!
+![](/images/a25fa83a5f2be2fe.jpg)
 
-!
+![](/images/1624325ca0c18828.jpg)
 
-!
+![](/images/8f189af95c464dad.jpg)
 
 Figure 1c~1e. physical photo of Lego track robot.
 
 Power on your EV3 and pair it with your Android phone (default key: 1234). You can check whether the robot’s EV3 is on with the Bluetooth icon at the upper-left screen corner.
 
-!
+![](/images/fb274137390b3d59.png)
 
-!
+![](/images/730ac44484564382.png)
 
 Figure 1c, 1d. Check EV3 Bluetooth is turned on.
 
@@ -72,7 +72,7 @@ There is a canvas with a ball component inside, user can drag this ball to drive
 
 Note: Ball1 is in Canvas1, since we set its Visible property to false, then you can not see it on Designer.
 
-!
+![](/images/bec58dcee775e0fa.png)
 
 Figure 2. Designer
 
@@ -93,7 +93,7 @@ This project used several variables:
   - speedL: the final computed result for left motor(connect to Ev3’s C port) speed, , derived from theta and r.
   - speedR: the final computed result for right motor(connect to Ev3’s B port) speed, derived from theta and r.
 
-!
+![](/images/c4cf6d58a1aed11a.png)
 
 Figure 3.
 
@@ -103,11 +103,11 @@ We use a ListPicker to show paired devices with your Android device and connect 
 
 Before we click the Listpicker, we must set its elements first(ListPicker1.BeforePicking event). Here we have to set its element to paired devices (BluetoothClient1.AddressAndNames).  
 
-!
+![](/images/51f714ba7792ea1d.png)
 
 [
 
-!
+![](/images/2f39a1f625518404.png)
 
 ](https://i1.wp.com/blog.cavedu.com/wp-content/uploads/2016/04/Screenshot_2016-04-15-14-50-53-02.png)
 
@@ -115,7 +115,7 @@ Figure 4a. Initialize and what’s inside the ListPicker
 
  Click to open the ListPicker, we are going to connect (BluetoothClient1.Connect) our paired EV3 by selecting it (ListPicker1.AfterPicking). If connect successfully, Listpicker will be disabled, and Ball1 will show up at the center of Canvas, means user can touch the canvas to drive the robot.
 
-!
+![](/images/ae8d1c2e73829cc7.png)
 
 Figure 4b. Select an item to connect to Lego EV3
 
@@ -155,9 +155,9 @@ Figure 5a.
   - theta: atan (( _Y/_X) ) - 45
   - r: square root of (_X)2 + (_Y)2
 
-!
+![](/images/735533019ddcb883.png)
 
-!
+![](/images/f80b32cf9bb9c7fa.png)
 
 Figure 5b.
 
@@ -171,7 +171,7 @@ Figure 5b.
 
   - speedL: cos(theta * r)
 
-!
+![](/images/1738889eb54c44be.png)
 
 Figure 5c.
 
@@ -181,13 +181,13 @@ Figure 5c.
 
 Use Ev3Motor.RotateIndefinitely command to control rightmotor(B) and left motor (C).
 
-!
+![](/images/78447a019570cb5d.png)
 
 Figure 5d.
 
 Finally, our Canvas.Dragged event is finished:
 
-!
+![](/images/8c509f01e9c10243.png)
 
 Figure 5e.
 
@@ -195,7 +195,7 @@ Figure 5e.
 
 In our case, we wish the robot will stop when our finger is no longer touch the screen. Therefore in Canvas.TouchUp event, we use two Ev3Motor.Stop(set useBrake to true) command to stop two motors and let the ball component return to the canvas center.
 
-!
+![](/images/fa96d943d7307e80.png)
 
 Figure 6. Set power variable to slider’s thumb position.
 
@@ -203,7 +203,7 @@ Figure 6. Set power variable to slider’s thumb position.
 
 When Button_Disconnect is pressed (Button_Disconnect.Click event), we tell BluetoothClient to disconnect from EV3 brick and set listpicker and ball to original status, ready for the next connection. Like Figure 8.
 
-!
+![](/images/1a8199f9235ce28a.png)
 
 Figure 7. Disconnect from Bluetooth device
 
@@ -215,9 +215,9 @@ App starts up like Figure 9, please click Connect ListPicker and select your EV3
 
 Click Disconnect button to close the Bluetooth connection with EV3,
 
-!
+![](/images/7da4a6e433b004b0.png)
 
-!
+![](/images/dc8401cef720c48a.png)
 
 Figure9a.  robot goes forward with left/right motor speed (51, 56)
 

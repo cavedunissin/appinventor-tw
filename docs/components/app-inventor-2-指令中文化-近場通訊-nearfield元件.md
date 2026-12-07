@@ -38,4 +38,4 @@ TagWritten
 
 標籤寫入完畢時，呼叫本事件並執行內容。
 
-!
+![](/images/cd0658f853aecc6c.png)

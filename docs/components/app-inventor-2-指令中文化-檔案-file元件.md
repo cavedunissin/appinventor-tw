@@ -26,9 +26,9 @@ ReadFrom(text fileName)
 
 /sdcard/AppInventor/data 中的檔案。
 
-!
+![](/images/49760a687306d9eb.png)
 
-!
+![](/images/a3e7fbcd6e0d2da4.png)
 
 SaveFile(text text, text fileName)
 
@@ -44,9 +44,9 @@ AppendToFile(text text, text fileName)
 
 將文字加入指定文字檔的末端，如果檔名不存在的話會自動新增一個。請參考 SaveFile 指令來看看檔案寫入的位置。
 
-!
+![](/images/fb3e474527121d8a.png)
 
-!
+![](/images/67bf68a4f7b7d783.png)
 
 Delete(text fileName)
 
@@ -56,4 +56,4 @@ Delete(text fileName)
 
 以 // 雙斜線開頭的檔案路徑是不對的，因為 assets 檔案無法刪除。
 
-!
+![](/images/bc64a78ccd6b16fd.png)

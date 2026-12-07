@@ -42,7 +42,7 @@ TableArrangement.Height : 取得 TableArrangement 現在高度(integer)
 
 Set TableArrangement.Height : 設定 TableArrangement 高度
 
-!
+![](/images/daf8bd038890d90c.png)
 
 Width
 
@@ -52,6 +52,6 @@ TableArrangement.Width : 取得 TableArrangement 現在寬度(integer)
 
 Set TableArrangement.Width : 設定 TableArrangement 寬度
 
-!
+![](/images/159da653275c7f98.png)
 
-!
+![](/images/339c53fb41c1d83a.png)

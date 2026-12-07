@@ -10,13 +10,13 @@ App Inventor是什麼？
 
     App Inventor於 2012年1月1日移交給[麻省理工學院行動學習中心](http://web.mit.edu/press/2011/mit-launches-new-center-for-mobile-learning.html)，並已於3月4日公佈使用。
 
-!
+![](/images/f17a253afc24b154.jpg)
 
 開發一個App Inventor 程式就從您的網路瀏覽器開始，您首先要設計程式的外觀。接著是設定程式的行為，這部分就像玩樂高積木一樣簡單有趣。最後只要將手機與電腦連線，剛出爐熱騰騰的程式就會出現在您的手機上了。
 
-!
+![](/images/fd58ac17e432b8e9.png)
 
-!
+![](/images/aeb1e1ad16c534ab.png)
 
 App Inventor 讓您可在網路瀏覽器上來開發Android手機應用程式，開發完成的程式可下載到實體手機或在模擬器上執行。App Inventor 伺服器會儲存您的工作進度還會協助您管理專案進度。請注意App Inventor仍持續開發與更新，並不定期推出新的元件。
 

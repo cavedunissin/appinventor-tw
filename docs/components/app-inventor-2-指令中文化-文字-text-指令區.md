@@ -86,4 +86,4 @@ replace all
 
 將原字串以新的子字串取代後回傳新的字串。
 
-!
+![](/images/3afa7e7cb4b62c72.png)

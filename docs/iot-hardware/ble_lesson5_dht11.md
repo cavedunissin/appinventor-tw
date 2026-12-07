@@ -14,7 +14,7 @@ Part List
 
 3.[ Grove - Temperature&amp;Humidity Sensor Pro](http://seeedstudio.com/depot/Grove-TemperatureHumidity-Sensor-Pro-p-838.html). Special article in this series will be used Grove sensor kit for Arduino kit to produce, because MIT App Inventor also use this as the main teaching kit.
 
-!
+![](/images/8c2cbbbeaf76abd9.jpg)
 
 This article's concept is as same as the previous one:[ [App Inventor IoT ] Lesson 4: 4-axis robotarm](/robotics/app-inventor-iot-lesson-4-4-axis-robotarm). The difference between the two is the read of analog pin. One is Arduino A0 analog pin, and the other is the temperature and humidity sensor readings element. This article will continue to read the temperature and humidity sensors, and displayed on the screen corresponding to the App Inventor Label.Please refer to the following instructions :
 

@@ -30,7 +30,7 @@ Label1.Width : 取得 Label 現在寬度(integer)
 
 Set Label1.Width : 設定 Label 寬度
 
-!
+![](/images/71ed741e86fe713b.png)
 
 Text 
 
@@ -40,9 +40,9 @@ Label1.Text ：取得 Label 的文字內容。
 
 Set Label1.Text ：設定 Label 的文字內容。
 
-!
+![](/images/94cf63875e1c4594.png)
 
-!
+![](/images/a23557f69e98a7eb.png)
 
 FontBold
 
@@ -72,9 +72,9 @@ Set Label1.TextColor  ：設定 Label 的文字顏色。
 
 Label1.TextColor ：取得 Label 現在的文字顏色。
 
-!
+![](/images/a31fba5836820b71.png)
 
-!
+![](/images/368f8b994c43b4fa.png)
 
 Visible 
 
@@ -96,6 +96,6 @@ Label1.Height : 取得 Label 現在高度(integer)
 
 Set Label1.Height : 設定 Label 高度
 
-!
+![](/images/22877a55009d1179.png)
 
-!
+![](/images/0f87c21f5d85cee9.png)

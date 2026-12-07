@@ -34,15 +34,15 @@ Pressed
 
 when NxtTouchSensor.Pressed : 當觸摸感應器被按下時呼叫本事件。
 
-!
+![](/images/95976d27fd6dd8e2.png)
 
 Released
 
 when NxtTouchSensor.Released : 當觸摸感應器被放開時呼叫本事件
 
-!
+![](/images/c3b9a2e3c4de8d9f.png)
 
-!
+![](/images/5fca0aaf532e8101.png)
 
 方法
 
@@ -58,6 +58,6 @@ NxtTouchSensor.ReleasedEventEnabled：取得是否可呼叫Released 事件。
 
 Set NxtTouchSensor.ReleasedEventEnabled：設定是否可呼叫Released 事件。
 
-!
+![](/images/69634afe17c65527.png)
 
-!
+![](/images/dee261d386cc0df7.png)

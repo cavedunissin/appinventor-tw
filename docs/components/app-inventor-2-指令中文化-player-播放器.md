@@ -32,7 +32,7 @@ IsPlaying
 
 player.IsPlaying : 取得 player 是否正在播放
 
-!
+![](/images/002394b33afe1256.png)
 
 方法
 
@@ -40,15 +40,15 @@ Pause
 
 player.Pause : 暫停播放聲音或影片。
 
-!
+![](/images/edc723f468aab5fc.png)
 
 Start
 
 player.Start : 開始播放聲音或影片。
 
-!
+![](/images/3e94a7cefad75a63.png)
 
-!
+![](/images/604650873ec623b0.png)
 
 Stop
 
@@ -60,15 +60,15 @@ Volume
 
 Set player.Volume : 設定 player 播放的聲音大小
 
-!
+![](/images/123a4dab72447cbc.png)
 
 Vibrate(number milliseconds) 
 
 player.Vibrate : 使手機震動，需指定震動時間，單位為毫秒。
 
-!
+![](/images/82af33c268c8a363.png)
 
-!
+![](/images/025a34381f5926c3.png)
 
 PlayOnlyInForeground
 
@@ -84,9 +84,9 @@ OtherPlayerStarted()
 
 When Player.OtherPlayerStarted : 當播放途中(不論暫停或是播放中)若有其他播放器開始播放則觸發此事件。
 
-!
+![](/images/211ddec5e17ce0f0.png)
 
-!
+![](/images/e133f10095e91854.png)
 
 Loop
 
@@ -100,6 +100,6 @@ Completed()
 
 When Player.Completed : 當即將播放完畢時觸發此事件。
 
-!
+![](/images/b3d7fbc4f5dacf7a.png)
 
-!
+![](/images/f415e8dbad088199.png)

@@ -26,7 +26,7 @@ Longitude
 
 LocationSensor.Longitude：Android 裝置所在位置的經度。
 
-!
+![](/images/7055a156655de76a.png)
 
 ProviderLocked 
 
@@ -36,9 +36,9 @@ LocationSensor.ProviderLocked：取得Android 裝置是否鎖定現在的服務�
 
 Set LocationSensor.ProviderLocked：設定Android 裝置鎖定現在的服務提供者。
 
-!
+![](/images/e479864bb795ee58.png)
 
-!
+![](/images/8f4a0184a8d51fa5.png)
 
 ProviderName 
 
@@ -52,9 +52,9 @@ Altitude
 
 LocationSensor.Altitude：回傳 Android 裝置海拔的高度，視硬體支援程度而定。
 
-!
+![](/images/c48117fd2c5de005.png)
 
-!
+![](/images/e3598963f770235d.png)
 
 AvailableProviders
 
@@ -68,15 +68,15 @@ LocationSensor.DistanceInterval : 取得 LocationSensor 的距離間隔
 
 Set LocationSensor.DistanceInterval : 設定 LocationSensor 的距離間隔
 
-!
+![](/images/1792f01993fece7e.png)
 
 CurrentAddress
 
 LocationSensor.CurrentAddress：回傳 Android 裝置所在地的地址。
 
-!
+![](/images/996959f47831442b.png)
 
-!
+![](/images/67aaac6c95bc7bbb.png)
 
 TimeInterval
 
@@ -94,9 +94,9 @@ LocationSensor.Enabled：取得位置感應器現在是否可使用(boolean)
 
 Set LocationSensor.Enabled：設定位置感應器為可/不可使用
 
-!
+![](/images/498070128b913988.png)
 
-!
+![](/images/61e39c2d08a834da.png)
 
 事件
 
@@ -110,9 +110,9 @@ HasAccuracy
 
 LocationSensor.HasAccuracy：本 Android 裝置可以回傳精度。
 
-!
+![](/images/2b0c4be915afcfbb.png)
 
-!
+![](/images/b73c9da25e213e13.png)
 
 HasAltitude
 
@@ -124,9 +124,9 @@ StatusChanged（text provider, text status）
 
 when LocationSensor.StatusChanged : Android 裝置的服務提供者改變時呼叫本事件。
 
-!
+![](/images/6f858fd6f9e0aff6.png)
 
-!
+![](/images/b18922cb463ab0d8.png)
 
 HasLongitudeLatitude
 
@@ -140,18 +140,18 @@ LatitudeFromAddress（text locationName）
 
 LocationSensor.LatitudeFromAddress : 回傳指定地址的緯度。
 
-!
+![](/images/d8d5362fb25a031d.png)
 
 Latitude
 
 LocationSensor.Latitude：取得Android 裝置所在位置的緯度。
 
-!
+![](/images/d77c77344a82b083.png)
 
-!
+![](/images/b9d312705fc46c58.png)
 
 LongitudeFromAddress（text locationName）
 
 LocationSensor.LongitudeFromAddress : 回傳指定地址的經度。
 
-!
+![](/images/d981d09512efb788.png)

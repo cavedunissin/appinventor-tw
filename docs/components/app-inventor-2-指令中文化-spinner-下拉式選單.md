@@ -18,15 +18,15 @@ SelectionIndex
 
 使用者所選擇項目的索引號碼，由1開始。如果未選擇任何項目，則本值為 0 。
 
-!
+![](/images/770a83b5bc2fc5e6.png)
 
 Visible
 
 設定本元件在螢幕上是否可視。True 為可視，False為隱藏本元件。
 
-!
+![](/images/23d39faec4088b81.png)
 
-!
+![](/images/1d21609baca0bbd0.png)
 
 ElementsFromString
 
@@ -36,9 +36,9 @@ Width
 
 元件寬度 （x軸像素）。
 
-!
+![](/images/bb5ebbfaa1e41b28.png)
 
-!
+![](/images/a3dcf0223bdae968.png)
 
 Height
 
@@ -50,15 +50,15 @@ AfterSelecting(text selection)
 
 當使用者從下拉清單中選擇某個項目之後，自動呼叫本事件。
 
-!
+![](/images/70f90c2cc142ae76.png)
 
 Prompt
 
 設定跳出視窗的 Title 文字內容。
 
-!
+![](/images/d21ce07b2b828889.png)
 
-!
+![](/images/78c50641af12976b.png)
 
 方法
 
@@ -70,6 +70,6 @@ Selection
 
 回傳spinner被點選的項目。
 
-!
+![](/images/a1fe6fdc5a8c6ac4.png)
 
-!
+![](/images/31f85132ff37ff6c.png)

@@ -35,9 +35,9 @@ MIT App Inventor對於程式教育的重要性
 
 對於教學者來說，能使用同一套程式語言完成兩大智慧型手機平台是非常方便且便利的，學生在學習過程中可以深刻體會Android與iOS系統的異同之處。MIT App Inventor團隊致力於搭起Android與iOS之間的橋樑，也期待您的支持。
 
-!
+![](/images/412c6a7b4e805b02.png)
 
-!
+![](/images/972d4559ac83f861.png)
 
 感謝方式
 

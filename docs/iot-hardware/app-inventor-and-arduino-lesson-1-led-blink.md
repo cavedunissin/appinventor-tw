@@ -20,7 +20,7 @@ Part List
 
 3. Bluetooth module (We use JY-MCU04 or JY-MCU05)
 
-!
+![](/images/6ddcf94160c84126.png)
 
 4. Breadboard, x1
 
@@ -50,7 +50,7 @@ First you must pair the Bluetooth module with your Android phone. After you conn
 
 There is only BTList which is enabled when you first open the app. Please click BTList, it will show all paired Bluetooth devices on your phone(image below).
 
-!
+![](/images/3a510c716dc46f8a.png)
 
 Please click the name of your module, it should take 1~2 seconds to connect and back the main screen. You can see that the [LED Turn On] button is now clickable and the module's LED is keep lighted up. Just click the button, the LED on Arduino will light up and the button's text will become "LED Turn Off". Click again will turn off the LED and switch back the button text. 
 
@@ -84,7 +84,7 @@ After that is a switch case, we use the first char Arduino read (cmmd[0] ) to de
 
 Back to  App Inventor, you can change the trigger event form button to other components such as sensors or Google Speech recognize services. Using two exclusive conditions to send out two instructions, you don't have to modify Arduino's sketch at all !
 
-!
+![](/images/a3368c718b87a55a.png)
 
 #include &lt;SoftwareSerial.h&gt;#include &lt;Wire.h&gt;//import necessary libraries: SoftwareSerial, Wire  SoftwareSerial I2CBT(11,10);//define PIN11 and PIN10 as RX and TX void setup() {   Serial.begin(9600); //set USB baudrate: 9600   I2CBT.begin(57600);     //BT baudrate: 57600(Warning!! baudrate of each BT module may differ, 
 

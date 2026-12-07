@@ -16,9 +16,9 @@ number
 
 比較兩個指定數字的等於、不等於、小於、小於等於、大於與大於等於關係。如果滿足回傳true，否則回傳false。
 
-!
+![](/images/bdb8c116d3de0562.png)
 
-!
+![](/images/0fd1a7b2698fe047.png)
 
 +
 
@@ -132,16 +132,16 @@ is a number?
 
 指定物件如果為數字，回傳true，反之回傳false。
 
-!
+![](/images/088d67ce067ac8cd.png)
 
-!
+![](/images/5186ed0869206066.png)
 
-!
+![](/images/ca0694b8e8e359b9.png)
 
-!
+![](/images/f3c8521df9b0e6a2.png)
 
-!
+![](/images/b3b9d8da55960209.png)
 
-!
+![](/images/b9e4840754acb3a5.png)
 
-!
+![](/images/cfd8e9e61caa7fb5.png)

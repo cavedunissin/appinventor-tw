@@ -28,6 +28,6 @@ initialize local (name) to in (return)
 
 同上，只是多了回傳值欄位。
 
-!
+![](/images/9f381981ff666f76.png)
 
-!
+![](/images/fb57858784b8637e.png)

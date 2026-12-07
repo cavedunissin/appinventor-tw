@@ -36,7 +36,7 @@ TextBox1.Height : 取得 TextBox 現在高度(integer)
 
 Set TextBox1.Height : 設定 TextBox 高度
 
-!
+![](/images/c58cea81eb65d69b.png)
 
 Width 
 
@@ -46,9 +46,9 @@ TextBox1.Width : 取得 TextBox 現在寬度(integer)
 
 Set TextBox1.Width : 設定 TextBox 寬度
 
-!
+![](/images/a6e524a6219a1352.png)
 
-!
+![](/images/b9aa526f87e4a9db.png)
 
 TextAlignment 
 
@@ -70,9 +70,9 @@ TextBox1.Enabled ：取得TextBox現在是否可輸入文字(boolean)
 
 Set TextBox1.Enabled ：設定TextBox為可/不可輸入文字
 
-!
+![](/images/b7f98780c052b4cb.png)
 
-!
+![](/images/87b5abff41fe13fe.png)
 
 HideKeyboard 
 
@@ -104,7 +104,7 @@ TextBox1.NumbersOnly ：取得TextBox現在是否可輸入數字(boolean)
 
 Set TextBox1.NumbersOnly ：設定TextBox為可/不可輸入數字
 
-!
+![](/images/a4808b6c1818f202.png)
 
 Hint 
 
@@ -114,7 +114,7 @@ TextBox1.Hint ：取得 TextBox 提示的文字內容。
 
 Set TextBox1.Hint ：設定 TextBox 提示的文字內容。
 
-!
+![](/images/43ee66514eab480d.png)
 
 Visible 
 
@@ -124,9 +124,9 @@ TextBox1.Visible ： 取得 TextBox 現在是否可被看見(boolean)
 
 Set TextBox1.Visible ： 設定 TextBox 為可/不可被看見
 
-!
+![](/images/cc7582ec01844fb6.png)
 
-!
+![](/images/dd29d944a5125de4.png)
 
 Multiline
 
@@ -142,9 +142,9 @@ GotFocus() 
 
 當指頭移到TextBox之上，代表現在可以點選本元件時呼叫本事件。
 
-!
+![](/images/85f6c5bf01bae65b.png)
 
-!
+![](/images/df1b86effed1a04b.png)
 
 LostFocus() 
 
@@ -158,6 +158,6 @@ TextBox1.Text ：取得 TextBox 的文字內容。
 
 Set TextBox1.Text ：設定 TextBox 的文字內容。
 
-!
+![](/images/a9732c9c412294c3.png)
 
-!
+![](/images/4213f46844e3d1d5.png)

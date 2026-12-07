@@ -40,7 +40,7 @@ ContactPicker.Text ：取得 ContactPicker 的文字內容。
 
 Set ContactPicker.Text ：設定 ContactPicker 的文字內容。
 
-!
+![](/images/57ffa7a6d181b55c.png)
 
 TextAlignment 
 
@@ -54,9 +54,9 @@ Set ContactPicker.TextColor  ：設定 ContactPicker 的文字顏色。
 
 ContactPicker.TextColor ：取得 ContactPicker 現在的文字顏色。
 
-!
+![](/images/69cb598c9906458a.png)
 
-!
+![](/images/6f0b26c083090e27.png)
 
 PhoneNumber
 
@@ -72,9 +72,9 @@ ContactPicker.Visible ：取得 ContactPicker 現在是否可被看見(boolean)
 
 Set ContactPicker.Visible：設定 ContactPicker 為可/不可被看見
 
-!
+![](/images/7418bfbc1e7fc4e1.png)
 
-!
+![](/images/80e46e8a15b5f6b7.png)
 
 PhoneNumberList
 
@@ -90,15 +90,15 @@ ContactPicker.Width：取得 ContactPicker 現在寬度(integer)
 
 Set ContactPicker.Width：設定 ContactPicker 寬度
 
-!
+![](/images/ef99901f2a174b7d.png)
 
 ShowFeedback
 
 於背景設定一個視覺化的按鈕。
 
-!
+![](/images/0d64a90ad5864dba.png)
 
-!
+![](/images/70674ce9b83ae300.png)
 
 Height 
 
@@ -116,9 +116,9 @@ ContactPicker.Enabled：取得 ContactPicker 現在是否可使用(boolean)
 
 Set ContactPicker.Enabled：設定 ContactPicker 為可/不可使用
 
-!
+![](/images/01c0be88845a7df7.png)
 
-!
+![](/images/ef369b381462ff7a.png)
 
 事件
 
@@ -134,9 +134,9 @@ ContactPicker.Image：取得 ContactPicker 的底圖。
 
 Set ContactPicker.Image：設定 ContactPicker 的底圖。
 
-!
+![](/images/b3267592fe9e0cae.png)
 
-!
+![](/images/0a105052fcdc3987.png)
 
 BeforePicking()
 
@@ -150,9 +150,9 @@ ContactPicker.BackgroundColor : 取得 ContactPicker 背景顏色
 
 Set ContactPicker.BackgroundColor : 設定 ContactPicker 背景顏色
 
-!
+![](/images/d241441e50943016.png)
 
-!
+![](/images/fd46583cdc997662.png)
 
 GotFocus()
 
@@ -164,9 +164,9 @@ ContactName
 
 ContactPicker.ContactName : 取得聯絡人名稱。
 
-!
+![](/images/2805e1d52359caca.png)
 
-!
+![](/images/4f973cbedd3f8ee2.png)
 
 LostFocus()
 
@@ -178,7 +178,7 @@ EmailAddress
 
 ContactPicker.EmailAddress : 取得聯絡人的電子郵件地址。
 
-!
+![](/images/7d034a7aad47dc87.png)
 
 TouchDown(number x, number y)
 
@@ -190,9 +190,9 @@ Picture
 
 ContactPicker.Picture : 取得聯絡人的圖片。
 
-!
+![](/images/1d7931b0dbcdebfd.png)
 
-!
+![](/images/6ed1b68eb3044023.png)
 
 TouchUp(number x, number y)
 
@@ -202,9 +202,9 @@ FontBold
 
 設定文字粗體。
 
-!
+![](/images/2960ea72a9e392b6.png)
 
-!
+![](/images/809431264b0d9d5d.png)
 
 方法
 
@@ -216,12 +216,12 @@ FontItalic
 
 設定文字斜體。
 
-!
+![](/images/a675b085b15eb23f.png)
 
-!
+![](/images/52a8d35dbb57911e.png)
 
 FontSize 
 
 設定文字大小。
 
-!
+![](/images/b000543ef0fb1c2d.png)

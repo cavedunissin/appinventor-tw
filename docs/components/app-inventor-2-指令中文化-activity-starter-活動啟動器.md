@@ -84,7 +84,7 @@ ActivityStarter.DataUri：取得欲呼叫 activity 的 URI（Uniform Resource Id
 
 Set ActivityStarter.DataUri：設定欲呼叫 activity 的 URI（Uniform Resource Identiﬁer）。
 
-!
+![](/images/b4f9575b37ba08ea.png)
 
 ExtraKey
 
@@ -94,7 +94,7 @@ ActivityStarter.ExtraKey：取得欲呼叫 activity 的 key 名稱。
 
 Set ActivityStarter.ExtraKey：設定欲呼叫 activity 的 key 名稱。
 
-!
+![](/images/0c8d830f2f3b6218.png)
 
 ExtraValue
 
@@ -104,13 +104,13 @@ ActivityStarter.ExtraValue：取得欲呼叫 activity 的資料內容。
 
 Set ActivityStarter.ExtraValue：設定欲呼叫 activity 的資料內容。
 
-!
+![](/images/ece661355aa889ed.png)
 
 Result
 
 ActivityStarter.Result : 取得所呼叫 activity 的回傳值內容。
 
-!
+![](/images/6ef1355bff69689d.png)
 
 ResultName 
 
@@ -118,19 +118,19 @@ ActivityStarter.ResultName : 取得所呼叫 activity 回傳值的名稱。
 
 Set ActivityStarter.ResultName : 設定所呼叫 activity 回傳值的名稱。
 
-!
+![](/images/0622da86adc14ff8.png)
 
 ResultType: text
 
 ActivityStarter.ResultType : 取得所呼叫 activity 的資料型態。
 
-!
+![](/images/93d9cfa52e76667f.png)
 
 ResultUri: text
 
 ActivityStarter.ResultUri : 取得所呼叫 activity 傳回的 URI 或資料。
 
-!
+![](/images/67c77a9c72d4305e.png)
 
 事件
 
@@ -138,9 +138,9 @@ AfterActivity(text result)
 
 when ActivityStarter.AfterActivity : ActivityStarter 結束後啟動本事件。
 
-!
+![](/images/e47e167d62dc9984.png)
 
-!
+![](/images/6d77535fa41511e7.png)
 
 方法
 
@@ -158,9 +158,9 @@ ActivityStarter.ActivityClass：取得欲呼叫 activity 之 class 名稱。
 
 Set ActivityStarter.ActivityClass：設定欲呼叫 activity 之 class 名稱。
 
-!
+![](/images/9e9a380a6542f8a0.png)
 
-!
+![](/images/27b84e4a27aacedb.png)
 
 StartActivity 
 
@@ -174,6 +174,6 @@ ActivityStarter.ActivityPackage：取得欲呼叫 activity 的 Package 名稱。
 
 Set ActivityStarter.ActivityPackage：設定欲呼叫 activity 的 Package 名稱。
 
-!
+![](/images/327b1900093e0dd4.png)
 
-!
+![](/images/719dd8d176bd20e5.png)

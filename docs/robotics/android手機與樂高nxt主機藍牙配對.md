@@ -6,7 +6,7 @@ title: "Android手機與樂高NXT主機藍牙配對"
 
 1. 確認NXT藍牙已開啟
 
-!
+![](/images/f6ca7ca1c0be1c86.gif)
 
 2. 手機 --&gt;  設定  --&gt;  無線與網路  --&gt;   開啟藍牙
 
@@ -18,4 +18,4 @@ title: "Android手機與樂高NXT主機藍牙配對"
 
 6. 之後由程式建立藍牙連線後, NXT主機藍牙圖示會變成如下所示.
 
-!
+![](/images/4ebe54b5adf4abb3.jpg)

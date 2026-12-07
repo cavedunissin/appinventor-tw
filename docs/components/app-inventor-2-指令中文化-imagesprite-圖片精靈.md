@@ -26,15 +26,15 @@ CollidedWith(component other)
 
 when ImageSprite.CollidedWith : 當兩個動畫元件（動畫或球）相撞時呼叫本事件，參數 other 代表與它碰撞的另一個元件。
 
-!
+![](/images/d0f275835952ccbe.png)
 
 Dragged(number startX, number startY, number prevX, number prevY, number currentX, number currentY) 
 
 when ImageSprite.Dragged : Sprite 被拖移時呼叫本事件，參數說明請參閱 Canvas 元件。
 
-!
+![](/images/422e7c06aea5be1f.png)
 
-!
+![](/images/497f2719ee477303.png)
 
 Enabled
 
@@ -50,9 +50,9 @@ When ImageSprite.Flung : 當使用者手指滑過ImageSprite時，回傳（x,y�
 
 "speed"代表手指在畫布上移動的速度，"heading"代表逆時針旋轉的角度，從 0 開始為水平，（xvel, yvel）這組值代表X與Y的速度分量。
 
-!
+![](/images/af37837033fba336.png)
 
-!
+![](/images/d2462fdec463b25a.png)
 
 Interval
 
@@ -66,9 +66,9 @@ TouchDown(number x, number y)
 
 When ImageSprite.TouchDown : 當使用者點擊ImageSprite時，手指放置在ImageSprite上，並讓手指留在那裏，回傳（x,y）座標代表使用者所點擊的位置。
 
-!
+![](/images/ba45052f93b03ca6.png)
 
-!
+![](/images/8fb506b2939b7112.png)
 
 Rotates
 
@@ -84,9 +84,9 @@ TouchUp(number x, number y)
 
 When ImageSprite.Up : 當使用者點擊ImageSprite，手指離開ImageSprite時回傳（x,y）座標代表使用者手指離開的位置。
 
-!
+![](/images/a0d87c58f905933e.png)
 
-!
+![](/images/304cd6b6b89056e2.png)
 
 Visible
 
@@ -118,7 +118,7 @@ when ImageSprite.EdgeReached : 當 ImageSprite 與螢幕邊緣接觸時呼叫本
 
 請注意相反的方向是彼此互為相反數。
 
-!
+![](/images/a78eede32a3f3c9a.png)
 
 Heading
 
@@ -128,9 +128,9 @@ Imagesprite.Heading ：取得 Imagesprite 的旋轉方向
 
 Set Imagesprite.Heading：設定 Imagesprite 的旋轉方向
 
-!
+![](/images/f3fd83a114442e5e.png)
 
-!
+![](/images/8b1771c77db3f276.png)
 
 X 
 
@@ -144,9 +144,9 @@ NoLongerCollidingWith(component other)
 
 when ImageSprite.NoLongerCollidingWith : 當兩個動畫元件不再碰撞時呼叫本事件。
 
-!
+![](/images/0efacca224c4b9d5.png)
 
-!
+![](/images/0d449a02bdb9925c.png)
 
 Y 
 
@@ -160,9 +160,9 @@ Touched(number x, number y)
 
 when ImageSprite.Touched : 當 ImageSprite 球被點擊時呼叫本事件。
 
-!
+![](/images/64f6ea3aac72fda0.png)
 
-!
+![](/images/c130fed8dadbeaf6.png)
 
 Z
 
@@ -180,9 +180,9 @@ ImageSprite.Bounce : 使 ImageSprite 彈跳，就好像真的撞到牆或角落�
 
 參數和 EdgeReached 事件的參數相同，因此我們可以利用 EdgeReached 事件讓球每次碰到畫布邊緣都會彈跳，讓ImageSprite 栩栩如真地自由彈跳。
 
-!
+![](/images/6265502f8799f0ba.png)
 
-!
+![](/images/1da38889c42799e7.png)
 
 Speed
 
@@ -196,9 +196,9 @@ CollidingWith(component other)
 
 ImageSprite.CollidingWith : 代表 ImageSprite 是否和指定元件發生碰撞。
 
-!
+![](/images/7ffe2305b6afefe4.png)
 
-!
+![](/images/0d0578b22147c1c0.png)
 
 MoveIntoBounds() 
 
@@ -212,15 +212,15 @@ ImageSprite.Width ：取得 ImageSprite 的寬。
 
 Set ImageSprite.Width：設定 ImageSprite 的寬。
 
-!
+![](/images/1233ad6dbbf1c13f.png)
 
 MoveTo(number x,number y) 
 
 ImageSprite.MoveTo : 讓 ImageSprite 移動到指定點座標。
 
-!
+![](/images/c312e71455e3df4f.png)
 
-!
+![](/images/b5d9f9f0e2ddf275.png)
 
 Height
 
@@ -234,12 +234,12 @@ PointTowards(component target)
 
 ImageSprite.PointTowards : 讓ImageSprite轉向對準指定的目標。新的heading即為兩個元件中心所構成直線之指向。
 
-!
+![](/images/845960143127a601.png)
 
-!
+![](/images/ae243622f6731ec5.png)
 
 PointInDirection(number x, number y)
 
 ImageSprite.PointInDirection : 讓 ImageSprite 轉向對準指定的座標
 
-!
+![](/images/0e75b2914a9513c6.png)

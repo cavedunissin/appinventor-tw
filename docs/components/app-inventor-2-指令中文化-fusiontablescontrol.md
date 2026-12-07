@@ -52,13 +52,13 @@ ApiKey : text (read-only)
 
 #### 在此填入您的 Google API key。要開發使用 Fusiontables 的 app 之前，您得先取得一個 Google API Key。取得 key 的過程如本頁面先前所述。
 
-!
+![](/images/dae38db42d833072.png)
 
 #### Query: text (read-only)
 
 要送出給 Fusion Tables API 的查詢。正確的查詢格式與範例，請參閱 [Fusion Tables API V1.0](https://developers.google.com/fusiontables/docs/v1/getting_started) 。
 
-!
+![](/images/64bf24ef8a301337.png)
 
 #### 事件
 
@@ -66,7 +66,7 @@ GotResult(text result)
 
 處理完一筆 Fusion Tables 查詢後，自動呼叫本事件並回傳結果。查詢結果通常會以 CSV 格式來回傳，您可使用 "list from csv table" 或 "list from csv row" 指令將其轉為清單。
 
-!
+![](/images/1fe6a955b0fb4760.png)
 
 #### 方法
 
@@ -74,10 +74,10 @@ SendQuery()
 
 對 Fusion Tables 伺服器發送一個查詢。
 
-!
+![](/images/9d7b10e99b55ffbe.png)
 
 ForgetLogin()
 
 捨棄使用者的帳號名稱，這樣下次要使用 Fusion Table 時就需要重新登入。
 
-!
+![](/images/88d34b99117613f0.png)

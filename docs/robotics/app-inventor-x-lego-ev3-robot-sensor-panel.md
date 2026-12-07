@@ -26,7 +26,7 @@ Notice: You don’t have to write any program for EV3, just power it on and pair
   1. Touch Sensor: return whether it is pressed or not(logic).
   1. Gyroscopic Sensor: return robot’s rotational motion and changes in its orientation(number). Angle mode measures angles with an accuracy of +/- 3 degrees Gyro mode has a maximum output of 440 degrees/second. Sample rate of 1 kHz.
 
-!
+![](/images/986969ee5dd33680.png)
 
 Figure 1. Lego EV3 core components
 
@@ -46,7 +46,7 @@ Power on your EV3 and pair it with you Android phone (default key: 1234). You ca
 
 Table 1.  Required components of this project
 
-!
+![](/images/491f8ba4eadc9851.png)
 
 #### Blocks
 
@@ -56,7 +56,7 @@ First we need to set ListPicker1.Elements to BluetoothClient1.AddressAndNames, t
 
 In ListPicker1.Elements.AfterPicking event, we connect with what we chose (ListPicker.Selection). If connect successfully, then activate Clock.Timer and set Screen.Title to “Connected”.
 
-!
+![](/images/bb4505e879924e10.png)
 
 Figure 3. Use listpicker to select paired bluetooth device.
 
@@ -64,7 +64,7 @@ STEP2  Show sensor value regularly
 
 In Clock1.Timer event, we are polling sensors status 5 times per second. Then use each sensor component’s related function to get sensor status. For ultrasonic and color sensor, we simply show the value  directly on Textbox. And we have one special button to change its background color according to whether the touch sensor is pressed or not.
 
-!
+![](/images/d48c7c5d3acea6ba.png)
 
 Figure 4. Updating sensor value 5 times per second
 
@@ -72,7 +72,7 @@ STEP3   Disconnect
 
 When Button_Disconnect is pressed(Button_Disconnect.Click event), we ask BluetoothClient to disconnect from EV3 brick, disable Clock Timer and set related message on Screen title.
 
-!
+![](/images/573a52c4585e8f6a.png)
 
 Figure 5. Disconnect from bluetooth device
 

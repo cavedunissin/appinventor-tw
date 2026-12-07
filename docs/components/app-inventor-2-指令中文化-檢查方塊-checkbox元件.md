@@ -28,9 +28,9 @@ CheckBox1.Text ：取得 CheckBox 的文字內容。
 
 Set CheckBox1.Text ：設定 CheckBox 的文字內容。
 
-!
+![](/images/904bfeba63baab41.png)
 
-!
+![](/images/98d82718fb84c0b7.png)
 
 TextColor 
 
@@ -48,9 +48,9 @@ CheckBox1.Checkd : 取得現在CheckBox是否勾選
 
 Set CheckBox1.Checkd : 設定CheckBox為勾選/不勾選
 
-!
+![](/images/f1463b7fa1d2f172.png)
 
-!
+![](/images/4bd07cee7c22d31a.png)
 
 Visible
 
@@ -68,9 +68,9 @@ CheckBox1.Enable : 取得CheckBox現在是否可勾選(boolean)
 
 Set CheckBox1.Enable : 設定CheckBox為可/不可勾選
 
-!
+![](/images/433457e3c89b74dc.png)
 
-!
+![](/images/fe15c4236d474973.png)
 
 事件 
 
@@ -86,15 +86,15 @@ CheckBox1.Height : 取得CheckBox現在高度(integer)
 
 Set CheckBox1.Height : 設定CheckBox高度
 
-!
+![](/images/cc5e9e1bb174654d.png)
 
 GotFocus 
 
 當指頭移到CheckBox之上，代表現在可以點選本元件時呼叫本事件。
 
-!
+![](/images/e49439490c51979e.png)
 
-!
+![](/images/496313017737029b.png)
 
 Width 
 
@@ -108,6 +108,6 @@ LostFocus 
 
 當指頭移出CheckBox，代表不能點選本元件時呼叫本事件。
 
-!
+![](/images/20690c1ddf0b34f5.png)
 
-!
+![](/images/c12fee34b93bfcaf.png)

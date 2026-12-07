@@ -28,7 +28,7 @@ Dragged(number startX, number startY, number prevX, number prevY, number current
 
 when Ball.Dragged : 球被拖移時呼叫本事件，參數說明請參閱 Canvas 元件。
 
-!
+![](/images/360fd58f558c076a.png)
 
 Flung(number x, number y, number speed, number heading, number xvel, number yvel)
 
@@ -36,9 +36,9 @@ When Ball.Flung : 當使用者手指滑過 Ball 時，回傳（x,y）座標代�
 
 "speed"代表手指在畫布上移動的速度，"heading"代表逆時針旋轉的角度，從 0 開始為水平，（xvel, yvel）這組值代表X與Y的速度分量。
 
-!
+![](/images/044e46654c64aa70.png)
 
-!
+![](/images/c2c840e28e6eec93.png)
 
 PaintColor
 
@@ -70,7 +70,7 @@ when Ball.EdgeReached : 當球與螢幕邊緣接觸時呼叫本事件，參數 e
 
 請注意相反的方向是彼此互為相反數
 
-!
+![](/images/9e2a2049915bad1a.png)
 
 Enabled
 
@@ -80,9 +80,9 @@ Ball.Eabled : 取得 Ball 現在是否可使用(boolean)
 
 Set Ball.Eabled : 設定 Ball 為可/不可使用
 
-!
+![](/images/7d99e905cf7275ed.png)
 
-!
+![](/images/c29ddace13feee18.png)
 
 Interval
 
@@ -96,9 +96,9 @@ NoLongerCollidingWith(component other) 
 
 when Ball.NoLongerCollidingWith : 當兩個動畫元件不再碰撞時呼叫本事件。
 
-!
+![](/images/be3795ee2e95abb5.png)
 
-!
+![](/images/35093389220a890c.png)
 
 Visible
 
@@ -112,9 +112,9 @@ Touched(number x, number y) 
 
 when Ball.Touched : 當球被點擊時呼叫本事件。
 
-!
+![](/images/81c779a82ae63cd6.png)
 
-!
+![](/images/750928089748fc0c.png)
 
 Heading
 
@@ -128,9 +128,9 @@ TouchDown(number x, number y)
 
 When Ball.TouchDown : 當使用者點擊 Ball 時，手指放置在 Ball上，並讓手指留在那裏，回傳（x,y）座標代表使用者所點擊的位置。
 
-!
+![](/images/a94288790067d554.png)
 
-!
+![](/images/1708ae527bb6cb98.png)
 
 X
 
@@ -144,9 +144,9 @@ TouchUp(number x, number y)
 
 When Ball.Up : 當使用者點擊 Ball ，手指離開 Ball 時回傳（x,y）座標代表使用者手指離開的位置。
 
-!
+![](/images/8e2bb3c5a828ced3.png)
 
-!
+![](/images/cb799d402c161ef1.png)
 
 方法
 
@@ -164,9 +164,9 @@ Ball.Y : 取得球現在的 Y 座標。
 
 Set Ball.Y: 設定球的 Y 座標。
 
-!
+![](/images/a7e76a680fcb481a.png)
 
-!
+![](/images/cfc9a0032634a57b.png)
 
 CollidingWith(component other) 
 
@@ -180,15 +180,15 @@ Ball.Z : 取得球現在的 Z 座標。
 
 Set Ball.Z: 設定球的 Z 座標。
 
-!
+![](/images/9817a3981e785471.png)
 
-!
+![](/images/fb24b32eeca2583e.png)
 
 MoveIntoBounds()
 
 Ball.MoveIntoBounds : 如果球跑出界了，可利用本方法將它抓回界內。
 
-!
+![](/images/62ffebdc0f07cbcc.png)
 
 Speed
 
@@ -202,9 +202,9 @@ MoveTo(number x,number y) 
 
 Ball.MoveTo : 讓球移動到指定點座標。
 
-!
+![](/images/62ee163e4273219c.png)
 
-!
+![](/images/ed84a2ef41eb45f1.png)
 
 PointTowards(component target)
 
@@ -216,12 +216,12 @@ CollidedWith(component other) 
 
 when Ball.CollidedWith : 當兩個動畫元件（動畫或球）相撞時呼叫本事件，參數 other 代表在本次碰撞中的另一個元件。
 
-!
+![](/images/7f25b9314f867d11.png)
 
 PointInDirection(number x, number y)
 
 Ball.PointInDirection : 讓球轉向對準指定的座標
 
-!
+![](/images/f6da49d90bf63e16.png)
 
-!
+![](/images/a0dd0c41379eab2f.png)

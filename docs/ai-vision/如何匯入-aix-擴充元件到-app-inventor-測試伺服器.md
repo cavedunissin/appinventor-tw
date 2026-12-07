@@ -14,29 +14,29 @@ STEP1：請由[此連結](https://downloads.sourceforge.net/project/puravidaapps
 
 STEP2：在畫面左側的 Extension 元件區中，點選 Import extension，會跳出以下視窗詢問 .aix 檔案路徑，確認之後請點選 Import 上傳檔案。
 
-!
+![](/images/f2dedf862d9810a8.png)
 
 STEP3：命名元件，在此沒有改動
 
-!
+![](/images/050cbab19e2b8cbd.png)
 
 STEP4：匯入成功之後，就可以在 Extension 元件區看到這個元件了
 
-!
+![](/images/ea76d3db95e4b04a.png)
 
 STEP5：新增這個元件
 
-!
+![](/images/9c9a83116bc5341e.png)
 
 STEP6：在 Blocks 頁面中也可以看到這個元件，相關的事件與方法當然都可以自由編寫 (Java)
 
-!
+![](/images/bce9aba97792be3f.png)
 
 STEP7：寫個小程式來看看吧
 
-!
+![](/images/69dfc9d7ef63b8ba.png)
 
-!
+![](/images/0c4f260f33bc7b7d.png)
 
 補充資料：本 .aix 檔的 Java source code，有興趣的朋友可以看看 event 與 method 是如何對應的喔
 

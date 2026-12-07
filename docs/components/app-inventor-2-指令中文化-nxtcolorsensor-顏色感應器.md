@@ -40,7 +40,7 @@ NxtColorSensor.WithinRangeEventEnabled：取得當光值介於BottomOfRange 與T
 
 Set NxtColorSensor.WithinRangeEventEnabled：設定當光值介於BottomOfRange 與TopOfRange 之間時，是否呼叫WithinRange 事件。
 
-!
+![](/images/7ce66a7fcd8aa3c3.png)
 
 AboveRangeEventEnabled
 
@@ -50,9 +50,9 @@ NxtColorSensor.AboveRangeEventEnabled：取得當光值超過TopOfRange 時，�
 
 Set NxtColorSensor.AboveRangeEventEnabled：設定當光值超過TopOfRange 時，是否呼叫AboveRange 事件。
 
-!
+![](/images/a113997a2815c2e7.png)
 
-!
+![](/images/fc98efa1f0270f6a.png)
 
 ColorChangedEventEnabled
 
@@ -70,9 +70,9 @@ ColorChanged(number color)
 
 when NxtColorSensor.ColorChanged : 如果DetectColor 或ColorChangedEventEnabled 屬性任一項設定為 False，ColorChanged 事件不會發生。
 
-!
+![](/images/166cb2b194362910.png)
 
-!
+![](/images/cb92230031b8a1e6.png)
 
 GenerateColor
 
@@ -90,9 +90,9 @@ when NxtColorSensor.BelowRange : 光值已經低於指定範圍。
 
 如果DetectColor 屬性設定為 True 或BelowRangeEventEnabled 屬性設定為 False，Below-Range 事件不會發生。
 
-!
+![](/images/7e83efb2777b7bdf.png)
 
-!
+![](/images/dad5089b56e4d37e.png)
 
 BottomOfRange
 
@@ -108,9 +108,9 @@ when NxtColorSensor.WithinRange : 光值介於指定範圍之間。
 
 如果DetectColor 屬性設定為 True 或BelowRangeEventEnabled 屬性設定為 False，Below-Range 事件不會發生。
 
-!
+![](/images/042db4dd156616fc.png)
 
-!
+![](/images/213ecb49e4c54bc5.png)
 
 AboveRange
 
@@ -126,9 +126,9 @@ NxtColorSensor.TopOfRange：取得BelowRange、WithinRange 和AboveRange 等事�
 
 Set NxtColorSensor.TopOfRange：設定BelowRange、WithinRange 和AboveRange 等事件的最大值。
 
-!
+![](/images/a024ad1edd34b15a.png)
 
-!
+![](/images/c1939163496c889f.png)
 
 方法
 
@@ -146,12 +146,12 @@ NxtColorSensor.BelowRangeEventEnabled：取得當光值低於BottomOfRange 時�
 
 Set NxtColorSensor.BelowRangeEventEnabled：設定當光值低於BottomOfRange 時，是否呼叫BelowRange 事件。
 
-!
+![](/images/b444779214a8b985.png)
 
 GetLightLevel
 
 NxtColorSensor.GetLightLevel : 回傳光值強度，這是一個介於0 到1023 之間的整數，如果回傳-1 代表無法讀取光值或因為DetectColor 屬性設定為true 所導致。
 
-!
+![](/images/7ebb80a352b042de.png)
 
-!
+![](/images/031d461063e24629.png)

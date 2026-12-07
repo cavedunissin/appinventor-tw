@@ -36,7 +36,7 @@ Source
 
 Set VideoPlayer.Sourse : 設定播放器播放的聲音檔
 
-!
+![](/images/6120d19b5447f820.png)
 
 Visible
 
@@ -46,7 +46,7 @@ VideoPlayer.Visible ：取得播放器現在是否可被看見(boolean)
 
 Set VideoPlayer.Visible：設定播放器為可/不可被看見
 
-!
+![](/images/428a17fe5f1af34b.png)
 
 方法
 
@@ -54,15 +54,15 @@ Pause
 
 VideoPlayer.Pause : 暫停播放影像檔。
 
-!
+![](/images/7cdedf0d7edeaaac.png)
 
 Start
 
 VideoPlayer.Start : 開始播放影像檔。
 
-!
+![](/images/bdfcf2c57755edc2.png)
 
-!
+![](/images/d121f9a78704b8e3.png)
 
 Height
 
@@ -76,9 +76,9 @@ SeekTo(number millisecs) 
 
 VideoPlayer.SeekTo : 跳到影片檔中的指定時間，單位為毫秒。
 
-!
+![](/images/6e2a1affde908b21.png)
 
-!
+![](/images/a0743061ef3ff2c2.png)
 
 GetDuration
 
@@ -92,9 +92,9 @@ VideoPlayer.Width：取得播放器寬度(integer)
 
 Set VideoPlayer.Width：設定播放器寬度
 
-!
+![](/images/a7e4616e3d885367.png)
 
-!
+![](/images/8c9d8b0f04c1138c.png)
 
 事件
 
@@ -108,6 +108,6 @@ Volume
 
 Set VideoPlayer.Volume : 設定播放器播放的聲音大小
 
-!
+![](/images/894874855856bcc4.png)
 
-!
+![](/images/0f54dec7fc258269.png)

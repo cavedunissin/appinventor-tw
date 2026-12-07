@@ -18,11 +18,11 @@ title: "檢查生日 - DatePicker元件"
 
 先來看看如何操作。點選 DatePicker [選擇出生年月日]，設定好之後，就會顯示結果。請注意本範例只有判斷是否為雙子座。其他星座請您自行新增囉，差別只在於日期而已。
 
-!
+![](/images/786c65d38d85e531.png)
 
-!
+![](/images/044b270e52727e54.png)
 
-!
+![](/images/908cbc3a09e337d4.png)
 
 程式介紹：
 
@@ -36,7 +36,7 @@ title: "檢查生日 - DatePicker元件"
 
 反之則顯示 [您不是雙子座喔]，並將 Image 圖案設為空白。
 
-!
+![](/images/eaae590a38b1c4a1.png)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1zCX59uLcjAf2i-ULABcEgHWB4KmRb7Aw)
