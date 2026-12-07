@@ -1,0 +1,1282 @@
+[
+  {
+    "text": "認識與環境建置 (18)",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "📑 分類總覽",
+        "link": "/getting-started/"
+      },
+      {
+        "text": "about",
+        "link": "/getting-started/about"
+      },
+      {
+        "text": "App Inventor 2 來了",
+        "link": "/getting-started/app-inventor-2-來了"
+      },
+      {
+        "text": "App Inventor 2 單機版",
+        "link": "/getting-started/app-inventor-2-單機版"
+      },
+      {
+        "text": "App Inventor Gallery：分享您的App Inventor 作品到全世界！",
+        "link": "/getting-started/app-inventor-gallery分享您的app-inventor-作品到全世界"
+      },
+      {
+        "text": "HelloAppInventor",
+        "link": "/getting-started/helloappinventor"
+      },
+      {
+        "text": "MIT App Inventor募資計畫 - iOS版即將推出！",
+        "link": "/getting-started/mit-app-inventor募資計畫-ios版即將推出"
+      },
+      {
+        "text": "othersystem",
+        "link": "/getting-started/othersystem"
+      },
+      {
+        "text": "みんなの力でApp InventorをiOS進出へ！",
+        "link": "/getting-started/みんなの力でapp-inventorをios進出へ"
+      },
+      {
+        "text": "在Windows 下架設 App Inventor 2 伺服器 (2013)",
+        "link": "/getting-started/在windows-下架設-app-inventor-2-伺服器-2013"
+      },
+      {
+        "text": "常見問題",
+        "link": "/getting-started/常見問題"
+      },
+      {
+        "text": "常見問題集",
+        "link": "/getting-started/常見問題集"
+      },
+      {
+        "text": "有關App Inventor",
+        "link": "/getting-started/有關app-inventor"
+      },
+      {
+        "text": "架設 App Inventor 2 伺服器：Windows 與 Linux",
+        "link": "/getting-started/架設-app-inventor-2-伺服器windows-與-linux"
+      },
+      {
+        "text": "檔案庫",
+        "link": "/getting-started/檔案庫"
+      },
+      {
+        "text": "版權聲明",
+        "link": "/getting-started/版權聲明"
+      },
+      {
+        "text": "環境建置",
+        "link": "/getting-started/環境建置"
+      },
+      {
+        "text": "申請Gmail步驟",
+        "link": "/getting-started/申請gmail步驟"
+      },
+      {
+        "text": "範例教學",
+        "link": "/getting-started/範例教學"
+      }
+    ]
+  },
+  {
+    "text": "AI2 指令中文化 (69)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "📑 分類總覽",
+        "link": "/components/"
+      },
+      {
+        "text": "App Inventor 2 指令中文化",
+        "link": "/components/app-inventor-2-指令中文化"
+      },
+      {
+        "text": "App Inventor 2 指令中文化  FusiontablesControl",
+        "link": "/components/app-inventor-2-指令中文化-fusiontablescontrol"
+      },
+      {
+        "text": "App Inventor 2 指令中文化  Listview 清單檢視元件",
+        "link": "/components/app-inventor-2-指令中文化-listview-清單檢視元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化  SoundRecorder 錄音元件",
+        "link": "/components/app-inventor-2-指令中文化-soundrecorder-錄音元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化  Spinner 下拉式選單",
+        "link": "/components/app-inventor-2-指令中文化-spinner-下拉式選單"
+      },
+      {
+        "text": "App Inventor 2 指令中文化  Webview  網頁檢視",
+        "link": "/components/app-inventor-2-指令中文化-webview-網頁檢視"
+      },
+      {
+        "text": "App Inventor 2 指令中文化  按鈕 Button元件",
+        "link": "/components/app-inventor-2-指令中文化-按鈕-button元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化  錄影機 Camcorder 元件",
+        "link": "/components/app-inventor-2-指令中文化-錄影機-camcorder-元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 AccelerometerSensor 加速度感應器",
+        "link": "/components/app-inventor-2-指令中文化-accelerometersensor-加速度感應器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Activity-Starter 活動啟動器",
+        "link": "/components/app-inventor-2-指令中文化-activity-starter-活動啟動器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Ball 球",
+        "link": "/components/app-inventor-2-指令中文化-ball-球"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 BarcodeScanner條碼掃描器",
+        "link": "/components/app-inventor-2-指令中文化-barcodescanner條碼掃描器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 BluetoothClient 藍牙用戶端",
+        "link": "/components/app-inventor-2-指令中文化-bluetoothclient-藍牙用戶端"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 BluetoothServer 藍牙伺服器",
+        "link": "/components/app-inventor-2-指令中文化-bluetoothserver-藍牙伺服器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Canvas 畫布",
+        "link": "/components/app-inventor-2-指令中文化-canvas-畫布"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 ContactPicker 聯絡人選擇器",
+        "link": "/components/app-inventor-2-指令中文化-contactpicker-聯絡人選擇器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Datepicker 日期選取元件",
+        "link": "/components/app-inventor-2-指令中文化-datepicker-日期選取元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 EmailPicker 電子郵件選擇器",
+        "link": "/components/app-inventor-2-指令中文化-emailpicker-電子郵件選擇器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Imagepicker 圖片選取器",
+        "link": "/components/app-inventor-2-指令中文化-imagepicker-圖片選取器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 ImageSprite 圖片精靈",
+        "link": "/components/app-inventor-2-指令中文化-imagesprite-圖片精靈"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Location-Sensor 位置感應器",
+        "link": "/components/app-inventor-2-指令中文化-location-sensor-位置感應器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 NxtColorSensor 顏色感應器",
+        "link": "/components/app-inventor-2-指令中文化-nxtcolorsensor-顏色感應器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 NxtDirectCommands NXT 直接控制指令",
+        "link": "/components/app-inventor-2-指令中文化-nxtdirectcommands-nxt-直接控制指令"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 NxtDrive Nxt 馬達",
+        "link": "/components/app-inventor-2-指令中文化-nxtdrive-nxt-馬達"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 NxtLightSensor 光感應器",
+        "link": "/components/app-inventor-2-指令中文化-nxtlightsensor-光感應器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 NxtSoundSensor 聲音感應器",
+        "link": "/components/app-inventor-2-指令中文化-nxtsoundsensor-聲音感應器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 NxtTouchSensor 觸碰感應器",
+        "link": "/components/app-inventor-2-指令中文化-nxttouchsensor-觸碰感應器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 NxtUltrasonicSensor 超音波感應器",
+        "link": "/components/app-inventor-2-指令中文化-nxtultrasonicsensor-超音波感應器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 PhoneCall 打電話",
+        "link": "/components/app-inventor-2-指令中文化-phonecall-打電話"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 PhoneNumberPicker 電話號碼選取器",
+        "link": "/components/app-inventor-2-指令中文化-phonenumberpicker-電話號碼選取器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Player 播放器",
+        "link": "/components/app-inventor-2-指令中文化-player-播放器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 ProximitySensor 接近感應器",
+        "link": "/components/app-inventor-2-指令中文化-proximitysensor-接近感應器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Sharing 分享元件",
+        "link": "/components/app-inventor-2-指令中文化-sharing-分享元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 slider 拖動條",
+        "link": "/components/app-inventor-2-指令中文化-slider-拖動條"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Sound 聲音",
+        "link": "/components/app-inventor-2-指令中文化-sound-聲音"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 SpeechRecognizer 語音辨識器",
+        "link": "/components/app-inventor-2-指令中文化-speechrecognizer-語音辨識器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Texting 簡訊",
+        "link": "/components/app-inventor-2-指令中文化-texting-簡訊"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 TextToSpeech 語音文字",
+        "link": "/components/app-inventor-2-指令中文化-texttospeech-語音文字"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Timepicker 時間選取元件",
+        "link": "/components/app-inventor-2-指令中文化-timepicker-時間選取元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 TinyWebDB 網路微型資料庫",
+        "link": "/components/app-inventor-2-指令中文化-tinywebdb-網路微型資料庫"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Twitter 推特",
+        "link": "/components/app-inventor-2-指令中文化-twitter-推特"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 VideoPlayer 影像播放器",
+        "link": "/components/app-inventor-2-指令中文化-videoplayer-影像播放器"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 Web 元件",
+        "link": "/components/app-inventor-2-指令中文化-web-元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 YandexTranslate 翻譯元件",
+        "link": "/components/app-inventor-2-指令中文化-yandextranslate-翻譯元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 副程式 procedure指令區",
+        "link": "/components/app-inventor-2-指令中文化-副程式-procedure指令區"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 圖片 Image元件",
+        "link": "/components/app-inventor-2-指令中文化-圖片-image元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 垂直排列 VerticalArrangement元件",
+        "link": "/components/app-inventor-2-指令中文化-垂直排列-verticalarrangement元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 密碼輸入 PasswordTextBox元件",
+        "link": "/components/app-inventor-2-指令中文化-密碼輸入-passwordtextbox元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 微型資料庫 TinyDB元件",
+        "link": "/components/app-inventor-2-指令中文化-微型資料庫-tinydb元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 控制 Control 指令區",
+        "link": "/components/app-inventor-2-指令中文化-控制-control-指令區"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 數學 Math 指令區",
+        "link": "/components/app-inventor-2-指令中文化-數學-math-指令區"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 文字 text 指令區",
+        "link": "/components/app-inventor-2-指令中文化-文字-text-指令區"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 文字輸入 TextBox元件",
+        "link": "/components/app-inventor-2-指令中文化-文字輸入-textbox元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 時鐘 Clock元件",
+        "link": "/components/app-inventor-2-指令中文化-時鐘-clock元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 標籤 Label元件",
+        "link": "/components/app-inventor-2-指令中文化-標籤-label元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 檔案 File元件",
+        "link": "/components/app-inventor-2-指令中文化-檔案-file元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 檢查方塊 CheckBox元件",
+        "link": "/components/app-inventor-2-指令中文化-檢查方塊-checkbox元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 水平排列 HorizontalArrangement元件",
+        "link": "/components/app-inventor-2-指令中文化-水平排列-horizontalarrangement元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 清單 List 指令區",
+        "link": "/components/app-inventor-2-指令中文化-清單-list-指令區"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 清單選取器 Listpicker元件",
+        "link": "/components/app-inventor-2-指令中文化-清單選取器-listpicker元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 照相機 Camera元件",
+        "link": "/components/app-inventor-2-指令中文化-照相機-camera元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 螢幕 Screen元件",
+        "link": "/components/app-inventor-2-指令中文化-螢幕-screen元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 螢幕 Screen元件",
+        "link": "/components/app-inventor-2-指令中文化-螢幕-screen元件_1"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 表格排列 TableArrangement元件",
+        "link": "/components/app-inventor-2-指令中文化-表格排列-tablearrangement元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 變數 Variables指令區",
+        "link": "/components/app-inventor-2-指令中文化-變數-variables指令區"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 近場通訊 NearField元件",
+        "link": "/components/app-inventor-2-指令中文化-近場通訊-nearfield元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 通知 notifier元件",
+        "link": "/components/app-inventor-2-指令中文化-通知-notifier元件"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 邏輯 Logic 指令區",
+        "link": "/components/app-inventor-2-指令中文化-邏輯-logic-指令區"
+      },
+      {
+        "text": "App Inventor 2 指令中文化 顏色 Color 指令區",
+        "link": "/components/app-inventor-2-指令中文化-顏色-color-指令區"
+      }
+    ]
+  },
+  {
+    "text": "物聯網與開發板 (39)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "📑 分類總覽",
+        "link": "/iot-hardware/"
+      },
+      {
+        "text": "101_lesson1_led",
+        "link": "/iot-hardware/101_lesson1_led"
+      },
+      {
+        "text": "[App Inventor and Arduino] Lesson 1: LED Blink",
+        "link": "/iot-hardware/app-inventor-and-arduino-lesson-1-led-blink"
+      },
+      {
+        "text": "[App Inventor and Arduino] Lesson 2: LED fading(PWM)",
+        "link": "/iot-hardware/app-inventor-and-arduino-lesson-2-led-fadingpwm"
+      },
+      {
+        "text": "[App Inventor and Arduino] Lesson 3: Analog read potentiometer",
+        "link": "/iot-hardware/app-inventor-and-arduino-lesson-3-analog-read-potentiometer"
+      },
+      {
+        "text": "[App Inventor IoT ] Lesson 1: Arduino 101 LED Blink",
+        "link": "/iot-hardware/app-inventor-iot-lesson-1-arduino-101-led-blink"
+      },
+      {
+        "text": "[App Inventor IoT ] Lesson 2: Arduino 101 LED fading (PWM)",
+        "link": "/iot-hardware/app-inventor-iot-lesson-2-arduino-101-led-fading-pwm"
+      },
+      {
+        "text": "[App Inventor IoT ] Lesson 3: Read Arduino 101's analog pin",
+        "link": "/iot-hardware/app-inventor-iot-lesson-3-read-arduino-101s-analog-pin"
+      },
+      {
+        "text": "[App Inventor IoT ] Lesson 5: Read DHT11 Temperature/Humidity Sensor",
+        "link": "/iot-hardware/app-inventor-iot-lesson-5-read-dht11-temperaturehumidity-sensor"
+      },
+      {
+        "text": "App Inventor + IoT:  LED Blink with LinkIt 7697",
+        "link": "/iot-hardware/app-inventor-iot-led-blink-with-linkit-7697"
+      },
+      {
+        "text": "App Inventor + IoT: Micro:bit Button",
+        "link": "/iot-hardware/app-inventor-iot-microbit-button"
+      },
+      {
+        "text": "App Inventor + IoT: RGB LED control through Wi-Fi with LinkIt 7697",
+        "link": "/iot-hardware/app-inventor-iot-rgb-led-control-through-wi-fi-with-linkit-7697"
+      },
+      {
+        "text": "App Inventor 控制與讀取 microbit",
+        "link": "/iot-hardware/app-inventor-控制與讀取-microbit"
+      },
+      {
+        "text": "ble_analogread_7697",
+        "link": "/iot-hardware/ble_analogread_7697"
+      },
+      {
+        "text": "ble_lesson5_dht11",
+        "link": "/iot-hardware/ble_lesson5_dht11"
+      },
+      {
+        "text": "ble_lesson5_rgbled",
+        "link": "/iot-hardware/ble_lesson5_rgbled"
+      },
+      {
+        "text": "ble_otto_7697",
+        "link": "/iot-hardware/ble_otto_7697"
+      },
+      {
+        "text": "Fusion_Tables 統計地圖",
+        "link": "/iot-hardware/fusion_tables-統計地圖"
+      },
+      {
+        "text": "lesson1",
+        "link": "/iot-hardware/lesson1"
+      },
+      {
+        "text": "lesson2",
+        "link": "/iot-hardware/lesson2"
+      },
+      {
+        "text": "lesson3",
+        "link": "/iot-hardware/lesson3"
+      },
+      {
+        "text": "lesson4",
+        "link": "/iot-hardware/lesson4"
+      },
+      {
+        "text": "lesson5",
+        "link": "/iot-hardware/lesson5"
+      },
+      {
+        "text": "lesson6_藍牙",
+        "link": "/iot-hardware/lesson6_藍牙"
+      },
+      {
+        "text": "Linkit 7697 - WiFi LED控制",
+        "link": "/iot-hardware/linkit-7697-wifi-led控制"
+      },
+      {
+        "text": "mcs_7697",
+        "link": "/iot-hardware/mcs_7697"
+      },
+      {
+        "text": "Micro:bit - RGB LED",
+        "link": "/iot-hardware/microbit-rgb-led"
+      },
+      {
+        "text": "Micro:bit DFU控制",
+        "link": "/iot-hardware/microbit-dfu控制"
+      },
+      {
+        "text": "Micro:bit I/O腳位控制",
+        "link": "/iot-hardware/microbit-io腳位控制"
+      },
+      {
+        "text": "Micro:bit LED 5x5矩陣",
+        "link": "/iot-hardware/microbit-led-5x5矩陣"
+      },
+      {
+        "text": "Micro:bit UART通用非同步收發傳輸器",
+        "link": "/iot-hardware/microbit-uart通用非同步收發傳輸器"
+      },
+      {
+        "text": "Micro:bit 事件",
+        "link": "/iot-hardware/microbit-事件"
+      },
+      {
+        "text": "Micro:bit加速度感測器",
+        "link": "/iot-hardware/microbit加速度感測器"
+      },
+      {
+        "text": "Micro:bit按鈕",
+        "link": "/iot-hardware/microbit按鈕"
+      },
+      {
+        "text": "Micro:bit溫度感測器",
+        "link": "/iot-hardware/microbit溫度感測器"
+      },
+      {
+        "text": "Micro:bit磁力感測器",
+        "link": "/iot-hardware/microbit磁力感測器"
+      },
+      {
+        "text": "Micro:bit裝置資訊",
+        "link": "/iot-hardware/microbit裝置資訊"
+      },
+      {
+        "text": "Micro:bit通用存取",
+        "link": "/iot-hardware/microbit通用存取"
+      },
+      {
+        "text": "Micro:bit通用屬性",
+        "link": "/iot-hardware/microbit通用屬性"
+      },
+      {
+        "text": "使用 BLE 與 LinkIt 7697 開發板互動",
+        "link": "/iot-hardware/使用-ble-與-linkit-7697-開發板互動"
+      }
+    ]
+  },
+  {
+    "text": "機器人專區 (34)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "📑 分類總覽",
+        "link": "/robotics/"
+      },
+      {
+        "text": "[App Inventor IoT ] Lesson 4: 4-axis robotarm",
+        "link": "/robotics/app-inventor-iot-lesson-4-4-axis-robotarm"
+      },
+      {
+        "text": "[App Inventor x Lego EV3 robot] Button control",
+        "link": "/robotics/app-inventor-x-lego-ev3-robot-button-control"
+      },
+      {
+        "text": "[App Inventor x Lego EV3 robot] One touch control",
+        "link": "/robotics/app-inventor-x-lego-ev3-robot-one-touch-control"
+      },
+      {
+        "text": "[App Inventor x Lego EV3 robot] Sensor panel",
+        "link": "/robotics/app-inventor-x-lego-ev3-robot-sensor-panel"
+      },
+      {
+        "text": "Android手機與樂高NXT主機藍牙配對",
+        "link": "/robotics/android手機與樂高nxt主機藍牙配對"
+      },
+      {
+        "text": "Android手機與樂高NXT主機藍牙配對",
+        "link": "/robotics/android手機與樂高nxt主機藍牙配對_1"
+      },
+      {
+        "text": "App Inventor for LEGO MindStorms EV3 robot",
+        "link": "/robotics/app-inventor-for-lego-mindstorms-ev3-robot"
+      },
+      {
+        "text": "App Inventor 直接控制樂高 EV3 機器人 Direct Command",
+        "link": "/robotics/app-inventor-直接控制樂高-ev3-機器人-direct-command"
+      },
+      {
+        "text": "AppInventor與樂高機器人",
+        "link": "/robotics/appinventor與樂高機器人"
+      },
+      {
+        "text": "ble_lesson6_robot",
+        "link": "/robotics/ble_lesson6_robot"
+      },
+      {
+        "text": "ble_robot",
+        "link": "/robotics/ble_robot"
+      },
+      {
+        "text": "ble_robotarm",
+        "link": "/robotics/ble_robotarm"
+      },
+      {
+        "text": "ble_robotarm_7697",
+        "link": "/robotics/ble_robotarm_7697"
+      },
+      {
+        "text": "ev3buttoncontrol",
+        "link": "/robotics/ev3buttoncontrol"
+      },
+      {
+        "text": "ev3colorsensor",
+        "link": "/robotics/ev3colorsensor"
+      },
+      {
+        "text": "ev3commands",
+        "link": "/robotics/ev3commands"
+      },
+      {
+        "text": "Ev3GyroSensor",
+        "link": "/robotics/ev3gyrosensor"
+      },
+      {
+        "text": "ev3ui",
+        "link": "/robotics/ev3ui"
+      },
+      {
+        "text": "Lego Ev3ColorSensor 樂高EV3機器人- 顏色感測器元件",
+        "link": "/robotics/lego-ev3colorsensor-樂高ev3機器人-顏色感測器元件"
+      },
+      {
+        "text": "Lego Ev3Commands 樂高EV3機器人- 直接指令元件",
+        "link": "/robotics/lego-ev3commands-樂高ev3機器人-直接指令元件"
+      },
+      {
+        "text": "Lego Ev3GyroSensor 樂高EV3機器人-陀螺儀感測器元件",
+        "link": "/robotics/lego-ev3gyrosensor-樂高ev3機器人-陀螺儀感測器元件"
+      },
+      {
+        "text": "Lego Ev3motors 樂高EV3機器人-馬達控制元件",
+        "link": "/robotics/lego-ev3motors-樂高ev3機器人-馬達控制元件"
+      },
+      {
+        "text": "Lego Ev3Sound 樂高EV3機器人- 音效播放元件",
+        "link": "/robotics/lego-ev3sound-樂高ev3機器人-音效播放元件"
+      },
+      {
+        "text": "Lego Ev3TouchSensor 樂高EV3機器人- 觸碰感測器元件",
+        "link": "/robotics/lego-ev3touchsensor-樂高ev3機器人-觸碰感測器元件"
+      },
+      {
+        "text": "Lego Ev3UI 樂高EV3機器人- 螢幕顯示元件",
+        "link": "/robotics/lego-ev3ui-樂高ev3機器人-螢幕顯示元件"
+      },
+      {
+        "text": "Lego Ev3UltrasonicSensor 樂高EV3機器人- 超音波感測器元件",
+        "link": "/robotics/lego-ev3ultrasonicsensor-樂高ev3機器人-超音波感測器元件"
+      },
+      {
+        "text": "NxtDirectCommand的SetInputMode參數說明",
+        "link": "/robotics/nxtdirectcommand的setinputmode參數說明"
+      },
+      {
+        "text": "Wheeled robot control with LinkIt 7697(BLE)",
+        "link": "/robotics/wheeled-robot-control-with-linkit-7697ble"
+      },
+      {
+        "text": "如何使用App Inventor存取mindsensors設備",
+        "link": "/robotics/如何使用app-inventor存取mindsensors設備"
+      },
+      {
+        "text": "手機掃描QR二維條碼決定機器人動作",
+        "link": "/robotics/手機掃描qr二維條碼決定機器人動作"
+      },
+      {
+        "text": "機器人自走車",
+        "link": "/robotics/北科大互動媒體設計系-android系統互動創作課程-機器人自走車"
+      },
+      {
+        "text": "物聯網教學範例：Arduino/Lego/LinkIt系列開發平台",
+        "link": "/robotics/物聯網教學範例arduinolegolinkit系列開發平台"
+      },
+      {
+        "text": "組裝基礎雙輪機器人",
+        "link": "/robotics/組裝基礎雙輪機器人"
+      },
+      {
+        "text": "關於 AI2 的 Lego EV3 機器人控制元件",
+        "link": "/robotics/關於-ai2-的-lego-ev3-機器人控制元件"
+      }
+    ]
+  },
+  {
+    "text": "AI 與視覺辨識 (12)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "📑 分類總覽",
+        "link": "/ai-vision/"
+      },
+      {
+        "text": "LinkIt 7697 雙輪機器人結合 PIC 視覺辨識功能",
+        "link": "/ai-vision/linkit-7697-雙輪機器人結合-pic-視覺辨識功能"
+      },
+      {
+        "text": "microbit 雙輪機器人結合 PIC 視覺辨識功能",
+        "link": "/ai-vision/microbit-雙輪機器人結合-pic-視覺辨識功能"
+      },
+      {
+        "text": "MIT App Inventor 視覺辨識範例 - 水果分類器",
+        "link": "/ai-vision/mit-app-inventor-視覺辨識範例-水果分類器"
+      },
+      {
+        "text": "ms_facedetection",
+        "link": "/ai-vision/ms_facedetection"
+      },
+      {
+        "text": "Personal Image Classifier (PIC) Tools 自訂神經網路視覺辨識",
+        "link": "/ai-vision/personal-image-classifier-pic-tools-自訂神經網路視覺辨識"
+      },
+      {
+        "text": "Photo analysis with Microsoft Congitve Services, using Makeblock CamVision extension",
+        "link": "/ai-vision/photo-analysis-with-microsoft-congitve-services-using-makebloc-ef0343"
+      },
+      {
+        "text": "pic_ev3",
+        "link": "/ai-vision/pic_ev3"
+      },
+      {
+        "text": "上傳照片到微軟認知服務Computer Vision API，使用 Makeblock CamVision",
+        "link": "/ai-vision/上傳照片到微軟認知服務computer-vision-api使用-makeblock-camvision"
+      },
+      {
+        "text": "如何匯入 .aix 擴充元件到 App Inventor 測試伺服器",
+        "link": "/ai-vision/如何匯入-aix-擴充元件到-app-inventor-測試伺服器"
+      },
+      {
+        "text": "樂高EV3機器人結合 PIC 視覺辨識功能",
+        "link": "/ai-vision/樂高ev3機器人結合-pic-視覺辨識功能"
+      },
+      {
+        "text": "檢查生日 - DatePicker元件",
+        "link": "/ai-vision/檢查生日-datepicker元件"
+      },
+      {
+        "text": "計算面積 (ListPicker搭配副程式)",
+        "link": "/ai-vision/計算面積-listpicker搭配副程式"
+      }
+    ]
+  },
+  {
+    "text": "地圖、雲端與開放資料 (48)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "📑 分類總覽",
+        "link": "/maps-data/"
+      },
+      {
+        "text": "ai2_storage_tinydb",
+        "link": "/maps-data/ai2_storage_tinydb"
+      },
+      {
+        "text": "App Inventor Classic 單機版(無網路)",
+        "link": "/maps-data/app-inventor-classic-單機版無網路"
+      },
+      {
+        "text": "circle 圓形元件",
+        "link": "/maps-data/circle-圓形元件"
+      },
+      {
+        "text": "Circle元件 / Map",
+        "link": "/maps-data/circle元件-map"
+      },
+      {
+        "text": "CloudDB",
+        "link": "/maps-data/clouddb"
+      },
+      {
+        "text": "CloudDB",
+        "link": "/maps-data/clouddb_1"
+      },
+      {
+        "text": "custom_tinyWebDB",
+        "link": "/maps-data/custom_tinywebdb"
+      },
+      {
+        "text": "Gogoro 電動機車充電站查詢",
+        "link": "/maps-data/gogoro-電動機車充電站查詢"
+      },
+      {
+        "text": "Google Chart API 雲端圖表工具-動態更新",
+        "link": "/maps-data/google-chart-api-雲端圖表工具-動態更新"
+      },
+      {
+        "text": "Google Chart 隨機產生折線圖",
+        "link": "/maps-data/google-chart-隨機產生折線圖"
+      },
+      {
+        "text": "Google Image Charts API 雲端圖表工具",
+        "link": "/maps-data/google-image-charts-api-雲端圖表工具"
+      },
+      {
+        "text": "Google Static Map 繪製兩點直線",
+        "link": "/maps-data/google-static-map-繪製兩點直線"
+      },
+      {
+        "text": "Google Street View API 靜態街景圖",
+        "link": "/maps-data/google-street-view-api-靜態街景圖"
+      },
+      {
+        "text": "Google 街景圖應用",
+        "link": "/maps-data/google-街景圖應用"
+      },
+      {
+        "text": "gpsmail",
+        "link": "/maps-data/gpsmail"
+      },
+      {
+        "text": "LASS  資料查詢",
+        "link": "/maps-data/lass-資料查詢"
+      },
+      {
+        "text": "linestring 線字串元件",
+        "link": "/maps-data/linestring-線字串元件"
+      },
+      {
+        "text": "Location Sensor 取得經緯度座標後，送出給Google Map 來定位",
+        "link": "/maps-data/share-location-sensor-取得經緯度座標後送出給google-map-來定位"
+      },
+      {
+        "text": "Map地圖元件",
+        "link": "/maps-data/map地圖元件"
+      },
+      {
+        "text": "marker",
+        "link": "/maps-data/marker"
+      },
+      {
+        "text": "marker 標記元件",
+        "link": "/maps-data/marker-標記元件"
+      },
+      {
+        "text": "PM2.5空氣品質查詢結合Google圖表",
+        "link": "/maps-data/pm2-5空氣品質查詢結合google圖表"
+      },
+      {
+        "text": "Tinydb - 寫入姓名學號電話",
+        "link": "/maps-data/tinydb-寫入姓名學號電話"
+      },
+      {
+        "text": "tinydb_note",
+        "link": "/maps-data/tinydb_note"
+      },
+      {
+        "text": "WebViewer 元件結合Google Map路徑規劃",
+        "link": "/maps-data/webviewer-元件結合google-map路徑規劃"
+      },
+      {
+        "text": "WebViewer元件結合GoogleMap",
+        "link": "/maps-data/webviewer元件結合googlemap"
+      },
+      {
+        "text": "WebViewer元件結合GoogleMap V2",
+        "link": "/maps-data/webviewer元件結合googlemap-v2"
+      },
+      {
+        "text": "上傳資料到 Google 試算表",
+        "link": "/maps-data/上傳資料到-google-試算表"
+      },
+      {
+        "text": "使用 Navigation 導航元件進行路徑規劃",
+        "link": "/maps-data/使用-navigation-導航元件進行路徑規劃"
+      },
+      {
+        "text": "使用 Web 元件取得Facebook 粉絲專頁按讚數 V1.0",
+        "link": "/maps-data/使用-web-元件取得facebook-粉絲專頁按讚數-v1-0"
+      },
+      {
+        "text": "使用 Web 元件取得Facebook 粉絲專頁按讚數 V1.5   改用JsonTextDecode方法",
+        "link": "/maps-data/使用-web-元件取得facebook-粉絲專頁按讚數-v1-5-改用jsontextdecode方法"
+      },
+      {
+        "text": "使用QRCode掃描後送出到Google Map搜尋",
+        "link": "/maps-data/share-使用qrcode掃描後送出到google-map搜尋"
+      },
+      {
+        "text": "分享照片到Facebook - Sharing 元件",
+        "link": "/maps-data/分享照片到facebook-sharing-元件"
+      },
+      {
+        "text": "利用Google Chart API畫圖表",
+        "link": "/maps-data/北科大互動媒體設計系-android系統互動創作課程-利用google-chart-api畫圖表"
+      },
+      {
+        "text": "取得 Mediatek Cloud Sandbox 的資料點 (JSON)",
+        "link": "/maps-data/取得-mediatek-cloud-sandbox-的資料點-json"
+      },
+      {
+        "text": "取得中央氣象局即時紫外線資料",
+        "link": "/maps-data/取得中央氣象局即時紫外線資料"
+      },
+      {
+        "text": "地圖元件與多邊形元件應用",
+        "link": "/maps-data/地圖元件與多邊形元件應用"
+      },
+      {
+        "text": "學校附近哪裡有好吃的 - ActivityStarter 與 Google Static Map",
+        "link": "/maps-data/學校附近哪裡有好吃的-activitystarter-與-google-static-map"
+      },
+      {
+        "text": "將GPS座標透過 email 送出",
+        "link": "/maps-data/將gps座標透過-email-送出"
+      },
+      {
+        "text": "掃描QRCode後開啓GoogleMap定位",
+        "link": "/maps-data/掃描qrcode後開啓googlemap定位"
+      },
+      {
+        "text": "於背景記錄GPS資料",
+        "link": "/maps-data/於背景記錄gps資料"
+      },
+      {
+        "text": "查詢博客來書籍資料 Web元件",
+        "link": "/maps-data/查詢博客來書籍資料-web元件"
+      },
+      {
+        "text": "校園導覽程式",
+        "link": "/maps-data/校園導覽程式"
+      },
+      {
+        "text": "百度地圖 SDK - 靜態地圖 static map",
+        "link": "/maps-data/百度地圖-sdk-靜態地圖-static-map"
+      },
+      {
+        "text": "空氣品質指數_搭配排序功能",
+        "link": "/maps-data/空氣品質指數_搭配排序功能"
+      },
+      {
+        "text": "簡易計步器結合tinyDB資料庫紀錄",
+        "link": "/maps-data/簡易計步器結合tinydb資料庫紀錄"
+      },
+      {
+        "text": "紫外線強度查詢",
+        "link": "/maps-data/紫外線強度查詢"
+      },
+      {
+        "text": "行政院環保署即時空污指標查詢 PM2.5",
+        "link": "/maps-data/行政院環保署即時空污指標查詢-pm2-5"
+      }
+    ]
+  },
+  {
+    "text": "專題與範例教學 (61)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "📑 分類總覽",
+        "link": "/tutorials/"
+      },
+      {
+        "text": "1A2B猜數字遊戲",
+        "link": "/tutorials/1a2b猜數字遊戲"
+      },
+      {
+        "text": "ActivityStarter",
+        "link": "/tutorials/activitystarter"
+      },
+      {
+        "text": "ai2_sensor_gyro",
+        "link": "/tutorials/ai2_sensor_gyro"
+      },
+      {
+        "text": "App Inventor可以寫背景服務了",
+        "link": "/tutorials/app-inventor可以寫背景服務了"
+      },
+      {
+        "text": "barcodescanner",
+        "link": "/tutorials/barcodescanner"
+      },
+      {
+        "text": "binaryclock 二進位時鐘",
+        "link": "/tutorials/binaryclock-二進位時鐘"
+      },
+      {
+        "text": "BMI計算程式 - 畫面切換功能",
+        "link": "/tutorials/bmi計算程式-畫面切換功能"
+      },
+      {
+        "text": "Canvas 移動圖案與判斷手指移動方向",
+        "link": "/tutorials/canvas-移動圖案與判斷手指移動方向"
+      },
+      {
+        "text": "Canvas 移動圖案與判斷手指移動方向",
+        "link": "/tutorials/canvas-移動圖案與判斷手指移動方向_1"
+      },
+      {
+        "text": "Canvas的Flung(揮過)事件",
+        "link": "/tutorials/canvas的flung揮過事件"
+      },
+      {
+        "text": "clickrect",
+        "link": "/tutorials/clickrect"
+      },
+      {
+        "text": "Google Search",
+        "link": "/tutorials/google-search"
+      },
+      {
+        "text": "ImageSprite簡易動畫",
+        "link": "/tutorials/imagesprite簡易動畫"
+      },
+      {
+        "text": "OOXX 九宮格遊戲",
+        "link": "/tutorials/ooxx-九宮格遊戲"
+      },
+      {
+        "text": "Orientation-Sensor 姿態感應器",
+        "link": "/tutorials/orientation-sensor-姿態感應器"
+      },
+      {
+        "text": "project01 控制LED亮與暗",
+        "link": "/tutorials/share-project01-控制led亮與暗"
+      },
+      {
+        "text": "QRCode_businesscard",
+        "link": "/tutorials/qrcode_businesscard"
+      },
+      {
+        "text": "Screen 螢幕元件說明",
+        "link": "/tutorials/screen-螢幕元件說明"
+      },
+      {
+        "text": "share",
+        "link": "/tutorials/share"
+      },
+      {
+        "text": "Spinner下拉式選單與 ListView",
+        "link": "/tutorials/spinner下拉式選單與-listview"
+      },
+      {
+        "text": "temp",
+        "link": "/tutorials/temp"
+      },
+      {
+        "text": "TTS元件 - 說出我的名字",
+        "link": "/tutorials/tts元件-說出我的名字"
+      },
+      {
+        "text": "二維清單教學",
+        "link": "/tutorials/二維清單教學"
+      },
+      {
+        "text": "二進位時鐘",
+        "link": "/tutorials/二進位時鐘"
+      },
+      {
+        "text": "互動式餐點抉擇裝置 Android / App Inventor",
+        "link": "/tutorials/互動式餐點抉擇裝置-android-app-inventor"
+      },
+      {
+        "text": "交作業",
+        "link": "/tutorials/share-交作業"
+      },
+      {
+        "text": "使用 App Inventor 設計行動遊戲軟體",
+        "link": "/tutorials/share-使用-app-inventor-設計行動遊戲軟體"
+      },
+      {
+        "text": "分享園地",
+        "link": "/tutorials/share-分享園地"
+      },
+      {
+        "text": "判斷兩點距離並繪製連線",
+        "link": "/tutorials/判斷兩點距離並繪製連線"
+      },
+      {
+        "text": "加法小遊戲",
+        "link": "/tutorials/加法小遊戲"
+      },
+      {
+        "text": "加速度感應器達到圖片的平移, 上下移動, 以及放大縮小的效果.",
+        "link": "/tutorials/share-加速度感應器達到圖片的平移-上下移動-以及放大縮小的效果"
+      },
+      {
+        "text": "取得像素顏色",
+        "link": "/tutorials/取得像素顏色"
+      },
+      {
+        "text": "在Canvas上點擊兩次後，畫出一個長方形",
+        "link": "/tutorials/share-在canvas上點擊兩次後畫出一個長方形"
+      },
+      {
+        "text": "如何使用 MIT AICompanion 無線同步功能",
+        "link": "/tutorials/如何使用-mit-aicompanion-無線同步功能"
+      },
+      {
+        "text": "如何讓手機可安裝Android / App Inventor程式",
+        "link": "/tutorials/如何讓手機可安裝android-app-inventor程式"
+      },
+      {
+        "text": "成績管理系統 V1.5",
+        "link": "/tutorials/成績管理系統-v1-5"
+      },
+      {
+        "text": "成績輸入_使用清單",
+        "link": "/tutorials/成績輸入_使用清單"
+      },
+      {
+        "text": "抽籤",
+        "link": "/tutorials/抽籤"
+      },
+      {
+        "text": "拉動控制條改變顏色",
+        "link": "/tutorials/拉動控制條改變顏色"
+      },
+      {
+        "text": "指針式時鐘",
+        "link": "/tutorials/指針式時鐘"
+      },
+      {
+        "text": "搖晃手機改變顏色 - Orientation 姿態感測器",
+        "link": "/tutorials/搖晃手機改變顏色-orientation-姿態感測器"
+      },
+      {
+        "text": "搶頭香－華氏與攝氏溫度轉換程式",
+        "link": "/tutorials/share-搶頭香-華氏與攝氏溫度轉換程式"
+      },
+      {
+        "text": "數字進位轉換",
+        "link": "/tutorials/數字進位轉換"
+      },
+      {
+        "text": "有聲故事書 (工研院文字轉語音服務)",
+        "link": "/tutorials/有聲故事書-工研院文字轉語音服務"
+      },
+      {
+        "text": "比大小遊戲",
+        "link": "/tutorials/比大小遊戲"
+      },
+      {
+        "text": "猜數字範圍",
+        "link": "/tutorials/猜數字範圍"
+      },
+      {
+        "text": "產生QR code 二維條碼",
+        "link": "/tutorials/產生qr-code-二維條碼"
+      },
+      {
+        "text": "發送簡訊",
+        "link": "/tutorials/發送簡訊"
+      },
+      {
+        "text": "相片藝廊-使用計時器定時更換圖片",
+        "link": "/tutorials/相片藝廊-使用計時器定時更換圖片"
+      },
+      {
+        "text": "相片藝廊-觸控版",
+        "link": "/tutorials/相片藝廊-觸控版"
+      },
+      {
+        "text": "第二課的作業",
+        "link": "/tutorials/share-第二課的作業"
+      },
+      {
+        "text": "簡易檔案讀寫",
+        "link": "/tutorials/簡易檔案讀寫"
+      },
+      {
+        "text": "簡易瀏覽器",
+        "link": "/tutorials/簡易瀏覽器"
+      },
+      {
+        "text": "終極密碼",
+        "link": "/tutorials/終極密碼"
+      },
+      {
+        "text": "羅盤程式",
+        "link": "/tutorials/share-羅盤程式"
+      },
+      {
+        "text": "計步器",
+        "link": "/tutorials/share-計步器"
+      },
+      {
+        "text": "計算腰圍臀圍比的小程式",
+        "link": "/tutorials/share-計算腰圍臀圍比的小程式"
+      },
+      {
+        "text": "記帳本",
+        "link": "/tutorials/記帳本"
+      },
+      {
+        "text": "隨機改變顏色",
+        "link": "/tutorials/隨機改變顏色"
+      },
+      {
+        "text": "顯示姿態感測器三軸向資訊",
+        "link": "/tutorials/顯示姿態感測器三軸向資訊"
+      },
+      {
+        "text": "點擊畫布兩次，畫圓形",
+        "link": "/tutorials/點擊畫布兩次畫圓形"
+      }
+    ]
+  },
+  {
+    "text": "課程、認證與競賽 (19)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "📑 分類總覽",
+        "link": "/courses-events/"
+      },
+      {
+        "text": "10/20   平板電腦公用帳號",
+        "link": "/courses-events/課程公告-1020-平板電腦公用帳號"
+      },
+      {
+        "text": "10/25   minus免費網路空間申請  10GB",
+        "link": "/courses-events/課程公告-1025-minus免費網路空間申請-10gb"
+      },
+      {
+        "text": "2012暑期營隊班課程",
+        "link": "/courses-events/2012暑期營隊班課程"
+      },
+      {
+        "text": "Canvas運用之兩點觸控畫方形",
+        "link": "/courses-events/北科大互動媒體設計系-android系統互動創作課程-canvas運用之兩點觸控畫方形"
+      },
+      {
+        "text": "MIT App Inventor Hackathon 2020",
+        "link": "/courses-events/mit-app-inventor-hackathon-2020"
+      },
+      {
+        "text": "TQC+ 創意App程式設計 (App Inventor) 認證",
+        "link": "/courses-events/tqc-創意app程式設計-app-inventor-認證"
+      },
+      {
+        "text": "TQC+ 創意App程式設計認證 (App Inventor)",
+        "link": "/courses-events/tqc-創意app程式設計認證-app-inventor"
+      },
+      {
+        "text": "以藍牙操控之互動展示裝置",
+        "link": "/courses-events/北科大互動媒體設計系-android系統互動創作課程-以藍牙操控之互動展示裝置"
+      },
+      {
+        "text": "北科●大滿足",
+        "link": "/courses-events/北科大互動媒體設計系-android系統互動創作課程-北科大滿足"
+      },
+      {
+        "text": "北科大互動媒體設計系 - Android系統互動創作課程",
+        "link": "/courses-events/北科大互動媒體設計系-android系統互動創作課程"
+      },
+      {
+        "text": "可觀看遙控餵魚器",
+        "link": "/courses-events/北科大互動媒體設計系-android系統互動創作課程-可觀看遙控餵魚器"
+      },
+      {
+        "text": "台中未來教師社群",
+        "link": "/courses-events/台中未來教師社群"
+      },
+      {
+        "text": "吉普賽之神奇讀心術",
+        "link": "/courses-events/北科大互動媒體設計系-android系統互動創作課程-吉普賽之神奇讀心術"
+      },
+      {
+        "text": "基督書院博雅學院 Android手機程式設計課程2018",
+        "link": "/courses-events/基督書院博雅學院-android手機程式設計課程2018"
+      },
+      {
+        "text": "成績輸出查詢系統",
+        "link": "/courses-events/北科大互動媒體設計系-android系統互動創作課程-成績輸出查詢系統"
+      },
+      {
+        "text": "新北市108學年度MIT App Inventor師資培訓暨學生徵件賽",
+        "link": "/courses-events/新北市108學年度mit-app-inventor師資培訓暨學生徵件賽"
+      },
+      {
+        "text": "簡易計算機",
+        "link": "/courses-events/北科大互動媒體設計系-android系統互動創作課程-簡易計算機"
+      },
+      {
+        "text": "課程公告",
+        "link": "/courses-events/課程公告"
+      },
+      {
+        "text": "雲端智慧窗簾",
+        "link": "/courses-events/北科大互動媒體設計系-android系統互動創作課程-雲端智慧窗簾"
+      }
+    ]
+  }
+]

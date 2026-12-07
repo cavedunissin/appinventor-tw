@@ -1,0 +1,19 @@
+---
+title: "機器人自走車"
+---
+
+# 機器人自走車
+
+說明:使用AppInventor經由Bluetooth控制Motoduino自走車
+
+!
+
+Motoduino端程式如附件Mduino_car.txt
+
+!
+
+由BluetoothClient.SendText傳送方向指令到Motoduino端，接收後進行動作
+
+::: info 相關範例檔案（Google 雲端硬碟）
+此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1aWR-0-vEsOYZHEFvKLYmwxM5tOEw3-F2)
+:::

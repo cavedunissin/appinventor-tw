@@ -1,0 +1,58 @@
+---
+title: "Gogoro 電動機車充電站查詢"
+---
+
+# Gogoro 電動機車充電站查詢
+
+Gogoro 電動機車最近在路上的能見度愈來愈高了，想不想寫一個app來查詢各充電站的資料呢？
+
+Gogoro 將所有充電站的站點資料以 json 格式提供在網路上([https://wapi.gogoro.com/tw/api/vm/list](https://wapi.gogoro.com/tw/api/vm/list))，這樣就能透過 Web元件的 jsonTextDecode 指令來拆成 list。後續就很好做啦
+
+一個充電站結構長這樣：
+
+- Id: 站點ID
+- LocName：站點名稱
+- Latitude：站點緯度
+- Longitude：站點經度
+- ZipCode：郵遞區號
+- Address：地址
+- District：行政區
+- City：縣市
+- AvailableTime：服務時間
+- AvailableTimeByte
+
+您可以用類似[ codebeautify](http://codebeautify.org/jsonviewer) 這類型的網站，可以把 json 格式整理地漂漂亮亮，這樣在找資料就更方便了
+
+程式執行畫面如下，初始畫面：
+
+!
+
+先選擇縣市，再選擇該縣市的行政區。就可以看到該行政區下的所有站點。
+
+!
+
+!
+
+!
+
+本程式感謝台大機械 (也是 CAVEDU 講師團喔！) 施力維同學
+
+以下是台北市中正區的所有站點。站點的地址、開放時間與經緯度座標也會列出來，這時候點選[開啟地圖] 就可以將該站點的經緯度座標透過 ActicityStarter 丟給 Google Map app 來定位。
+
+!
+
+另一方面，也可以根據您所在地來計算出離您最近的充電站在哪邊喔！
+
+文山區的[蘋果派站]
+
+!
+
+!
+
+!
+
+!
+
+::: info 相關範例檔案（Google 雲端硬碟）
+此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1uabBzpPZdhXWtwm8KOgfOHNhegssycM8)
+:::

@@ -1,0 +1,14 @@
+{
+  "name": "appinventor-tw",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AppInventor 中文學習網 — MIT App Inventor 2 中文教學與物聯網實作知識庫",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
