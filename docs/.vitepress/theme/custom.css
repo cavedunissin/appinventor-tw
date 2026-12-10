@@ -1,17 +1,111 @@
+/* AppInventor.tw 原始品牌色系：App Inventor 亮草綠 + 科技淺藍 + 深海藍 */
 :root {
-  --vp-c-brand-1: #4d8b31;
-  --vp-c-brand-2: #5ea33d;
-  --vp-c-brand-3: #3e7326;
-  --vp-c-brand-soft: rgba(94, 163, 61, 0.14);
+  --vp-c-brand-1: #6ca412;
+  --vp-c-brand-2: #7cb518;
+  --vp-c-brand-3: #5b8b0f;
+  --vp-c-brand-soft: rgba(124, 181, 24, 0.14);
+
+  --app-sky-bg: #f0f8fd;
+  --app-sky-border: #cde8f9;
+  --app-navy: #16374b;
+  --app-cyan: #0099cc;
+
+  --vp-c-bg-soft: #f3f9fd;
+  --vp-c-bg-alt: #f5fafe;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #16374b 15%, #0088bb 55%, #7cb518 95%);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, rgba(124, 181, 24, 0.28) 40%, rgba(0, 188, 212, 0.28) 60%);
+  --vp-home-hero-image-filter: blur(44px);
+
+  --vp-button-brand-bg: #7cb518;
+  --vp-button-brand-hover-bg: #6ca412;
+  --vp-button-brand-active-bg: #5b8b0f;
+  --vp-button-alt-bg: #e8f5fc;
+  --vp-button-alt-text: #16374b;
+  --vp-button-alt-hover-bg: #d4ecfa;
 }
 
 .dark {
-  --vp-c-brand-1: #7bc950;
-  --vp-c-brand-2: #8fd468;
-  --vp-c-brand-3: #64b33b;
-  --vp-c-brand-soft: rgba(123, 201, 80, 0.16);
+  --vp-c-brand-1: #93d12c;
+  --vp-c-brand-2: #a5df44;
+  --vp-c-brand-3: #7cb518;
+  --vp-c-brand-soft: rgba(147, 209, 44, 0.16);
+
+  --vp-home-hero-name-background: linear-gradient(120deg, #8fd3f4 15%, #93d12c 85%);
+  --vp-button-brand-bg: #7cb518;
+  --vp-button-brand-hover-bg: #8cc629;
+  --vp-button-alt-bg: #1c2d3a;
+  --vp-button-alt-text: #d7effc;
+  --vp-button-alt-hover-bg: #243b4d;
 }
 
+/* 導覽列 Logo 圓角與配色 */
+.VPNavBarTitle .logo {
+  border-radius: 6px;
+  height: 28px;
+  width: 28px;
+}
+
+.VPNavBar {
+  border-bottom: 2px solid var(--app-sky-border);
+}
+
+.dark .VPNavBar {
+  border-bottom: 1px solid rgba(124, 181, 24, 0.25);
+}
+
+/* 首頁頂部原版 AppInventor.tw 經典橫幅 */
+.app-tw-banner-bar {
+  max-width: 1152px;
+  margin: 20px auto 0;
+  padding: 0 24px;
+}
+
+.app-tw-banner-bar img {
+  display: block;
+  width: 100%;
+  max-height: 210px;
+  object-fit: contain;
+  background: #ffffff;
+  border: 1px solid #cde8f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(22, 55, 75, 0.08);
+}
+
+@media (min-width: 640px) {
+  .app-tw-banner-bar {
+    padding: 0 48px;
+  }
+}
+
+@media (min-width: 960px) {
+  .app-tw-banner-bar {
+    padding: 0 64px;
+  }
+}
+
+/* 分類卡片微調，呼應原站藍綠科技風 */
+.VPFeature {
+  border-color: #d7effc !important;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.VPFeature:hover {
+  border-color: #7cb518 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 153, 204, 0.1);
+}
+
+.dark .VPFeature {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.dark .VPFeature:hover {
+  border-color: #93d12c !important;
+}
+
+/* YouTube 影片響應式容器 */
 .video-wrapper {
   position: relative;
   width: 100%;

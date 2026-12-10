@@ -15,10 +15,12 @@ export default defineConfig({
   },
 
   head: [
-    ['meta', { name: 'theme-color', content: '#5e9f3a' }]
+    ['link', { rel: 'icon', type: 'image/png', href: '/appinventor-tw/images/appinventor-tw-logo.png' }],
+    ['meta', { name: 'theme-color', content: '#7cb518' }]
   ],
 
   themeConfig: {
+    logo: '/images/appinventor-tw-logo.png',
     siteTitle: 'AppInventor 中文學習網',
 
     nav: [
