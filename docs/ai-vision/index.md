@@ -9,7 +9,6 @@ Personal Image Classifier (PIC)、影像辨識與 .aix 擴充元件（共 12 篇
 - [LinkIt 7697 雙輪機器人結合 PIC 視覺辨識功能](/ai-vision/linkit-7697-雙輪機器人結合-pic-視覺辨識功能)
 - [microbit 雙輪機器人結合 PIC 視覺辨識功能](/ai-vision/microbit-雙輪機器人結合-pic-視覺辨識功能)
 - [MIT App Inventor 視覺辨識範例 - 水果分類器](/ai-vision/mit-app-inventor-視覺辨識範例-水果分類器)
-- [ms_facedetection](/ai-vision/ms_facedetection)
 - [Personal Image Classifier (PIC) Tools 自訂神經網路視覺辨識](/ai-vision/personal-image-classifier-pic-tools-自訂神經網路視覺辨識)
 - [Photo analysis with Microsoft Congitve Services, using Makeblock CamVision extension](/ai-vision/photo-analysis-with-microsoft-congitve-services-using-makebloc-ef0343)
 - [pic_ev3](/ai-vision/pic_ev3)

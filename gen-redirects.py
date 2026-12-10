@@ -4,7 +4,9 @@
 舊站（Google 協作平台遷移前）的元件頁網址使用「中文版」，新站改為「中文化」，
 舊書籤與 Google 索引仍指向舊網址。本腳本為 components/ 下每一個含「中文化」的
 檔案，在 docs/public/components/ 產生對應舊 slug 的轉址頁（目錄式與 .html 式兩種，
-對應 cleanUrls 的兩種存取形式），以 meta refresh + JS + 純文字連結三重轉址。
+對應舊網址的兩種存取形式），以 meta refresh + JS + 純文字連結三重轉址。
+注意：本站未啟用 cleanUrls，文章是扁平的 .html 檔，轉址目標必須是不帶尾端斜線的
+乾淨網址（GitHub Pages 會由 .html 檔提供），帶尾端斜線會 404。
 """
 from pathlib import Path
 from urllib.parse import quote
@@ -35,7 +37,7 @@ count = 0
 for md in sorted(SRC.glob('*中文化*.md')):
     new_slug = md.name[:-3]  # 去掉 .md
     old_slug = new_slug.replace('中文化', '中文版')
-    target = f'{SITE}/components/{quote(new_slug)}/'
+    target = f'{SITE}/components/{quote(new_slug)}'
     target_js = "'" + target.replace("'", "\\'") + "'"
     html = TEMPLATE.format(target=target, target_js=target_js)
     (DST / old_slug).mkdir(parents=True, exist_ok=True)
