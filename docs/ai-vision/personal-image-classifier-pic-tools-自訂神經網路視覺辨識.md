@@ -10,7 +10,7 @@ MIT App Inventor 團隊蠻早就發佈了[ look extension](https://mit-cml.githu
 
 請看MIT App Inventor 這位帥氣學生開發者的介紹影片，針對繁複的訓練流程建立好一個網頁，您可用電腦或手機(手機操作會比較辛苦，因為還沒針對行動裝置調整版面) 開啟[這個網頁 （https://classifier.appinventor.mit.edu/）](https://classifier.appinventor.mit.edu/)就可以進行操作。
 
-這確實呼應了咱們的新書書名《實戰AI資料導向式學習》，只有您自己最清楚"怎樣才是夠好的資料"，
+這確實呼應了咱們的新書書名[《實戰AI資料導向式學習》](https://www.books.com.tw/products/E050069030)，只有您自己最清楚"怎樣才是夠好的資料"，
 
 請直接下載 .aia 來玩吧，本範例已經針對 CAVEDU AI 車情境的路牌訓練好了，按下app的按鈕，拍照就可以透過之前訓練好的神經網路進行視覺分類，無需使用任何雲端服務，聽起來很棒吧！
 
