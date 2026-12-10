@@ -57,7 +57,6 @@ title: "專題與範例教學"
 - [相片藝廊-使用計時器定時更換圖片](/tutorials/相片藝廊-使用計時器定時更換圖片)
 - [相片藝廊-觸控版](/tutorials/相片藝廊-觸控版)
 - [第二課的作業](/tutorials/share-第二課的作業)
-- [簡易檔案讀寫](/tutorials/簡易檔案讀寫)
 - [簡易瀏覽器](/tutorials/簡易瀏覽器)
 - [終極密碼](/tutorials/終極密碼)
 - [羅盤程式](/tutorials/share-羅盤程式)

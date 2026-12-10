@@ -57,3 +57,7 @@ Delete(text `fileName`)
 以 // 雙斜線開頭的檔案路徑是不對的，因為 assets 檔案無法刪除。
 
 ![](/images/bc64a78ccd6b16fd.png)
+
+::: info 相關範例檔案（Google 雲端硬碟）
+簡易檔案讀寫範例檔案：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1ptKgTSRiJgCl2O2K01j1ta2iw9UOC_Z6)
+:::
