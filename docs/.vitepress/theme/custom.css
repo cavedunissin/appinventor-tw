@@ -77,8 +77,8 @@
   box-shadow: none;
   display: block;
   margin: 1rem auto;
-  max-width: min(100%, 640px);
-  max-height: 640px;
+  max-width: min(100%, 520px);
+  max-height: 480px;
   width: auto;
   height: auto;
 }
