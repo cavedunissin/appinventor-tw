@@ -35,10 +35,14 @@ CAVEDU 為 [MIT App Inventor](https://appinventor.mit.edu/explore/) 的正式教
 
 [CAVEDU 教育團隊](https://www.cavedu.com/) 2026
 
-![](/images/ace1384b0a3cd5ff.jpg)
+<div class="home-images">
+
+![Android 手機程式超簡單!! App Inventor 入門卷](/images/ace1384b0a3cd5ff.jpg)
 
 [![創意 App 程式設計認證指南 App Inventor 2](/images/8a14ebe47d22e23e.jpg)](https://www.tqcplus.org.tw/BookDetail.aspx?CODE=ybXE8pkaiG%20rFL2csyusaQ==)
 
 [![CAVEDU 教育團隊](/images/ab5e56558374b3fe.png)](https://www.cavedu.com/)
 
 [![App Inventor 中文學習社群](/images/b4ed66a696db4da3.png)](https://www.facebook.com/groups/181478879867472/)
+
+</div>

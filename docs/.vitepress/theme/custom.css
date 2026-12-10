@@ -71,13 +71,33 @@
   color: #000000;
 }
 
-/* 圖片：矩形、無邊框、無圓角、無陰影 */
+/* 圖片：矩形、無邊框、無圓角、無陰影；限寬限高，直式截圖不再佔滿整頁 */
 .vp-doc img {
   border-radius: 0;
   box-shadow: none;
-  margin: 0.75rem 0;
-  max-width: 100%;
+  display: block;
+  margin: 1rem auto;
+  max-width: min(100%, 640px);
+  max-height: 640px;
+  width: auto;
   height: auto;
+}
+
+/* 首頁圖片列：並排小圖，書封與 logo 不放大 */
+.home-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.home-images img {
+  max-height: 200px;
+  max-width: 100%;
+  width: auto;
+  margin: 0;
 }
 
 /* 引用區塊：細灰左線，無底色 */
