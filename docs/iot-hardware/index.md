@@ -6,7 +6,6 @@ title: "物聯網與開發板"
 
 Arduino、Arduino 101、LinkIt 7697、BLE 與 micro:bit 整合教學（共 39 篇）
 
-- [101_lesson1_led](/iot-hardware/101_lesson1_led)
 - [[App Inventor and Arduino] Lesson 1: LED Blink](/iot-hardware/app-inventor-and-arduino-lesson-1-led-blink)
 - [[App Inventor and Arduino] Lesson 2: LED fading(PWM)](/iot-hardware/app-inventor-and-arduino-lesson-2-led-fadingpwm)
 - [[App Inventor and Arduino] Lesson 3: Analog read potentiometer](/iot-hardware/app-inventor-and-arduino-lesson-3-analog-read-potentiometer)
