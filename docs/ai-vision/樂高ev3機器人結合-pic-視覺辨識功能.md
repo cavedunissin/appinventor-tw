@@ -73,4 +73,6 @@ STEP3  EV3的藍牙連線設定
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1-2pyeIIVkuQqVa6RT9L0w2gd7LzFRYaF)
+
+pic_ev3 範例檔案：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1j37LqF-S0Z4lYLQwDvObAwKFzwnBP6Rk)
 :::
