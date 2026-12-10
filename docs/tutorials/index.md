@@ -8,7 +8,6 @@ title: "專題與範例教學"
 
 - [1A2B猜數字遊戲](/tutorials/1a2b猜數字遊戲)
 - [ActivityStarter](/tutorials/activitystarter)
-- [ai2_sensor_gyro](/tutorials/ai2_sensor_gyro)
 - [App Inventor可以寫背景服務了](/tutorials/app-inventor可以寫背景服務了)
 - [barcodescanner](/tutorials/barcodescanner)
 - [binaryclock 二進位時鐘](/tutorials/binaryclock-二進位時鐘)
@@ -18,7 +17,6 @@ title: "專題與範例教學"
 - [Canvas的Flung(揮過)事件](/tutorials/canvas的flung揮過事件)
 - [clickrect](/tutorials/clickrect)
 - [Google Search](/tutorials/google-search)
-- [ImageSprite簡易動畫](/tutorials/imagesprite簡易動畫)
 - [OOXX 九宮格遊戲](/tutorials/ooxx-九宮格遊戲)
 - [Orientation-Sensor 姿態感應器](/tutorials/orientation-sensor-姿態感應器)
 - [project01 控制LED亮與暗](/tutorials/share-project01-控制led亮與暗)
@@ -46,7 +44,6 @@ title: "專題與範例教學"
 - [抽籤](/tutorials/抽籤)
 - [拉動控制條改變顏色](/tutorials/拉動控制條改變顏色)
 - [指針式時鐘](/tutorials/指針式時鐘)
-- [搖晃手機改變顏色 - Orientation 姿態感測器](/tutorials/搖晃手機改變顏色-orientation-姿態感測器)
 - [搶頭香－華氏與攝氏溫度轉換程式](/tutorials/share-搶頭香-華氏與攝氏溫度轉換程式)
 - [數字進位轉換](/tutorials/數字進位轉換)
 - [有聲故事書 (工研院文字轉語音服務)](/tutorials/有聲故事書-工研院文字轉語音服務)

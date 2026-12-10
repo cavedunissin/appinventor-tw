@@ -61,3 +61,7 @@ GetHardwareVersion
 取得EV3主機目前的硬體版本
 
 ![](/images/5ca8a2a52a664dba.png)
+
+範例積木
+
+![](/images/c5d05cceaa171911.png)

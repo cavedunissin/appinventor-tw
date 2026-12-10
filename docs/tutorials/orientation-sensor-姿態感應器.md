@@ -73,3 +73,7 @@ Azimuth
 `OrientationSensor.Azimuth`：回傳裝置的方位角。
 
 ![](/images/1c3fc78636756f88.png)
+
+相關元件
+
+陀螺儀（`GyroscopeSensor`）與姿態感測器屬同一感測器家族；如需量測角速度，請使用 `GyroscopeSensor` 元件，姿態角度則使用本頁的 `OrientationSensor`。

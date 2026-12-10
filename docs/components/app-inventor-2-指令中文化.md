@@ -102,7 +102,7 @@ Sensors
 
 [ Clock 時鐘](/components/app-inventor-2-指令中文化-時鐘-clock元件)
 
-[GyroscopeSensor 陀螺儀感測器](/tutorials/ai2_sensor_gyro)
+[GyroscopeSensor 陀螺儀感測器](/tutorials/orientation-sensor-姿態感應器)
 
 [LocationSensor 位置感應器](/components/app-inventor-2-指令中文化-location-sensor-位置感應器)
 

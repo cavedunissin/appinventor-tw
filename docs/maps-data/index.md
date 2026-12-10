@@ -6,7 +6,6 @@ title: "地圖、雲端與開放資料"
 
 Map/GPS、Google API、`TinyDB`/`CloudDB` 與台灣開放資料應用（共 48 篇）
 
-- [ai2_storage_tinydb](/maps-data/ai2_storage_tinydb)
 - [App Inventor Classic 單機版(無網路)](/maps-data/app-inventor-classic-單機版無網路)
 - [circle 圓形元件](/maps-data/circle-圓形元件)
 - [Circle元件 / Map](/maps-data/circle元件-map)
@@ -18,17 +17,13 @@ Map/GPS、Google API、`TinyDB`/`CloudDB` 與台灣開放資料應用（共 48 �
 - [Google Image Charts API 雲端圖表工具](/maps-data/google-image-charts-api-雲端圖表工具)
 - [Google Static Map 繪製兩點直線](/maps-data/google-static-map-繪製兩點直線)
 - [Google Street View API 靜態街景圖](/maps-data/google-street-view-api-靜態街景圖)
-- [Google 街景圖應用](/maps-data/google-街景圖應用)
-- [gpsmail](/maps-data/gpsmail)
 - [LASS  資料查詢](/maps-data/lass-資料查詢)
 - [linestring 線字串元件](/maps-data/linestring-線字串元件)
 - [Location Sensor 取得經緯度座標後，送出給Google Map 來定位](/maps-data/share-location-sensor-取得經緯度座標後送出給google-map-來定位)
 - [Map地圖元件](/maps-data/map地圖元件)
-- [marker](/maps-data/marker)
 - [marker 標記元件](/maps-data/marker-標記元件)
 - [PM2.5空氣品質查詢結合Google圖表](/maps-data/pm2-5空氣品質查詢結合google圖表)
 - [Tinydb - 寫入姓名學號電話](/maps-data/tinydb-寫入姓名學號電話)
-- [tinydb_note](/maps-data/tinydb_note)
 - [WebViewer 元件結合Google Map路徑規劃](/maps-data/webviewer-元件結合google-map路徑規劃)
 - [WebViewer元件結合GoogleMap](/maps-data/webviewer元件結合googlemap)
 - [WebViewer元件結合GoogleMap V2](/maps-data/webviewer元件結合googlemap-v2)
