@@ -18,19 +18,19 @@ title: "Micro:bit加速度感測器"
 
 - 
 
-  - ReadAccelerometerData – 讀取一筆micro:bit的加速度感測器資料。成功讀取會呼叫[AccelerometerDataReceived](http://iot.appinventor.mit.edu/#AccelerometerDataReceived)事件。
+  - ReadAccelerometerData – 讀取一筆micro:bit的加速度感測器資料。成功讀取會呼叫[AccelerometerDataReceived](https://iot.appinventor.mit.edu/#AccelerometerDataReceived)事件。
 
 - 
 
-  - ReadAccelerometerPeriod – 讀取目前micro:bit加速度感測器的讀取速度(report rate)。成功讀取會呼叫[AccelerometerPeriodReceived](http://iot.appinventor.mit.edu/#AccelerometerPeriodReceived)事件。
+  - ReadAccelerometerPeriod – 讀取目前micro:bit加速度感測器的讀取速度(report rate)。成功讀取會呼叫[AccelerometerPeriodReceived](https://iot.appinventor.mit.edu/#AccelerometerPeriodReceived)事件。
 
 - 
 
-  - RequestAccelerometerDataUpdates – 要求關於micro:bit加速度感測器數值變化的通知。加速度感測器數值變化會以[WriteAccelerometerPeriod](http://iot.appinventor.mit.edu/#WriteAccelerometerPeriod)方法所設定的速度來回傳。加速度感測器資料會由[AccelerometerDataReceived](http://iot.appinventor.mit.edu/#AccelerometerDataReceived)事件回傳。
+  - RequestAccelerometerDataUpdates – 要求關於micro:bit加速度感測器數值變化的通知。加速度感測器數值變化會以[WriteAccelerometerPeriod](https://iot.appinventor.mit.edu/#WriteAccelerometerPeriod)方法所設定的速度來回傳。加速度感測器資料會由[AccelerometerDataReceived](https://iot.appinventor.mit.edu/#AccelerometerDataReceived)事件回傳。
 
 - 
 
-  - StopAccelerometerDataUpdates – 停止接收來自micro:bit加速度感測器的更新。請注意可能會有來自裝置的pending messages，所以仍有可能觸發[AccelerometerDataReceived](http://iot.appinventor.mit.edu/#AccelerometerDataReceived)事件。
+  - StopAccelerometerDataUpdates – 停止接收來自micro:bit加速度感測器的更新。請注意可能會有來自裝置的pending messages，所以仍有可能觸發[AccelerometerDataReceived](https://iot.appinventor.mit.edu/#AccelerometerDataReceived)事件。
 
 - 
 
@@ -44,7 +44,7 @@ title: "Micro:bit加速度感測器"
 
 - 
 
-  - AccelerometerDataReceived – 只要App Inventor接收到來自micro:bit的加速度資料就會呼叫本事件，這通常是執行[read](http://iot.appinventor.mit.edu/#ReadAccelerometerData)或[request](http://iot.appinventor.mit.edu/#RequestAccelerometerDataUpdates)操作的結果。X、Y與Z等事件數值的單位為地球重力G值(G=-9.8 m/s2)的1/1000，所以計算上要除以1000。
+  - AccelerometerDataReceived – 只要App Inventor接收到來自micro:bit的加速度資料就會呼叫本事件，這通常是執行[read](https://iot.appinventor.mit.edu/#ReadAccelerometerData)或[request](https://iot.appinventor.mit.edu/#RequestAccelerometerDataUpdates)操作的結果。X、Y與Z等事件數值的單位為地球重力G值(G=-9.8 m/s2)的1/1000，所以計算上要除以1000。
 
     - 參數：
 
@@ -62,7 +62,7 @@ title: "Micro:bit加速度感測器"
 
 - 
 
-  - WroteAccelerometerPeriod – 呼叫[ReadAccelerometerPeriod](http://iot.appinventor.mit.edu/#ReadAccelerometerPeriod)方法來取得micro:bit的讀取速度之後就會自動執行本事件。
+  - WroteAccelerometerPeriod – 呼叫[ReadAccelerometerPeriod](https://iot.appinventor.mit.edu/#ReadAccelerometerPeriod)方法來取得micro:bit的讀取速度之後就會自動執行本事件。
 
     - 參數：
 

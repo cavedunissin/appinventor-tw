@@ -4,7 +4,7 @@ title: "App Inventor 2 指令中文化 螢幕 Screen元件"
 
 # App Inventor 2 指令中文化 螢幕 Screen元件
 
-相當於底圖，可在上面放置任何的元件，並設定螢幕想要的背景顏色、長度與寬度，或者是設定螢幕方向等的各種屬性。一個專案中可以有多個 Screen (可自由命名，但是一定要有一個 Screen1)，並可藉由[ Control 指令](http://www.appinventor.tw/ai2_control)中的 open/ close screen 來開啟指定螢幕或關閉目前螢幕。  
+相當於底圖，可在上面放置任何的元件，並設定螢幕想要的背景顏色、長度與寬度，或者是設定螢幕方向等的各種屬性。一個專案中可以有多個 Screen (可自由命名，但是一定要有一個 Screen1)，並可藉由[ Control 指令](https://www.appinventor.tw/ai2_control)中的 open/ close screen 來開啟指定螢幕或關閉目前螢幕。  
 
 屬性(Properties)
 

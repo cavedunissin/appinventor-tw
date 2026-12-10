@@ -4,7 +4,7 @@ title: "[App Inventor IoT ] Lesson 2: Arduino 101 LED fading (PWM)"
 
 # [App Inventor IoT ] Lesson 2: Arduino 101 LED fading (PWM)
 
-The second article of operating App Inventor of BLE with Arduino 101 is here! This series of articles describe how to use App Inventor of BLE (Bluetooth Low Energy) to interact with the Arduino 101 development board in various ways.[ You must import BLE component(.aix) as an extension](http://appinventor.mit.edu/extensions/) before using it. A screenshot of the actual app execution is shown below.
+The second article of operating App Inventor of BLE with Arduino 101 is here! This series of articles describe how to use App Inventor of BLE (Bluetooth Low Energy) to interact with the Arduino 101 development board in various ways.[ You must import BLE component(.aix) as an extension](https://appinventor.mit.edu/extensions/) before using it. A screenshot of the actual app execution is shown below.
 
 ![](/images/badc6924bbc2b4b8.png)
 

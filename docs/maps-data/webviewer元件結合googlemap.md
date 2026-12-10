@@ -10,9 +10,9 @@ title: "WebViewer元件結合GoogleMap"
 
 延伸閱讀(文章中都有App Inventor原始碼可以下載): 
 
-[[App Inventor教學]掃描QRCode後開啓GoogleMap定位](http://www.appinventor.tw/barcode_gmap)
+[[App Inventor教學]掃描QRCode後開啓GoogleMap定位](https://www.appinventor.tw/barcode_gmap)
 
-[[App Inventor教學] Location Sensor 取得經緯度座標後，送出給Google Map 來定位](http://www.appinventor.tw/share/whereami)
+[[App Inventor教學] Location Sensor 取得經緯度座標後，送出給Google Map 來定位](https://www.appinventor.tw/share/whereami)
 
 下圖語法:[ https://maps.google.com/maps?q=25.03091,121.50437+(Hello~)](https://maps.google.com/maps?q=25.03091,121.50437+%28Hello%7E%29)
 
@@ -20,7 +20,7 @@ title: "WebViewer元件結合GoogleMap"
 
 ![](/images/4a3bebe484147b04.jpg)
 
-下圖語法:[ http://maps.google.com/maps/api/staticmap?center=25.03091,121.50437&amp;zoom=18&amp;size=640x640&amp;sensor=false&amp;maptype=roadmap&amp;markers=color:blue%7Clabel:C%7C25.03091,121.50437](http://maps.google.com/maps/api/staticmap?center=25.03091,121.50437&zoom=18&size=640x640&sensor=false&maptype=roadmap&markers=color:blue%7Clabel:C%7C25.03091,121.50437)    (請注意 Google Static Map 已需要 API key 才能一定次數以下免費呼叫，請自行申請API key 即可)，例如：
+下圖語法:[ https://maps.google.com/maps/api/staticmap?center=25.03091,121.50437&amp;zoom=18&amp;size=640x640&amp;sensor=false&amp;maptype=roadmap&amp;markers=color:blue%7Clabel:C%7C25.03091,121.50437](https://maps.google.com/maps/api/staticmap?center=25.03091,121.50437&zoom=18&size=640x640&sensor=false&maptype=roadmap&markers=color:blue%7Clabel:C%7C25.03091,121.50437)    (請注意 Google Static Map 已需要 API key 才能一定次數以下免費呼叫，請自行申請API key 即可)，例如：
 
 https://maps.googleapis.com/maps/api/staticmap?center=Brooklyn+Bridge,New+York,NY&amp;zoom=13&amp;size=600x300&amp;maptype=roadmap &amp;markers=color:blue%7Clabel:S%7C40.702147,-74.015794&amp;markers=color:green%7Clabel:G%7C40.711614,-74.012318 &amp;markers=color:red%7Clabel:C%7C40.718217,-73.998284 &amp;key=YOUR_API_KEY
 
@@ -42,7 +42,7 @@ markers=color:blue%7Clabel:C%7C25.03091,121.50437 : 在25.03091,121.50437處加�
 
 在一張圖中放入兩個大頭針
 
-[http://maps.googleapis.com/maps/api/staticmap?center=%2025.03091,121.50437&amp;zoom=18&amp;size=320x320&amp;maptype=roadmap&amp;sensor=false&amp;markers=color:blue|label:S|25.03091,121.50437&amp;markers=color:green|label:G|25.03100,121.50480](http://maps.googleapis.com/maps/api/staticmap?center=%2025.03091,121.50437&zoom=18&size=320x320&maptype=roadmap&sensor=false&markers=color:blue%7Clabel:S%7C25.03091,121.50437&markers=color:green%7Clabel:G%7C25.03100,121.50480)
+[https://maps.googleapis.com/maps/api/staticmap?center=%2025.03091,121.50437&amp;zoom=18&amp;size=320x320&amp;maptype=roadmap&amp;sensor=false&amp;markers=color:blue|label:S|25.03091,121.50437&amp;markers=color:green|label:G|25.03100,121.50480](https://maps.googleapis.com/maps/api/staticmap?center=%2025.03091,121.50437&zoom=18&size=320x320&maptype=roadmap&sensor=false&markers=color:blue%7Clabel:S%7C25.03091,121.50437&markers=color:green%7Clabel:G%7C25.03100,121.50480)
 
 &amp;markers=color:blue|label:S|25.03091,121.50437   --&gt;在25.03091,121.50437處放置一個藍色，標籤為S的大頭針。
 

@@ -12,7 +12,7 @@ Part List
 
 2. Android phone (Must have BLE hardware, but I think it's not a problem for most Android devices today).
 
-3.[ Grove - Temperature&amp;Humidity Sensor Pro](http://seeedstudio.com/depot/Grove-TemperatureHumidity-Sensor-Pro-p-838.html). Special article in this series will be used Grove sensor kit for Arduino kit to produce, because MIT App Inventor also use this as the main teaching kit.
+3.[ Grove - Temperature&amp;Humidity Sensor Pro](https://seeedstudio.com/depot/Grove-TemperatureHumidity-Sensor-Pro-p-838.html). Special article in this series will be used Grove sensor kit for Arduino kit to produce, because MIT App Inventor also use this as the main teaching kit.
 
 ![](/images/b83d398b617dfb76.jpg)
 

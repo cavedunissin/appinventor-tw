@@ -4,6 +4,8 @@ title: "在Windows 下架設 App Inventor 2 伺服器 (2013)"
 
 # 在Windows 下架設 App Inventor 2 伺服器 (2013)
 
+> **歷史文章提醒**：本文寫於 2013 年，介紹當年自行架設 App Inventor 2 伺服器的方式。現在一般學習直接使用 MIT 官方線上版即可，不需自行架設；本文內容僅供參考，軟體版本皆已過時。
+
 ==================================
 
 | 在Windows架設AppInventor伺服器 |
@@ -24,13 +26,13 @@ title: "在Windows 下架設 App Inventor 2 伺服器 (2013)"
 
 2. Apache Ant（1.9.2）
 
-在Apache Ant官方網站的下載頁面（http://ant.apache.org/bindownload.cgi），點選Current Release of Ant章節下面的apache-ant-1.9.2-bin.zip文字下載檔案。
+在Apache Ant官方網站的下載頁面（https://ant.apache.org/bindownload.cgi），點選Current Release of Ant章節下面的apache-ant-1.9.2-bin.zip文字下載檔案。
 
 3. Git for Windows（1.8.4-preview20130916）
 
 Git一種版本控制工具，可用來協調多人程式專案的工作，有多個著名開源軟體專案使用Git管理開發工作，比如Linux核心專案。AppInventor專案也使用Git。編譯AppInventor的過程會用到Git。
 
-進入Git官方網站（http://git-scm.com/），右手邊有下載連結。
+進入Git官方網站（https://git-scm.com/），右手邊有下載連結。
 
 4. Google AppEngine SDK for Java（1.8.8）
 

@@ -16,7 +16,7 @@ title: "MIT App Inventor 視覺辨識範例 - 水果分類器"
 
 #### Designer頁面設定
 
-請由MIT App Inventor 網站下載[ personalImageClassifier擴充檔](https://drive.google.com/file/d/1hA2lJtYWp28qTdds8Owzye3FER4KlLiC/view)，或[由此下載 .aia原始檔](http://www.appinventor.tw/ai_pic_2)。再匯入您的 App Inventor 專案即可。請注意，PIC元件無法像 Sound元件一樣，無法透過程式指令在執行過程中修改所使用的 model （Sound元件可以隨時修改其 Source 來源檔案）
+請由MIT App Inventor 網站下載[ personalImageClassifier擴充檔](https://drive.google.com/file/d/1hA2lJtYWp28qTdds8Owzye3FER4KlLiC/view)，或[由此下載 .aia原始檔](https://www.appinventor.tw/ai_pic_2)。再匯入您的 App Inventor 專案即可。請注意，PIC元件無法像 Sound元件一樣，無法透過程式指令在執行過程中修改所使用的 model （Sound元件可以隨時修改其 Source 來源檔案）
 
 STEP3  切換前後鏡頭與辨識影像資料
 
@@ -70,8 +70,8 @@ STEP2 
 
 相關連結：
 
-- [App Inventor 中文學習網](http://www.appinventor.tw/)
-- [Personal Image Classifier](http://appinventor.mit.edu/explore/resources/ai/personal-image-classifier)
+- [App Inventor 中文學習網](https://www.appinventor.tw/)
+- [Personal Image Classifier](https://appinventor.mit.edu/explore/resources/ai/personal-image-classifier)
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1QoybugmU7NiSvdZxGGAfE7Sd12nZQ1N1)

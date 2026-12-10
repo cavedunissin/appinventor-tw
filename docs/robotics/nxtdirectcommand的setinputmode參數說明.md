@@ -12,7 +12,7 @@ title: "NxtDirectCommand的SetInputMode參數說明"
 
 對於樂高官方的感應器來說，當然直接使用GetOOO指令是最方便的。但如果我今天拿到一個其他的感應器，就能這樣利用來讀取資料，不用再看App Inventor的臉色啦。
 
-如果是I2C數位感應器的話，就要使用NxtDirectCommand的LsRead / LsWrite指令唷，MindSensors也是利用這種方法來完成他們家的[App Inventor 函式庫](http://www.mindsensors.com/index.php?module=documents&JAS_DocumentManager_op=viewDocument&JAS_Document_id=181)。
+如果是I2C數位感應器的話，就要使用NxtDirectCommand的LsRead / LsWrite指令唷，MindSensors也是利用這種方法來完成他們家的[App Inventor 函式庫](https://www.mindsensors.com/index.php?module=documents&JAS_DocumentManager_op=viewDocument&JAS_Document_id=181)。
 
 延伸閱讀：[[CAVE專欄] 輕鬆使用Android裝置控制樂高機器人：感測器面板](http://pansci.tw/archives/15625)
 

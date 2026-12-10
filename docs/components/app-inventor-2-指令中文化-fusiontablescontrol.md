@@ -6,7 +6,7 @@ title: "App Inventor 2 指令中文化  FusiontablesControl"
 
 ### FusiontablesControl
 
-[App Inventor 官方範例 Pizza Party](http://appinventor.mit.edu/explore/content/pizzaparty.html)
+[App Inventor 官方範例 Pizza Party](https://appinventor.mit.edu/explore/content/pizzaparty.html)
 
 您可使用 Google Fusion Tables 來儲存、分享、查詢並將表格視覺化呈現；本元件可讓您查詢、新增與修改這些表格，技術規格請參考 [Fusion Tables API V1.0](https://developers.google.com/fusiontables/docs/v1/getting_started)。
 
@@ -14,7 +14,7 @@ title: "App Inventor 2 指令中文化  FusiontablesControl"
 
 請注意，您無須擔心查詢的 UTF 編碼問題。但請確認您的查詢語法是按照[官方手冊](https://developers.google.com/fusiontables/docs/v1/getting_started)所編寫，例如直行名稱的大小寫是有差的，單筆引用(quote) 中包含空格的話，需要用括號包起來。
 
-查詢結果通常會以 [comma-separated values (CSV)](http://en.wikipedia.org/wiki/Comma-separated_values)的格式來回傳，您可使用 "list from csv table" 或 "list from csv row" 指令將其轉為清單。
+查詢結果通常會以 [comma-separated values (CSV)](https://en.wikipedia.org/wiki/Comma-separated_values)的格式來回傳，您可使用 "list from csv table" 或 "list from csv row" 指令將其轉為清單。
 
 #### 使用 FusiontablesControl 元件
 

@@ -14,7 +14,7 @@ title: "學校附近哪裡有好吃的 - ActivityStarter 與 Google Static Map"
 
 在主畫面中，一共有 . ~ F 共六個按鈕，分別代表台北城市科技大學，達文士義大利咖啡餐廳，藝大咖啡館，台北寶萊納餐廳，九龍快餐與八方雲集。
 
-畫面首頁的 Image 元件使用了 Google Static Map 載入，畫面置中處即為台北城市科技大學，其餘各點就是餐廳。Google Static Map 教學請參考[[WebView結合GoogleMap](http://www.appinventor.tw/webviewer_googlemap)]。
+畫面首頁的 Image 元件使用了 Google Static Map 載入，畫面置中處即為台北城市科技大學，其餘各點就是餐廳。Google Static Map 教學請參考[[WebView結合GoogleMap](https://www.appinventor.tw/webviewer_googlemap)]。
 
 以下是所有畫面：
 
@@ -44,7 +44,7 @@ title: "學校附近哪裡有好吃的 - ActivityStarter 與 Google Static Map"
 
 ![](/images/ac8c4cbb09e54e72.png)
 
-以ScreenA (台北城市科技大學)為例，可再點選按鈕來開啟[網站](http://www.tpcu.edu.tw/bin/home.php)與[Facebook 粉絲頁](https://zh-tw.facebook.com/seetpcu)，都是使用 ActivityStarter 來做到。
+以ScreenA (台北城市科技大學)為例，可再點選按鈕來開啟[網站](https://www.tpcu.edu.tw/bin/home.php)與[Facebook 粉絲頁](https://zh-tw.facebook.com/seetpcu)，都是使用 ActivityStarter 來做到。
 
 ![](/images/71715955d6aab0b1.png)
 

@@ -10,8 +10,8 @@ title: "Micro:bit LED 5x5矩陣"
 
 - 
 
-  - Download a [sample projects](http://iot.appinventor.mit.edu/assets/samples/MicrobitLED.aia) for the micro:bit LED matrix.
-  - View the [how to instructions](http://iot.appinventor.mit.edu/assets/howtos/MIT_App_Inventor_Microbit_LED.pdf) for the micro:bit LED matrix.
+  - Download a [sample projects](https://iot.appinventor.mit.edu/assets/samples/MicrobitLED.aia) for the micro:bit LED matrix.
+  - View the [how to instructions](https://iot.appinventor.mit.edu/assets/howtos/MIT_App_Inventor_Microbit_LED.pdf) for the micro:bit LED matrix.
 
 ### 屬性
 
@@ -23,15 +23,15 @@ title: "Micro:bit LED 5x5矩陣"
 
 - 
 
-  - ReadLEDMatrixState – 讀取micro:bit矩陣當下的狀態，讀取成功之後會自動呼叫[LEDMatrixStateReceived](http://iot.appinventor.mit.edu/#LEDMatrixStateReceived)事件。
+  - ReadLEDMatrixState – 讀取micro:bit矩陣當下的狀態，讀取成功之後會自動呼叫[LEDMatrixStateReceived](https://iot.appinventor.mit.edu/#LEDMatrixStateReceived)事件。
 
 - 
 
-  - ReadScrollingDelay – 讀取micro:bit的LED矩陣當下的捲動延遲時間值。成功讀取之後就會自動呼叫[ScrollingDelayReceived](http://iot.appinventor.mit.edu/#ScrollingDelayReceived)事件。
+  - ReadScrollingDelay – 讀取micro:bit的LED矩陣當下的捲動延遲時間值。成功讀取之後就會自動呼叫[ScrollingDelayReceived](https://iot.appinventor.mit.edu/#ScrollingDelayReceived)事件。
 
 - 
 
-  - WriteLEDMatrixState – 寫入micro:bit的LED矩陣狀態。LED_Matrix_State是由五個數字所組成的清單(0~31)，代表LED矩陣上各列上的哪個LED要亮起。From left to right, the values of the LEDs are 16, 8, 4, 2, 1. For example, if you want to turn on the LEDs in one row such that power states were 10011, you would send the value (16 + 2 + 1) or 19 for the row。執行完本方法之後就會呼叫[WroteLEDMatrixState](http://iot.appinventor.mit.edu/#WroteLEDMatrixState)事件。事件變數是由五個數字所組成的清單，每個元素代表矩陣的一列。每個數字的範圍皆為0-31，左到右的LED數值分別為16、8、4、2、1。
+  - WriteLEDMatrixState – 寫入micro:bit的LED矩陣狀態。LED_Matrix_State是由五個數字所組成的清單(0~31)，代表LED矩陣上各列上的哪個LED要亮起。From left to right, the values of the LEDs are 16, 8, 4, 2, 1. For example, if you want to turn on the LEDs in one row such that power states were 10011, you would send the value (16 + 2 + 1) or 19 for the row。執行完本方法之後就會呼叫[WroteLEDMatrixState](https://iot.appinventor.mit.edu/#WroteLEDMatrixState)事件。事件變數是由五個數字所組成的清單，每個元素代表矩陣的一列。每個數字的範圍皆為0-31，左到右的LED數值分別為16、8、4、2、1。
 
     - 參數：
 
@@ -39,7 +39,7 @@ title: "Micro:bit LED 5x5矩陣"
 
 - 
 
-  - WriteLEDText – 將文字顯示於micro:bit的LED矩陣。The rate at which each character appears on the micro:bit's display depends on the last scroll value written by [WriteScrollDelay](http://iot.appinventor.mit.edu/#WriteScrollDelay). Due to the allowable length of Bluetooth low energy packets，所要發送的字串長度受限於, the strings sent are restricted to 20 or more UTF-8 octets。如果要發送長度大於20 octets的字串會使得訊息被切斷。
+  - WriteLEDText – 將文字顯示於micro:bit的LED矩陣。The rate at which each character appears on the micro:bit's display depends on the last scroll value written by [WriteScrollDelay](https://iot.appinventor.mit.edu/#WriteScrollDelay). Due to the allowable length of Bluetooth low energy packets，所要發送的字串長度受限於, the strings sent are restricted to 20 or more UTF-8 octets。如果要發送長度大於20 octets的字串會使得訊息被切斷。
 
     - 參數：
 
@@ -47,11 +47,11 @@ title: "Micro:bit LED 5x5矩陣"
 
 - 
 
-  - WriteScrollingDelay – Set the delay between characters displayed on the micro:bit's LED matrix, in milliseconds. After writing the value, the[WriteScrollingDelay](http://iot.appinventor.mit.edu/#WroteScrollingDelay) will be called.
+  - WriteScrollingDelay – Set the delay between characters displayed on the micro:bit's LED matrix, in milliseconds. After writing the value, the[WriteScrollingDelay](https://iot.appinventor.mit.edu/#WroteScrollingDelay) will be called.
 
     - Parameters:
 
-      - Scrolling_Delay_Value ([number](http://appinventor.mit.edu/explore/ai2/support/blocks/math.html#number)) — 矩陣上每個字元之間的延遲時間，單位為毫秒。
+      - Scrolling_Delay_Value ([number](https://appinventor.mit.edu/explore/ai2/support/blocks/math.html#number)) — 矩陣上每個字元之間的延遲時間，單位為毫秒。
 
 ### 事件
 
@@ -61,7 +61,7 @@ title: "Micro:bit LED 5x5矩陣"
 
     - 參數：
 
-      - LED_Matrix_State ([list](http://appinventor.mit.edu/explore/ai2/support/blocks/lists.html#makealist)) — A list of 5 values, one for each row, with each value being between 0-31 to indicate which LEDs in that row are on.
+      - LED_Matrix_State ([list](https://appinventor.mit.edu/explore/ai2/support/blocks/lists.html#makealist)) — A list of 5 values, one for each row, with each value being between 0-31 to indicate which LEDs in that row are on.
 
 - 
 
@@ -69,7 +69,7 @@ title: "Micro:bit LED 5x5矩陣"
 
     - 參數：
 
-      - Scrolling_Delay_Value ([number](http://appinventor.mit.edu/explore/ai2/support/blocks/math.html#number)) — The delay between characters on the LED matrix, in milliseconds.
+      - Scrolling_Delay_Value ([number](https://appinventor.mit.edu/explore/ai2/support/blocks/math.html#number)) — The delay between characters on the LED matrix, in milliseconds.
 
 - 
 
@@ -85,12 +85,12 @@ title: "Micro:bit LED 5x5矩陣"
 
     - 參數：
 
-      - LED_Text_Value ([text](http://appinventor.mit.edu/explore/ai2/support/blocks/text.html#string)) — 要顯示於LED矩陣上的文字。
+      - LED_Text_Value ([text](https://appinventor.mit.edu/explore/ai2/support/blocks/text.html#string)) — 要顯示於LED矩陣上的文字。
 
 - 
 
-  - WroteScrollingDelay – The WroteScrollingDelay event will be run after the micro:bit's scrolling delay is successfully read after a call to the[WriteScrollingDelay](http://iot.appinventor.mit.edu/#WriteScrollingDelay) method.
+  - WroteScrollingDelay – The WroteScrollingDelay event will be run after the micro:bit's scrolling delay is successfully read after a call to the[WriteScrollingDelay](https://iot.appinventor.mit.edu/#WriteScrollingDelay) method.
 
     - 參數：
 
-      - Scrolling_Delay_Value ([number](http://appinventor.mit.edu/explore/ai2/support/blocks/math.html#number)) — 矩陣上每個字元之間的延遲時間，單位為毫秒。
+      - Scrolling_Delay_Value ([number](https://appinventor.mit.edu/explore/ai2/support/blocks/math.html#number)) — 矩陣上每個字元之間的延遲時間，單位為毫秒。

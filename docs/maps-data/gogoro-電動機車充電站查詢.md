@@ -21,7 +21,7 @@ Gogoro 將所有充電站的站點資料以 json 格式提供在網路上([https
 - AvailableTime：服務時間
 - AvailableTimeByte
 
-您可以用類似[ codebeautify](http://codebeautify.org/jsonviewer) 這類型的網站，可以把 json 格式整理地漂漂亮亮，這樣在找資料就更方便了
+您可以用類似[ codebeautify](https://codebeautify.org/jsonviewer) 這類型的網站，可以把 json 格式整理地漂漂亮亮，這樣在找資料就更方便了
 
 程式執行畫面如下，初始畫面：
 

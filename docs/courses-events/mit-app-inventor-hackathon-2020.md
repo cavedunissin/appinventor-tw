@@ -8,7 +8,7 @@ title: "MIT App Inventor Hackathon 2020"
 
 ![](/images/c5aa14948ebe970b.png)
 
-](http://appinventor.mit.edu/)
+](https://appinventor.mit.edu/)
 
 A Global App Hackathon for Good
 

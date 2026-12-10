@@ -8,7 +8,7 @@ title: "手機掃描QR二維條碼決定機器人動作"
 
 以下的條碼內容為 "B,50,10,C,50,10", 依序代表"B馬達以電力50正轉10公分" 以及"C馬達以電力50正轉10公分"，即代表機器人以電力50前進10公分。
 
-您可由[ZXING的條碼產生網站](http://zxing.appspot.com/generator/) 來產生各種不同的二維條碼唷！
+您可由[ZXING的條碼產生網站](https://zxing.appspot.com/generator/) 來產生各種不同的二維條碼唷！
 
 ![](/images/93a195b08ffcd20e.png)
 

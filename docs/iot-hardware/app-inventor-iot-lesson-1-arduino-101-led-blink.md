@@ -6,7 +6,7 @@ title: "[App Inventor IoT ] Lesson 1: Arduino 101 LED Blink"
 
 This topic is the first lesson of MIT App Inventor IoT (Internet of Things) tutorials. We are going to introduce how to use your Android phone to control Arduino 101's LED blinking, via App Inventor's BluetoothLE (Bluetooth 4.0 Low Energy)component.
 
-MIT App Inventor will use Arduino 101 as the core dev board of its IoT solutions, you can develop various kinds of interactive project with the kit (planning).  [You must import BLE component(.aix) as an extension](http://appinventor.mit.edu/extensions/) before using it. A screenshot of the actual app execution is shown below. Enjoy~
+MIT App Inventor will use Arduino 101 as the core dev board of its IoT solutions, you can develop various kinds of interactive project with the kit (planning).  [You must import BLE component(.aix) as an extension](https://appinventor.mit.edu/extensions/) before using it. A screenshot of the actual app execution is shown below. Enjoy~
 
 <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/WSktBhO94Ug" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
@@ -14,7 +14,7 @@ MIT App Inventor will use Arduino 101 as the core dev board of its IoT solutions
 
 More topics: 
 
-- [Make: $30 Gets You the Sensor-Packed, Curie-Powered Arduino 101](http://makezine.com/2015/10/16/30-gets-you-the-sensor-packed-curie-powered-arduino-101/)
+- [Make: $30 Gets You the Sensor-Packed, Curie-Powered Arduino 101](https://makezine.com/2015/10/16/30-gets-you-the-sensor-packed-curie-powered-arduino-101/)
 - [Arduino/Genuino 101 CurieBLE CallbackLED](https://www.arduino.cc/en/Tutorial/Genuino101CurieBLECallbackLED)
 
 ### Part List
@@ -79,7 +79,7 @@ According to the Arduino sketch, Arduino 101 will light up #13 LED when it recei
 
 Please notice that service_uuid and characteristic_uuid should use “19B10010-E8F2-537E-4F6C-D104768A1214″ and “19B10011-E8F2-537E-4F6C-D104768A1214″, which means Arduino 101's BLE service. These pair of UUID must be identical with which in Arduino sketch.
 
-You can change the trigger event to sensor value, Google Speech recognizer, slider... etc, or add more case in Arduino sketch to interface more I/O. Example:  [[App Inventor IoT ] Lesson 4: 4-axis robotarm](http://www.appinventor.tw/ble_lesson4_robotarm)
+You can change the trigger event to sensor value, Google Speech recognizer, slider... etc, or add more case in Arduino sketch to interface more I/O. Example:  [[App Inventor IoT ] Lesson 4: 4-axis robotarm](https://www.appinventor.tw/ble_lesson4_robotarm)
 
 ![](/images/c2dd79d233f9bb5e.png)
 

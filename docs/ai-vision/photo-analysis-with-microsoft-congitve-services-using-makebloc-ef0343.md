@@ -11,7 +11,7 @@ This is a simple project combining App Inventor and[ Microsoft Cognitive Service
 - Background color 
 - tags (json format, can easily put into Listpicker, listview or spinner)
 
-Thanks for[ CamVision extension by Makeblock](http://learn.makeblock.com/en/user-makeblock-computer-vision-extension-for-app-inventor/), they also have another extension for their mBot robot, you should try!
+Thanks for[ CamVision extension by Makeblock](https://learn.makeblock.com/en/user-makeblock-computer-vision-extension-for-app-inventor/), they also have another extension for their mBot robot, you should try!
 
 Notice：
 

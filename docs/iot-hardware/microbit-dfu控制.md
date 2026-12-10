@@ -38,7 +38,7 @@ title: "Micro:bit DFU控制"
 
     - 參數：
 
-      - dfu_control([?](http://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — 由裝置傳來的無號位元值(unsigned byte)清單。
+      - dfu_control([?](https://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — 由裝置傳來的無號位元值(unsigned byte)清單。
 
 ![](/images/972056c065a9b75e.png)
 

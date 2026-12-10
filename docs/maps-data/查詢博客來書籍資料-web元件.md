@@ -16,11 +16,11 @@ title: "查詢博客來書籍資料 Web元件"
 
 一筆博客來網路書店的搜尋語法會長這樣：
 
-[http://search.books.com.tw/exep/prod_search.php?key=android&amp;cat=BKA](http://search.books.com.tw/exep/prod_search.php?key=android&cat=BKA)
+[https://search.books.com.tw/exep/prod_search.php?key=android&amp;cat=BKA](https://search.books.com.tw/exep/prod_search.php?key=android&cat=BKA)
 
 其中搜尋的關鍵字為 android，類別為 BKA ，就是圖書。
 
-我們要使用 Web.Get 來取回該網頁內容，每個網站的原始碼格式不依樣，您可以點選以上連結再檢視網頁原始碼即可，博客來是用HTML，之前玩過的[ Facebook 取得粉絲頁按讚數](http://www.appinventor.tw/fb_likes)則是 JSON。
+我們要使用 Web.Get 來取回該網頁內容，每個網站的原始碼格式不依樣，您可以點選以上連結再檢視網頁原始碼即可，博客來是用HTML，之前玩過的[ Facebook 取得粉絲頁按讚數](https://www.appinventor.tw/fb_likes)則是 JSON。
 
 首先在按下 Button 時，把 TextBox 的內容塞進 Url 中，再用 Web 元件去取得網頁內容即可。(請注意在此變數名稱 json 只是初步使用，本範例並非為 json格式)。
 

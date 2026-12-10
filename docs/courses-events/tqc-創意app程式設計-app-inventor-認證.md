@@ -6,7 +6,7 @@ title: "TQC+ 創意App程式設計 (App Inventor) 認證"
 
 TQC+ (電腦技能基金會) 之創意App程式設計認證
 
-http://tqcplus.org.tw/content_brochure_IAI.asp
+https://tqcplus.org.tw/content_brochure_IAI.asp
 
 伺服器功能：
 

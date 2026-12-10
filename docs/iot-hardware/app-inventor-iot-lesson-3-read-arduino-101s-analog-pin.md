@@ -6,7 +6,7 @@ title: "[App Inventor IoT ] Lesson 3: Read Arduino 101's analog pin"
 
 This topic is the third lesson of MIT App Inventor IoT (Internet of Things) tutorials. We are going to introduce how to use your Android phone to continuously read Arduino 101's analog pin(A0) via App Inventor's BluetoothLE (Bluetooth 4.0 Low Energy)component.  
 
-MIT App Inventor will use Arduino 101 as the core dev board of its IoT solutions, you can develop various kinds of interactive project with the kit (planning).  [You must import BLE component(.aix) as an extension](http://appinventor.mit.edu/extensions/) before using it. A screenshot of the actual app execution is shown below. Enjoy~
+MIT App Inventor will use Arduino 101 as the core dev board of its IoT solutions, you can develop various kinds of interactive project with the kit (planning).  [You must import BLE component(.aix) as an extension](https://appinventor.mit.edu/extensions/) before using it. A screenshot of the actual app execution is shown below. Enjoy~
 
 <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/uuapPq8GZYQ" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
@@ -14,7 +14,7 @@ MIT App Inventor will use Arduino 101 as the core dev board of its IoT solutions
 
 More topics: 
 
-- [Make: $30 Gets You the Sensor-Packed, Curie-Powered Arduino 101](http://makezine.com/2015/10/16/30-gets-you-the-sensor-packed-curie-powered-arduino-101/)
+- [Make: $30 Gets You the Sensor-Packed, Curie-Powered Arduino 101](https://makezine.com/2015/10/16/30-gets-you-the-sensor-packed-curie-powered-arduino-101/)
 - [Arduino/Genuino 101 CurieBLE CallbackLED](https://www.arduino.cc/en/Tutorial/Genuino101CurieBLECallbackLED)
 
 ### Part List

@@ -24,7 +24,7 @@ First, we need to add the necessary extension.
 
 ● In the Palette window, click on Extension at the bottom and then on "Import extension" and click on "URL".
 
-○ Paste in this URL: http://iot.appinventor.mit.edu/assets/com.bbc.micro:bit.profile.aix
+○ Paste in this URL: https://iot.appinventor.mit.edu/assets/com.bbc.micro:bit.profile.aix
 
 ● Add a Microbit_Buttons extension to your app by dragging it onto the Viewer, set its BluetoothDevice to "BluetoothLE1".
 

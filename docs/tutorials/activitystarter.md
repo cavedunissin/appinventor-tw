@@ -36,4 +36,4 @@ ActivityClass：com.google.android.providers.enhancedgooglesearch.Launcher
 
 Action：android.intent.action.VIEW
 
-DataUri：http://www.appinventor.tw （可自由更改）
+DataUri：https://www.appinventor.tw （可自由更改）

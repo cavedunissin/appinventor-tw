@@ -4,15 +4,15 @@ title: "WebViewer元件結合GoogleMap V2"
 
 # WebViewer元件結合GoogleMap V2
 
-#### 本範例延續「[WebViewer元件結合GoogleMap](http://www.appinventor.tw/webviewer_googlemap)」範例，成為一個完整的Google Map 應用。
+#### 本範例延續「[WebViewer元件結合GoogleMap](https://www.appinventor.tw/webviewer_googlemap)」範例，成為一個完整的Google Map 應用。
 
-搭配最近App Inventor 新增的[ Slider 元件](http://www.appinventor.tw/slidercolor)，來放大縮小地圖比例。
+搭配最近App Inventor 新增的[ Slider 元件](https://www.appinventor.tw/slidercolor)，來放大縮小地圖比例。
 
 Designer 頁面的主要元件有WebViewer、各功能的按鈕以及一個Slider，為了能取得自身的位置，也使用了LocationSensor元件。
 
 ![](/images/838cd9253820ed40.png)
 
-程式一開始時，先載入以下畫面([http://maps.google.com/maps/api/staticmap?center=25.03091,121.50437&amp;zoom=18&amp;size=320x320&amp;maptype=roadmap&amp;markers=color:blue%7Clabel:C%7C25.03091,121.50437&amp;sensor=false](http://maps.google.com/maps/api/staticmap?center=25.03091,121.50437&zoom=18&size=320x320&maptype=roadmap&markers=color:blue%7Clabel:C%7C25.03091,121.50437&sensor=false)) 這裡是CAVE 的大本營唷！
+程式一開始時，先載入以下畫面([https://maps.google.com/maps/api/staticmap?center=25.03091,121.50437&amp;zoom=18&amp;size=320x320&amp;maptype=roadmap&amp;markers=color:blue%7Clabel:C%7C25.03091,121.50437&amp;sensor=false](https://maps.google.com/maps/api/staticmap?center=25.03091,121.50437&zoom=18&size=320x320&maptype=roadmap&markers=color:blue%7Clabel:C%7C25.03091,121.50437&sensor=false)) 這裡是CAVE 的大本營唷！
 
 ![](/images/93d532ffa006c78f.png)
 

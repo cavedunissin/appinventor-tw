@@ -16,11 +16,11 @@ title: "Micro:bit UART通用非同步收發傳輸器"
 
 - 
 
-  - RequestTXCharacteristic – Requests notifications of messages received from the micro:bit's serial UART。新數值會由[TXCharacteristicReceived](http://iot.appinventor.mit.edu/#TXCharacteristicReceived)事件回傳.
+  - RequestTXCharacteristic – Requests notifications of messages received from the micro:bit's serial UART。新數值會由[TXCharacteristicReceived](https://iot.appinventor.mit.edu/#TXCharacteristicReceived)事件回傳.
 
 - 
 
-  - StopTXCharacteristicUpdates – 停止接收來自micro:bit的serial UART的更新。請注意可能會有來自裝置的pending messages，所以仍有可能觸發[TXCharacteristicReceived](http://iot.appinventor.mit.edu/#TXCharacteristicReceived)事件。
+  - StopTXCharacteristicUpdates – 停止接收來自micro:bit的serial UART的更新。請注意可能會有來自裝置的pending messages，所以仍有可能觸發[TXCharacteristicReceived](https://iot.appinventor.mit.edu/#TXCharacteristicReceived)事件。
 
 - 
 
@@ -38,7 +38,7 @@ title: "Micro:bit UART通用非同步收發傳輸器"
 
     - 參數：
 
-      - UART_TX_FIELD ([list](http://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — 由裝置傳來的無號位元值(unsigned byte)清單。
+      - UART_TX_FIELD ([list](https://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — 由裝置傳來的無號位元值(unsigned byte)清單。
 
 - 
 
@@ -46,4 +46,4 @@ title: "Micro:bit UART通用非同步收發傳輸器"
 
     - 參數：
 
-      - UART_TX_FIELD ([list](http://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — 要寫入裝置的無號位元值(unsigned byte)清單。
+      - UART_TX_FIELD ([list](https://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — 要寫入裝置的無號位元值(unsigned byte)清單。

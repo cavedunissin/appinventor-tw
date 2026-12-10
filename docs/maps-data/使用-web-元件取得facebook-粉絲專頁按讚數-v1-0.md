@@ -23,7 +23,7 @@ Designer頁面：
 
 source code 請於本頁面下方下載：
 
-首先您要知道，什麼是 JSON：[JavaScript Object Notation](http://www.google.com.tw/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CCoQFjAB&url=http%3A%2F%2Fzh.wikipedia.org%2Fzh-tw%2FJSON&ei=5k7DU_P3Ncy6kQXMjIDgDg&usg=AFQjCNE8VcMX8K6RDikuPkhD4gvO2MXTOA)
+首先您要知道，什麼是 JSON：[JavaScript Object Notation](https://www.google.com.tw/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CCoQFjAB&url=http%3A%2F%2Fzh.wikipedia.org%2Fzh-tw%2FJSON&ei=5k7DU_P3Ncy6kQXMjIDgDg&usg=AFQjCNE8VcMX8K6RDikuPkhD4gvO2MXTOA)
 
 一個 JSON 物件是由 { } 大括號包起來的，裡面包含了一或多組可以自行定義的 key / value ，用來進行電腦與電腦之間的資料格式交換。
 

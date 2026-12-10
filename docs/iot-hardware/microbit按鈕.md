@@ -22,33 +22,33 @@ title: "Micro:bit按鈕"
 
 - 
 
-  - ReadButtonAState – 讀取micro:bit的A按鈕當下狀態。讀取成功後會自動呼叫[ButtonAStateReceived](http://iot.appinventor.mit.edu/#ButtonAStateReceived)事件。
+  - ReadButtonAState – 讀取micro:bit的A按鈕當下狀態。讀取成功後會自動呼叫[ButtonAStateReceived](https://iot.appinventor.mit.edu/#ButtonAStateReceived)事件。
 
 - 
 
-  - ReadButtonBState – 讀取micro:bit的B按鈕當下狀態。讀取成功後會自動呼叫[ButtonBStateReceived](http://iot.appinventor.mit.edu/#ButtonBStateReceived)事件。
+  - ReadButtonBState – 讀取micro:bit的B按鈕當下狀態。讀取成功後會自動呼叫[ButtonBStateReceived](https://iot.appinventor.mit.edu/#ButtonBStateReceived)事件。
 
 - 
 
-  - RequestButtonAStateUpdates – 要求更新micro:bit的B按鈕狀態。要求更新之後，每當micro:bit回報按鈕狀態改變時就會自動呼叫[ButtonAStateReceived](http://iot.appinventor.mit.edu/#ButtonAStateReceived)事件。壓下按鈕不放會使得[ButtonAStateReceived](http://iot.appinventor.mit.edu/#ButtonAStateReceived)事件的Button_State_Value為2，代表長按。
+  - RequestButtonAStateUpdates – 要求更新micro:bit的B按鈕狀態。要求更新之後，每當micro:bit回報按鈕狀態改變時就會自動呼叫[ButtonAStateReceived](https://iot.appinventor.mit.edu/#ButtonAStateReceived)事件。壓下按鈕不放會使得[ButtonAStateReceived](https://iot.appinventor.mit.edu/#ButtonAStateReceived)事件的Button_State_Value為2，代表長按。
 
 - 
 
-  - RequestButtonBStateUpdates – 要求更新micro:bit的B按鈕狀態。要求更新之後，每當micro:bit回報按鈕狀態改變時就會自動呼叫[ButtonBStateReceived](http://iot.appinventor.mit.edu/#ButtonBStateReceived)事件。壓下按鈕不放會使得[ButtonBStateReceived](http://iot.appinventor.mit.edu/#ButtonBStateReceived)事件的Button_State_Value為2，代表長按。
+  - RequestButtonBStateUpdates – 要求更新micro:bit的B按鈕狀態。要求更新之後，每當micro:bit回報按鈕狀態改變時就會自動呼叫[ButtonBStateReceived](https://iot.appinventor.mit.edu/#ButtonBStateReceived)事件。壓下按鈕不放會使得[ButtonBStateReceived](https://iot.appinventor.mit.edu/#ButtonBStateReceived)事件的Button_State_Value為2，代表長按。
 
 - 
 
-  - StopButtonAStateUpdates – 停止接收來自micro:bit的A按鈕更新。請注意可能會有來自裝置但尚未處理的pending updates，所以仍有可能觸發[ButtonAStateReceived](http://iot.appinventor.mit.edu/#ButtonAStateReceived)事件。
+  - StopButtonAStateUpdates – 停止接收來自micro:bit的A按鈕更新。請注意可能會有來自裝置但尚未處理的pending updates，所以仍有可能觸發[ButtonAStateReceived](https://iot.appinventor.mit.edu/#ButtonAStateReceived)事件。
 
 - 
 
-  - StopButtonBStateUpdates – 停止接收來自micro:bit的B按鈕更新。請注意可能會有來自裝置但尚未處理的pending updates，所以仍有可能觸發[ButtonBStateReceived](http://iot.appinventor.mit.edu/#ButtonBStateReceived)事件。
+  - StopButtonBStateUpdates – 停止接收來自micro:bit的B按鈕更新。請注意可能會有來自裝置但尚未處理的pending updates，所以仍有可能觸發[ButtonBStateReceived](https://iot.appinventor.mit.edu/#ButtonBStateReceived)事件。
 
 ### 事件
 
 - 
 
-  - ButtonAStateReceived – 執行完[讀取](http://iot.appinventor.mit.edu/#ReadButtonAState)或[要求更新](http://iot.appinventor.mit.edu/#RequestButtonAStateUpdates)等操作之後，會自動呼叫本事件來取得代表按鈕狀態的數字。
+  - ButtonAStateReceived – 執行完[讀取](https://iot.appinventor.mit.edu/#ReadButtonAState)或[要求更新](https://iot.appinventor.mit.edu/#RequestButtonAStateUpdates)等操作之後，會自動呼叫本事件來取得代表按鈕狀態的數字。
 
     - 參數：:
 
@@ -56,7 +56,7 @@ title: "Micro:bit按鈕"
 
 - 
 
-  - ButtonBStateReceived – 執行完[讀取](http://iot.appinventor.mit.edu/#ReadButtonBState)或[要求更新](http://iot.appinventor.mit.edu/#RequestButtonBStateUpdates)等操作之後，會自動呼叫本事件來取得代表按鈕狀態的數字。
+  - ButtonBStateReceived – 執行完[讀取](https://iot.appinventor.mit.edu/#ReadButtonBState)或[要求更新](https://iot.appinventor.mit.edu/#RequestButtonBStateUpdates)等操作之後，會自動呼叫本事件來取得代表按鈕狀態的數字。
 
     - 參數：
 

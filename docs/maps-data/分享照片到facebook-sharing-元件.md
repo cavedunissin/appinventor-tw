@@ -4,7 +4,7 @@ title: "分享照片到Facebook - Sharing 元件"
 
 # 分享照片到Facebook - Sharing 元件
 
-本文要來介紹 [App Inventor 2的 Sharing元件](http://ai2.appinventor.mit.edu/reference/components/social.html#Sharing)，它是用來在您手機上的app之間傳遞資料與檔案。本範例就是要將照片分享到 Facebook 的動態牆上。
+本文要來介紹 [App Inventor 2的 Sharing元件](https://ai2.appinventor.mit.edu/reference/components/social.html#Sharing)，它是用來在您手機上的app之間傳遞資料與檔案。本範例就是要將照片分享到 Facebook 的動態牆上。
 
 阿吉老師回想一下在 Android 職訓課程中要寫一個 Facebook app 都寫得苦哈哈的，如果用這種方式來分享照片到Facebook的話是不是輕鬆多了呢？
 

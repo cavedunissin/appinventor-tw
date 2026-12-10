@@ -8,7 +8,7 @@ App Inventor是什麼？
 
      App Inventor 原是Google實驗室（Google Lab）的一個子計畫，由一群Google工程師與勇於挑戰的Google使用者共同參與。Google App Inventor是一個完全線上開發的Android程式環境，拋棄複雜的程式碼而使用樂高積木式的堆疊法來完成您的Android程式。除此之外它也正 式支援樂高NXT機器人，對於Android初學者或是機器人開發者來說是一大福音。因為對於想要用手機控制機器人的使用者而言，他們不大需要太華麗的介 面，只要使用基本元件例如按鈕、文字輸入輸出即可。
 
-    App Inventor於 2012年1月1日移交給[麻省理工學院行動學習中心](http://web.mit.edu/press/2011/mit-launches-new-center-for-mobile-learning.html)，並已於3月4日公佈使用。
+    App Inventor於 2012年1月1日移交給[麻省理工學院行動學習中心](https://web.mit.edu/press/2011/mit-launches-new-center-for-mobile-learning.html)，並已於3月4日公佈使用。
 
 ![](/images/f17a253afc24b154.jpg)
 
@@ -26,7 +26,7 @@ App Inventor的優缺點
 
     1. 適合無Java基礎的初學朋友
 
-    2. 操作概念很類似[Scratch](http://scratch.mit.edu/)
+    2. 操作概念很類似[Scratch](https://scratch.mit.edu/)
 
     3. 全雲端，所有作業都在瀏覽器完成
 

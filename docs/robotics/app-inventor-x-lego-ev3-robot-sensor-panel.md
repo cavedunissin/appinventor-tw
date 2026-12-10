@@ -10,7 +10,7 @@ This project will demonstrate how to update Lego EV3’s 3 color, ultrasonic and
 
 Notice: You don’t have to write any program for EV3, just power it on and pair with your Android phone. App Inventor’s EV3 components are talking with Lego EV3 brick with a special protocol called[ Lego EV3 Direct Command](https://le-www-live-s.legocdn.com/sc/media/files/ev3-developer-kit/lego%20mindstorms%20ev3%20communication%20developer%20kit-f691e7ad1e0c28a4cfb0835993d76ae3.pdf?la=en-us). These commands are actually byte arrays which  can be executed directly by Lego EV3 brick.
 
-[App Inventor Gallery of this project](http://ai2.appinventor.mit.edu/?galleryId=5418849951023104)
+[App Inventor Gallery of this project](https://ai2.appinventor.mit.edu/?galleryId=5418849951023104)
 
 ### Hardware
 

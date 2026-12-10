@@ -4,6 +4,8 @@ title: "架設 App Inventor 2 伺服器：Windows 與 Linux"
 
 # 架設 App Inventor 2 伺服器：Windows 與 Linux
 
+> **歷史文章提醒**：本文寫於 2015 年，介紹當年自行架設 App Inventor 2 伺服器的方式。現在一般學習直接使用 MIT 官方線上版即可，不需自行架設；本文內容僅供參考，軟體版本皆已過時。
+
 ## 於 Windows 作業系統建置 App Inventor 2 伺服器
 
 ### Jerry@CAVEDU 2015/09
@@ -18,7 +20,7 @@ title: "架設 App Inventor 2 伺服器：Windows 與 Linux"
 
 - 
 
-  - 安裝Apache Ant：前往 [Apache Ant下載頁](http://ant.apache.org/bindownload.cgi)，找到下面的.zip archive字右邊的連結 apache-ant-*-bin.zip，點擊下載。
+  - 安裝Apache Ant：前往 [Apache Ant下載頁](https://ant.apache.org/bindownload.cgi)，找到下面的.zip archive字右邊的連結 apache-ant-*-bin.zip，點擊下載。
 
 - 
 

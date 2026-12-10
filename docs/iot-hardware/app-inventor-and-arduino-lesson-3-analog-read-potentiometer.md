@@ -8,7 +8,7 @@ App Inventor and Arduino: Lesson 3: Android phone received Arduino’s value of 
 
 This article is going to teach you how to use your Android phone to read Arduino’s value of analog pins. In this case, we will connect the rotary variable resistor. In fact, not only the variable resistor, but also all analogical sensors can be used in this kind of experiment.
 
-[SOURCE CODE PLEASE CLICK ME](http://www.appinventor.tw/filepool/AI2_Arduino.zip?attredirects=0&d=1)
+[SOURCE CODE PLEASE CLICK ME](https://www.appinventor.tw/filepool/AI2_Arduino.zip?attredirects=0&d=1)
 
 file name：ReceiveDatafromArduino.aia
 

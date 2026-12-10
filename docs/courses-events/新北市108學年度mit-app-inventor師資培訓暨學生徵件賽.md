@@ -64,7 +64,7 @@ title: "新北市108學年度MIT App Inventor師資培訓暨學生徵件賽"
 
       (一) 授課內容：以MIT App Inventor圖形化智慧型手機開發環境為主，涵蓋內容包括：運算思維、專案流程、遊戲式學習、人機介面設計、影音多媒體、地圖應用、雲端服務與簡易AI視覺辨識。
 
-      (二) 課程表（粗體字代表實作專案，[講義下載請點我](http://gg.gg/2020_ntpc_ap)）：
+      (二) 課程表（粗體字代表實作專案，[講義下載請點我](https://gg.gg/2020_ntpc_ap)）：
 
 (五) 專題企畫書項目：
 
@@ -122,7 +122,7 @@ title: "新北市108學年度MIT App Inventor師資培訓暨學生徵件賽"
 
 - 
 
-  - 僅開放[ MIT App Inventor 所開發之擴充檔](https://mit-cml.github.io/extensions/)，例如 BluetoothLE、.PersonalImageClassifier 以及[ MIT App Inventor IoT](http://iot.appinventor.mit.edu/) 網上站所列之擴充元件。MIT App Inventor 自 2016年之後開放[使用Java所編寫之擴充檔](https://mit-cml.github.io/extensions/)，但為求公平起見，參賽元件只限[MIT App Inventor 所開發之元件與擴充檔件](http://appinventor.mit.edu/explore/library.html)，不開放使用第三方開發的擴充檔。 
+  - 僅開放[ MIT App Inventor 所開發之擴充檔](https://mit-cml.github.io/extensions/)，例如 BluetoothLE、.PersonalImageClassifier 以及[ MIT App Inventor IoT](https://iot.appinventor.mit.edu/) 網上站所列之擴充元件。MIT App Inventor 自 2016年之後開放[使用Java所編寫之擴充檔](https://mit-cml.github.io/extensions/)，但為求公平起見，參賽元件只限[MIT App Inventor 所開發之元件與擴充檔件](https://appinventor.mit.edu/explore/library.html)，不開放使用第三方開發的擴充檔。 
 
    二、可否使用 iphone / iPad 來參賽？
 
@@ -138,9 +138,9 @@ title: "新北市108學年度MIT App Inventor師資培訓暨學生徵件賽"
 
 五、我有哪些資源可以參考？
 
-- App Inventor中文學習網 ([一般範例](http://www.appinventor.tw/exm) /[ 物聯網應用範例](http://www.appinventor.tw/iot) /[ 元件中譯](http://www.appinventor.tw/ai2_chinese))
+- App Inventor中文學習網 ([一般範例](https://www.appinventor.tw/exm) /[ 物聯網應用範例](https://www.appinventor.tw/iot) /[ 元件中譯](https://www.appinventor.tw/ai2_chinese))
 - [MIT App Inventor官方常見問題列表](https://appinventor.mit.edu/explore/content/faq)
-- [文淵閣工作室 - App Inventor 相關文章](http://blog.e-happy.com.tw/category/app%e9%96%8b%e7%99%bc/appinventor/)
+- [文淵閣工作室 - App Inventor 相關文章](https://blog.e-happy.com.tw/category/app%e9%96%8b%e7%99%bc/appinventor/)
 - 其他待列
 
    六、其他技術問題，請優先參考以上資源：或寄信詢問：info@appinventor.tw
@@ -189,11 +189,11 @@ title: "新北市108學年度MIT App Inventor師資培訓暨學生徵件賽"
 
    三、 辦理方式：
 
-      (一) 題目及優勝名單公告網站：http://www.appinventor.tw/2019_ntpc_competition。
+      (一) 題目及優勝名單公告網站：https://www.appinventor.tw/2019_ntpc_competition。
 
       (二) 請將專題企畫書寄至info@appinventor.tw，MIT App Inventor學生徵件賽活動小組收。並於主旨填寫「國中組- MIT App Inventor徵件活動」或「高中職組- MIT App Inventor徵件活動」。
 
-      (三) 程式開發介面：為求公平起見，本活動開發平台僅限於MIT App Inventor圖形化開發介面(http://ai2.appinventor.mit.edu/)，不得使用Android Studio或iOS Xcode等其他文字式手機開發介面。
+      (三) 程式開發介面：為求公平起見，本活動開發平台僅限於MIT App Inventor圖形化開發介面(https://ai2.appinventor.mit.edu/)，不得使用Android Studio或iOS Xcode等其他文字式手機開發介面。
 
       (四) 評選標準：
 

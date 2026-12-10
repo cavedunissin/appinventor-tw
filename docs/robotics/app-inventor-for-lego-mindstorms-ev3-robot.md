@@ -4,7 +4,7 @@ title: "App Inventor for LEGO MindStorms EV3 robot"
 
 # App Inventor for LEGO MindStorms EV3 robot
 
-## These components provide control of LEGO® MINDSTORMS® EV3 robots using Bluetooth. These components are developer by Jerry Lin, Alvin Chang and David Tseng of[ CAVEDU](http://www.cavedu.com), Taiwan.
+## These components provide control of LEGO® MINDSTORMS® EV3 robots using Bluetooth. These components are developer by Jerry Lin, Alvin Chang and David Tseng of[ CAVEDU](https://www.cavedu.com), Taiwan.
 
 LEGO and MINDSTORMS are registered trademarks of the LEGO Group.
 

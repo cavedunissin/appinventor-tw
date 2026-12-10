@@ -60,7 +60,7 @@ main=com.gmail.Bitdiddle.Ben.HelloPurr.Screen1 
 
 █ Action: android.intent.action.VIEW 
 
-█ DataUri: http://www.facebook.com 
+█ DataUri: https://www.facebook.com 
 
 您也可以藉由 ActivityStarter 來啟動安裝在您 Android 裝置上的第三方程式，但需要提供正確的 intent 呼叫它們。
 

@@ -12,7 +12,7 @@ Player 元件可播放聲音或影像檔，或使裝置震動。Player 元件為
 
 震動的時間長度則是在Block Editor 中設定，單位為毫秒。 
 
-請參考 http://developer.android.com/guide/appendix/media-formats.html 來參考有關檔案類型的詳細資訊。
+請參考 https://developer.android.com/guide/appendix/media-formats.html 來參考有關檔案類型的詳細資訊。
 
 Player 元件主要用在播放較長的聲音 / 影像檔，或使裝置震動，如果播放較短的聲音檔時請使用 Sound 元件。
 

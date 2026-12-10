@@ -4,7 +4,7 @@ title: "Google Chart 隨機產生折線圖"
 
 # Google Chart 隨機產生折線圖
 
-請先參閱 [Google Chart API 雲端圖表](http://www.appinventor.tw/google) 來理解 Google Chart API 的基本 URL 下指令方式。
+請先參閱 [Google Chart API 雲端圖表](https://www.appinventor.tw/google) 來理解 Google Chart API 的基本 URL 下指令方式。
 
 操作方式如下：
 
@@ -46,9 +46,9 @@ data 文字變數，用來指定 Google Chart API 的 chd欄位內容，本範�
 
 但是這樣會在data變數的最後面多一個逗號，這樣格式就錯了。因此要多使用 segment 指令，將 data變數從1的位置取到整個變數長度減1的這一段切出來，這樣最後一個逗號就不見囉！
 
-整個 data變數 的內容是 http://chart.googleapis.com/chart?chxr=0,-5,100&amp;chxt=x,y&amp;chs=320x320&amp;cht=lc&amp;chco=76A4FB&amp;chls=2&amp;chma=40,20,20,30&amp;chd=t: 加上 data變數的內容，例如
+整個 data變數 的內容是 https://chart.googleapis.com/chart?chxr=0,-5,100&amp;chxt=x,y&amp;chs=320x320&amp;cht=lc&amp;chco=76A4FB&amp;chls=2&amp;chma=40,20,20,30&amp;chd=t: 加上 data變數的內容，例如
 
-[http://chart.googleapis.com/chart?chxr=0,-5,100&amp;chxt=x,y&amp;chs=320x320&amp;cht=lc&amp;chco=76A4FB&amp;chls=2&amp;chma=40,20,20,30&amp;chd=t:20,44,76,80,53,12,65,35,77,15](http://chart.googleapis.com/chart?chxr=0,-5,100&chxt=x,y&chs=320x320&cht=lc&chco=76A4FB&chls=2&chma=40,20,20,30&chd=t:20,44,76,80,53,12,65,35,77,15)
+[https://chart.googleapis.com/chart?chxr=0,-5,100&amp;chxt=x,y&amp;chs=320x320&amp;cht=lc&amp;chco=76A4FB&amp;chls=2&amp;chma=40,20,20,30&amp;chd=t:20,44,76,80,53,12,65,35,77,15](https://chart.googleapis.com/chart?chxr=0,-5,100&chxt=x,y&chs=320x320&cht=lc&chco=76A4FB&chls=2&chma=40,20,20,30&chd=t:20,44,76,80,53,12,65,35,77,15)
 
 （隨機產生10筆資料）
 

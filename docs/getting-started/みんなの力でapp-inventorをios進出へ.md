@@ -4,7 +4,7 @@ title: "みんなの力でApp InventorをiOS進出へ！"
 
 # みんなの力でApp InventorをiOS進出へ！
 
-今のところ、Androidプラットフォームでのみ利用可能ですが、iOSバージョンの[MIT App Inventor](http://www.appinventor.mit.edu/)のニーズはとても高いです。
+今のところ、Androidプラットフォームでのみ利用可能ですが、iOSバージョンの[MIT App Inventor](https://www.appinventor.mit.edu/)のニーズはとても高いです。
 
 iOSユーザーのニーズを満たすため、App Inventor for iOS開発のサポートをいただけないでしょうか？
 

@@ -4,13 +4,13 @@ title: "App Inventor 直接控制樂高 EV3 機器人 Direct Command"
 
 # App Inventor 直接控制樂高 EV3 機器人 Direct Command
 
-CAVEDU EV3 藍牙系列教學文，最大也最不好寫一篇...  終於寫出來了。必須要先謝謝[探奇邱老師的分享](http://touchclassroom.blogspot.tw/2014/02/bot-bench-ev3.html)。我相信 App Inventor 2 應該很快就會發布 EV3 相關的控制元件，到時候要控制EV3就不用這麼辛苦了。
+CAVEDU EV3 藍牙系列教學文，最大也最不好寫一篇...  終於寫出來了。必須要先謝謝[探奇邱老師的分享](https://touchclassroom.blogspot.tw/2014/02/bot-bench-ev3.html)。我相信 App Inventor 2 應該很快就會發布 EV3 相關的控制元件，到時候要控制EV3就不用這麼辛苦了。
 
 本程式的 .aia 原始檔與 Lego 技術文件請由本頁面最末下載
 
-請先參考 [Xander 的教學文](http://blog.cavedu.com/wp-admin/%28http://botbench.com/blog/2014/02/19/ev3-build-your-own-block-and-hdksdk-docs-available/), 文中提到這些文件是從樂高非正式管道流出的. 雖然還未正式公布, 但既然我們已經做出來了, 就分享吧. 請參考樂高官方文件的 Communication Developer Kit 文件。 
+請先參考 [Xander 的教學文](https://blog.cavedu.com/wp-admin/%28http://botbench.com/blog/2014/02/19/ev3-build-your-own-block-and-hdksdk-docs-available/), 文中提到這些文件是從樂高非正式管道流出的. 雖然還未正式公布, 但既然我們已經做出來了, 就分享吧. 請參考樂高官方文件的 Communication Developer Kit 文件。 
 
-Xander 自己也寫了一篇 [TCP/IP 來直接控制EV3的教學](http://www.monobrick.dk/guides/how-to-establish-a-wifi-connection-with-the-ev3-brick/)。大陸網友也有[使用 iOS 來直接控制EV3的文章](http://blog.csdn.net/songrotek/article/details/20287637)。
+Xander 自己也寫了一篇 [TCP/IP 來直接控制EV3的教學](http://www.monobrick.dk/guides/how-to-establish-a-wifi-connection-with-the-ev3-brick/)。大陸網友也有[使用 iOS 來直接控制EV3的文章](https://blog.csdn.net/songrotek/article/details/20287637)。
 
 什麼是Direct Command？為什麼需要它？
 
@@ -22,7 +22,7 @@ Direct Command 是樂高公司所提供的一種通訊格式。可以在機器�
 
 您可以使用本份程式的架構來修改成姿態控制(orientation sensor)、觸碰點控制、語音控制等等，讓您的機器人更豐富。
 
-您可以參考我們很久之前寫過的[[NxtDirectCommand的SetInputMode參數說明](http://www.appinventor.tw/setinputmode)]，就能略窺一二 Direct Command 的運作原理。請參考CAVEDU 在[ App Inventor 中文教學網](http://www.appinventor.tw/)上的文章(同步刊載於Robocon 官網).
+您可以參考我們很久之前寫過的[[NxtDirectCommand的SetInputMode參數說明](https://www.appinventor.tw/setinputmode)]，就能略窺一二 Direct Command 的運作原理。請參考CAVEDU 在[ App Inventor 中文教學網](https://www.appinventor.tw/)上的文章(同步刊載於Robocon 官網).
 
 根據樂高官方文件，您可以使用 Direct Command 做到的重要功能有：
 

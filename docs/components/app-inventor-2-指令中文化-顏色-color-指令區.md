@@ -6,9 +6,9 @@ title: "App Inventor 2 指令中文化 顏色 Color 指令區"
 
 App Inventor 2在基礎顏色設定上更豐富了，當然您也可以本頁最下方的範例來自行產生顏色。
 
-[隨機改變顏色](http://www.appinventor.tw/randomcolor)
+[隨機改變顏色](https://www.appinventor.tw/randomcolor)
 
-[拉動控制條改變顏色](http://www.appinventor.tw/slidercolor)
+[拉動控制條改變顏色](https://www.appinventor.tw/slidercolor)
 
 basic color blocks 基礎顏色方塊
 
@@ -22,7 +22,7 @@ basic color blocks 基礎顏色方塊
 
 make color 產生顏色
 
-make color 指令接受的參數格式為一個 3或4個元素的數字清單。清單中的數字就為 RGB 碼，也就是在網路上產生顏色的格式。[RGB 色表請點我](http://www.tayloredmktg.com/rgb/)。三個數字分別代表了紅、綠與藍色的強度。第四個數字可加可不加，代表是飽和度（alpha，α）。alpha 預設值為 100。您可調整各參數來看看顏色變化的效果。
+make color 指令接受的參數格式為一個 3或4個元素的數字清單。清單中的數字就為 RGB 碼，也就是在網路上產生顏色的格式。[RGB 色表請點我](https://www.tayloredmktg.com/rgb/)。三個數字分別代表了紅、綠與藍色的強度。第四個數字可加可不加，代表是飽和度（alpha，α）。alpha 預設值為 100。您可調整各參數來看看顏色變化的效果。
 
 split color 拆開顏色
 
@@ -30,7 +30,7 @@ split color 拆開顏色
 
 簡易範例
 
-這是一個簡單的範例說明 App Inventor 的顏色運作模式，程式碼在本頁下方。請參考[ App Inventor 官方提供的色碼表](http://appinventor.mit.edu/explore/app-inventor-color-chart.html)，您會發現所有的顏色都是一個負整數。運算公式是這樣的：
+這是一個簡單的範例說明 App Inventor 的顏色運作模式，程式碼在本頁下方。請參考[ App Inventor 官方提供的色碼表](https://appinventor.mit.edu/explore/app-inventor-color-chart.html)，您會發現所有的顏色都是一個負整數。運算公式是這樣的：
 
 color = R + opacity * 256
 
@@ -42,7 +42,7 @@ color = color - top (16^8)
 
 因此如果我們的 RGB透明度設為 (160, 32, 240 , 255)時，計算結果就是 -6283024，是漂亮的正紫色喲！執行結果在右邊。
 
-您可以延伸閱讀 [[隨機改變顏色](http://www.appinventor.tw/randomcolor)] 這個範例。
+您可以延伸閱讀 [[隨機改變顏色](https://www.appinventor.tw/randomcolor)] 這個範例。
 
 ![](/images/3ee2b4d6e5d28adf.png)
 

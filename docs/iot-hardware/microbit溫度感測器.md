@@ -12,8 +12,8 @@ title: "Micro:bit溫度感測器"
 
 - 
 
-  - Download a [sample project](http://iot.appinventor.mit.edu/assets/samples/MicrobitTemperature.aia) for the micro:bit temperature sensor.
-  - View the [how to instructions](http://iot.appinventor.mit.edu/assets/howtos/MIT_App_Inventor_Microbit_Temperature.pdf) for the micro:bit temperature sensor.
+  - Download a [sample project](https://iot.appinventor.mit.edu/assets/samples/MicrobitTemperature.aia) for the micro:bit temperature sensor.
+  - View the [how to instructions](https://iot.appinventor.mit.edu/assets/howtos/MIT_App_Inventor_Microbit_Temperature.pdf) for the micro:bit temperature sensor.
 
 ### 屬性
 
@@ -25,19 +25,19 @@ title: "Micro:bit溫度感測器"
 
 - 
 
-  - ReadTemperature – 讀取單筆溫度值。成功讀取溫度值之後會自動呼叫[TemperatureDataReceived](http://iot.appinventor.mit.edu/#TemperatureDataReceived)事件。
+  - ReadTemperature – 讀取單筆溫度值。成功讀取溫度值之後會自動呼叫[TemperatureDataReceived](https://iot.appinventor.mit.edu/#TemperatureDataReceived)事件。
 
 - 
 
-  - ReadTemperaturePeriod – 讀取取得溫度感測器當下的讀取速度。成功取得讀取速度之後會自動呼叫[TemperaturePeriodReceived](http://iot.appinventor.mit.edu/#TemperaturePeriodReceived)事件。
+  - ReadTemperaturePeriod – 讀取取得溫度感測器當下的讀取速度。成功取得讀取速度之後會自動呼叫[TemperaturePeriodReceived](https://iot.appinventor.mit.edu/#TemperaturePeriodReceived)事件。
 
 - 
 
-  - RequestTemperatureUpdates – 要求關於micro:bit溫度感測器數值變化的通知。方位角變化會以[WriteTemperaturePeriod](http://iot.appinventor.mit.edu/#WriteTemperaturePeriod)方法所設定的速度來回傳。溫度資料會由[TemperatureDataReceived](http://iot.appinventor.mit.edu/#TemperatureDataReceived)事件回傳。
+  - RequestTemperatureUpdates – 要求關於micro:bit溫度感測器數值變化的通知。方位角變化會以[WriteTemperaturePeriod](https://iot.appinventor.mit.edu/#WriteTemperaturePeriod)方法所設定的速度來回傳。溫度資料會由[TemperatureDataReceived](https://iot.appinventor.mit.edu/#TemperatureDataReceived)事件回傳。
 
 - 
 
-  - StopTemperatureUpdates – 停止接收來自micro:bit溫度感測器的更新。請注意可能會有來自裝置的pending messages，所以仍有可能觸發[TemperatureDataReceived](http://iot.appinventor.mit.edu/#TemperatureDataReceived)事件
+  - StopTemperatureUpdates – 停止接收來自micro:bit溫度感測器的更新。請注意可能會有來自裝置的pending messages，所以仍有可能觸發[TemperatureDataReceived](https://iot.appinventor.mit.edu/#TemperatureDataReceived)事件
 
 - 
 
@@ -59,7 +59,7 @@ title: "Micro:bit溫度感測器"
 
 - 
 
-  - TemperatureReceived – 收到來自micro:bit的溫度值之後就會自動呼叫本事件。這通常是執行[read](http://iot.appinventor.mit.edu/#ReadTemperature)或[request updates](http://iot.appinventor.mit.edu/#RequestTemperatureUpdates)操作的結果。單位為攝氏度。
+  - TemperatureReceived – 收到來自micro:bit的溫度值之後就會自動呼叫本事件。這通常是執行[read](https://iot.appinventor.mit.edu/#ReadTemperature)或[request updates](https://iot.appinventor.mit.edu/#RequestTemperatureUpdates)操作的結果。單位為攝氏度。
 
     - 參數：
 

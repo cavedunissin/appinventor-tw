@@ -4,7 +4,7 @@ title: "如何使用App Inventor存取mindsensors設備"
 
 # 如何使用App Inventor存取mindsensors設備
 
-[http://www.mindsensors.com/index.php?module=documents&amp;JAS_DocumentManager_op=viewDocument&amp;JAS_Document_id=181](http://www.mindsensors.com/index.php?module=documents&JAS_DocumentManager_op=viewDocument&JAS_Document_id=181)
+[https://www.mindsensors.com/index.php?module=documents&amp;JAS_DocumentManager_op=viewDocument&amp;JAS_Document_id=181](https://www.mindsensors.com/index.php?module=documents&JAS_DocumentManager_op=viewDocument&JAS_Document_id=181)
 
 如果我們要用App Inventor來存取樂高NXT機器人狀態的話, 受限於NXT Direct Command, 所以只能控制樂高官方的感應器(touch , light, color, sound, ultrasonic) 與馬達.
 

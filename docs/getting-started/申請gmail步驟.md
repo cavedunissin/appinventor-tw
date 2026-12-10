@@ -6,7 +6,7 @@ title: "申請Gmail步驟"
 
 Gmail帳號為每一位App Inventor開發者必備的帳號，藉此來登入App Inventor官網。請依下列步驟來申請Gmail帳號：
 
-1.請在搜尋引擎輸入Gmail關鍵字後，連結至[Gmail網頁](http://mail.google.com)。
+1.請在搜尋引擎輸入Gmail關鍵字後，連結至[Gmail網頁](https://mail.google.com)。
 
 ![](/images/84db3d79cebea5a6.png)
 

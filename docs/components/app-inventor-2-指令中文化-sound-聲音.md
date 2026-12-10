@@ -10,7 +10,7 @@ Sound 元件可用來播放較短的音效檔，或使裝置震動。
 
 Sound 為一非可視元件，它可用來播放音效檔和讓手機震動（單位為毫秒）。要播放的音效檔檔名可在 Deisgner 或 Block Editor 中設定。
 
-請參考 http://developer.android.com/guide/appendix/media-formats.html 來參考有關檔案類型的詳細資訊。
+請參考 https://developer.android.com/guide/appendix/media-formats.html 來參考有關檔案類型的詳細資訊。
 
 Sound 元件適用於播放較短的聲音檔，如果要播放較長的聲音檔例如一首歌，這時請使用Player 元件。
 

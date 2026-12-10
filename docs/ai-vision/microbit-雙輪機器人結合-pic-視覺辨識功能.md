@@ -30,7 +30,7 @@ micro:bit 在啟動時會顯示”BLE”訊息提示使用者，並執行藍牙�
 
 在此使用[ DFROBOT maqueen 雙輪小車](https://wiki.dfrobot.com/micro:Maqueen_for_micro:bit_SKU:ROB0148-E%28ROB0148%29)，但其他的雙輪機器人平台，例如登月小車 mooncar，應該都是同樣的作法(請根據選用的平台找到正確的控制指令)。以下是示意圖，還在設計一個合適的手機支架，原來現在手機太大也是個煩惱啊...
 
-App Inventor結合其他開發板的文章請參考：[http://www.appinventor.tw/iot](http://www.appinventor.tw/iot)
+App Inventor結合其他開發板的文章請參考：[https://www.appinventor.tw/iot](https://www.appinventor.tw/iot)
 
 ### App Inventor端
 
@@ -38,7 +38,7 @@ App Inventor結合其他開發板的文章請參考：[http://www.appinventor.tw
 
 #### Designer頁面設定
 
-請由MIT App Inventor 網站下載[ personalImageClassifier擴充檔](https://mit-cml.github.io/extensions/)，或[由此下載 .aia原始檔](http://www.appinventor.tw/microbit_ai)。再匯入您的 App Inventor 專案即可。請注意，PIC元件無法像 Sound元件一樣，無法透過程式指令在執行過程中修改所使用的 model （Sound元件可以隨時修改其 Source 來源檔案）
+請由MIT App Inventor 網站下載[ personalImageClassifier擴充檔](https://mit-cml.github.io/extensions/)，或[由此下載 .aia原始檔](https://www.appinventor.tw/microbit_ai)。再匯入您的 App Inventor 專案即可。請注意，PIC元件無法像 Sound元件一樣，無法透過程式指令在執行過程中修改所使用的 model （Sound元件可以隨時修改其 Source 來源檔案）
 
 本專案元件說明如下，您之後可以根據個人需要來修改介面配置：
 
@@ -87,8 +87,8 @@ STEP4  連續辨識影像
 
 相關連結：
 
-- [App Inventor 中文學習網](http://www.appinventor.tw/)
-- [Personal Image Classifier](http://appinventor.mit.edu/explore/resources/ai/personal-image-classifier)
+- [App Inventor 中文學習網](https://www.appinventor.tw/)
+- [Personal Image Classifier](https://appinventor.mit.edu/explore/resources/ai/personal-image-classifier)
 
 STEP4  取得辨識結果與信心指數並發送控制字元給 micro:bit
 

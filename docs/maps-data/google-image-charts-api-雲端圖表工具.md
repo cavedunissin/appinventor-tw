@@ -10,7 +10,7 @@ title: "Google Image Charts API 雲端圖表工具"
 
 ![](/images/e00ac7effc4a3faf.png)
 
-[http://chart.googleapis.com/chart?chxr=0,0,46&amp;chxt=y&amp;chs=300x225&amp;cht=lc&amp;chco=3D7930&amp;chd=s:Xhiugtqi&amp;chg=14.3,-1,1,1&amp;chls=2,4,0&amp;chm=B,C5D4B5BB,0,0,0](http://chart.googleapis.com/chart?chxr=0,0,46&chxt=y&chs=300x225&cht=lc&chco=3D7930&chd=s:Xhiugtqi&chg=14.3,-1,1,1&chls=2,4,0&chm=B,C5D4B5BB,0,0,0)
+[https://chart.googleapis.com/chart?chxr=0,0,46&amp;chxt=y&amp;chs=300x225&amp;cht=lc&amp;chco=3D7930&amp;chd=s:Xhiugtqi&amp;chg=14.3,-1,1,1&amp;chls=2,4,0&amp;chm=B,C5D4B5BB,0,0,0](https://chart.googleapis.com/chart?chxr=0,0,46&chxt=y&chs=300x225&cht=lc&chco=3D7930&chd=s:Xhiugtqi&chg=14.3,-1,1,1&chls=2,4,0&chm=B,C5D4B5BB,0,0,0)
 
 則是下面的折線圖，當然表格要有愈多效果，要加入的參數就愈多。要一個個去記參數是不可能的，所以[Google 圖表精靈](https://developers.google.com/chart/image/docs/chart_wizard?hl=zh-TW) 可以幫助您快速地產生圖表。（note：Google 圖表精靈已停用...QQ）
 

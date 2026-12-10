@@ -10,7 +10,7 @@ title: "App Inventor 2 指令中文化 YandexTranslate 翻譯元件"
 
 如果您不指定來源語言的話，本元件就會自動偵測來源語言。因此只輸入 "es"的話，系統會在偵測來源語言之後，將文字翻譯為西班牙語。
 
-本元件是由 [Yandex 翻譯服務](http://translate.yandex.com/) 提供技術支援。技術細節請參閱[ http://api.yandex.com/translate/](http://api.yandex.com/translate/)，包含所有可翻譯的語言、語言代碼與狀態代碼。
+本元件是由 [Yandex 翻譯服務](https://translate.yandex.com/) 提供技術支援。技術細節請參閱[ https://api.yandex.com/translate/](https://api.yandex.com/translate/)，包含所有可翻譯的語言、語言代碼與狀態代碼。
 
 請注意：翻譯是在背景非同步執行。翻譯完畢之後，就會呼叫GotTranslation 事件。
 

@@ -4,9 +4,9 @@ title: "MIT App Inventor募資計畫 - iOS版即將推出！"
 
 # MIT App Inventor募資計畫 - iOS版即將推出！
 
-[MIT App Inventor](http://www.appinventor.mit.edu)長久以來只支援Android平台，但是iOS版很快就要推出了。有您的支持，開發過程一定會更順暢！
+[MIT App Inventor](https://www.appinventor.mit.edu)長久以來只支援Android平台，但是iOS版很快就要推出了。有您的支持，開發過程一定會更順暢！
 
-[CAVEDU教育團隊](http://www.cavedu.com)身為MIT App Inventor的教育夥伴，誠摯邀請您一同來支持！
+[CAVEDU教育團隊](https://www.cavedu.com)身為MIT App Inventor的教育夥伴，誠摯邀請您一同來支持！
 
 [按我贊助MIT App Inventor](https://crowdfund.mit.edu/project/8152/donate)
 

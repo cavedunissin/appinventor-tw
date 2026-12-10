@@ -40,7 +40,7 @@ title: "取得 Mediatek Cloud Sandbox 的資料點 (JSON)"
 
 以下語法是取得 DCT60FBv 這個 tst device 下的 longitude 這個 data channel 下的最新一筆資料點，由下圖可看到就是 121.2214
 
-[http://api.mediatek.com/mcs/v2/devices/DCT60FBv/datachannels/longitude/datapoints](http://api.mediatek.com/mcs/v2/devices/DCT60FBv/datachannels/longitude/datapoints)
+[https://api.mediatek.com/mcs/v2/devices/DCT60FBv/datachannels/longitude/datapoints](https://api.mediatek.com/mcs/v2/devices/DCT60FBv/datachannels/longitude/datapoints)
 
 點選第三個元素之後就可以看到成功取得 longitude 這個 data channel 下的最新一筆資料點了，您也來試試看吧！
 
@@ -50,7 +50,7 @@ title: "取得 Mediatek Cloud Sandbox 的資料點 (JSON)"
 
 也可以加入 ?limit=x 來取得最新x筆資料：
 
-[http://api.mediatek.com/mcs/v2/devices/DCT60FBv/datachannels/longitude/datapoints?limit=100](http://api.mediatek.com/mcs/v2/devices/DCT60FBv/datachannels/longitude/datapoints?limit=100)
+[https://api.mediatek.com/mcs/v2/devices/DCT60FBv/datachannels/longitude/datapoints?limit=100](https://api.mediatek.com/mcs/v2/devices/DCT60FBv/datachannels/longitude/datapoints?limit=100)
 
 如果用 jsoneditoronline.org 這類型的 JSON 檢視網站來看的話，您會對MCS 資料點的格式更清楚喔
 

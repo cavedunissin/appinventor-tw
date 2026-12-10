@@ -4,11 +4,11 @@ title: "LASS  資料查詢"
 
 # LASS  資料查詢
 
-[LASS（Location Aware Sensing System）](http://lass-net.org/)是一套開源和公益的「環境感測器網路系統」，是一群熱情的朋友針對空氣污染所建置的系統。由於空氣品質是小範圍的變化，例如校園內與十字路口可能只差50公尺，但空氣品質應該差很多吧！LASS就是讓有意願盡一份力的朋友，都能將感測器的資訊丟上LASS server，完全是 bottom-up 的概念，在一年多的時間之內就已經是相當知名的專案了。
+[LASS（Location Aware Sensing System）](https://lass-net.org/)是一套開源和公益的「環境感測器網路系統」，是一群熱情的朋友針對空氣污染所建置的系統。由於空氣品質是小範圍的變化，例如校園內與十字路口可能只差50公尺，但空氣品質應該差很多吧！LASS就是讓有意願盡一份力的朋友，都能將感測器的資訊丟上LASS server，完全是 bottom-up 的概念，在一年多的時間之內就已經是相當知名的專案了。
 
-LASS 針對許多物聯網開發板（Arduino、Raspberry Pi、LinkIt ONE、Realtek Ameba等等）都有現成的程式碼可以套用，裝置上線之後就能在[LASS空汙地圖](http://lass-net.org/air-pollution-map/) 看到各個測站的狀態。也可以購買[套件包](http://www.icshop.com.tw/advanced_search_result.php?keywords=LASS+Field+Try&x=0&y=0)喔！
+LASS 針對許多物聯網開發板（Arduino、Raspberry Pi、LinkIt ONE、Realtek Ameba等等）都有現成的程式碼可以套用，裝置上線之後就能在[LASS空汙地圖](https://lass-net.org/air-pollution-map/) 看到各個測站的狀態。也可以購買[套件包](https://www.icshop.com.tw/advanced_search_result.php?keywords=LASS+Field+Try&x=0&y=0)喔！
 
-[教學請點我](http://lass-net.org/tutorial/)
+[教學請點我](https://lass-net.org/tutorial/)
 
 本文將說明如何使用 App Inventor 取得 LASS 各測站的資料，格式為JSON，網址為[http://nrl.iis.sinica.edu.tw/LASS/last-all-airbox.json](http://nrl.iis.sinica.edu.tw/LASS/last-all-airbox.json)
 
@@ -93,7 +93,7 @@ PM2.5濃度
 
 您可使用這個網站來檢視 JSON資料，別忘了電腦不需要看排版。
 
-[http://www.jsoneditoronline.org/?url=http%3A%2F%2Fnrl.iis.sinica.edu.tw%2FLASS%2Flast-all-airbox.json](http://www.jsoneditoronline.org/?url=http%3A%2F%2Fnrl.iis.sinica.edu.tw%2FLASS%2Flast-all-airbox.json)
+[https://www.jsoneditoronline.org/?url=http%3A%2F%2Fnrl.iis.sinica.edu.tw%2FLASS%2Flast-all-airbox.json](https://www.jsoneditoronline.org/?url=http%3A%2F%2Fnrl.iis.sinica.edu.tw%2FLASS%2Flast-all-airbox.json)
 
 ![](/images/23bceecb51165f0c.png)
 
@@ -123,10 +123,10 @@ PM2.5濃度
 
 - 
 
-  - [GOGORO 電動機車換電站查詢](http://www.appinventor.tw/gogorosa)
-  - [空氣品質即時汙染指標，包含PM10、PM2.5、CO、NO、NO2、O3等空汙指標](http://www.appinventor.tw/airpollution)
+  - [GOGORO 電動機車換電站查詢](https://www.appinventor.tw/gogorosa)
+  - [空氣品質即時汙染指標，包含PM10、PM2.5、CO、NO、NO2、O3等空汙指標](https://www.appinventor.tw/airpollution)
 
-- [中央氣象局紫外線強度資料查詢](http://www.appinventor.tw/uv_alert)
+- [中央氣象局紫外線強度資料查詢](https://www.appinventor.tw/uv_alert)
 
 ![](/images/b9f8cac7c80eca08.png)
 

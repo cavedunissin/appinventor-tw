@@ -60,7 +60,7 @@ Figure 1c, 1d. Check EV3 Bluetooth is turned on.
 
 ### App Inventor
 
-#### Now log into[ MIT App Inventor site](http://ai2.appinventor.mit.edu/) and create a new project.
+#### Now log into[ MIT App Inventor site](https://ai2.appinventor.mit.edu/) and create a new project.
 
 #### Designer
 

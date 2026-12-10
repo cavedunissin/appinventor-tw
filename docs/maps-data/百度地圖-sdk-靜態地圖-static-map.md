@@ -8,20 +8,20 @@ title: "百度地圖 SDK - 靜態地圖 static map"
 
 本文將說明如何使用百度靜態地圖API 搭配手機上的 Location Sensor 來更新地圖。
 
-詳細的 API 參數說明 [http://developer.baidu.com/map/index.php?title=static/static-1](http://developer.baidu.com/map/index.php?title=static/static-1)
+詳細的 API 參數說明 [https://developer.baidu.com/map/index.php?title=static/static-1](https://developer.baidu.com/map/index.php?title=static/static-1)
 
 也請回顧我們 Google Map 相關的應用
 
-- [QRCode結合GoogleMap](http://www.appinventor.tw/barcode_gmap)
-- [WebView結合GoogleMap](http://www.appinventor.tw/webviewer_googlemap)
-- [WebViewer元件結合GoogleMap V2](http://www.appinventor.tw/webviewer_googlemap2)
-- [Google Map路徑規劃](http://www.appinventor.tw/gmap_route)
+- [QRCode結合GoogleMap](https://www.appinventor.tw/barcode_gmap)
+- [WebView結合GoogleMap](https://www.appinventor.tw/webviewer_googlemap)
+- [WebViewer元件結合GoogleMap V2](https://www.appinventor.tw/webviewer_googlemap2)
+- [Google Map路徑規劃](https://www.appinventor.tw/gmap_route)
 
-延伸閱讀：[百度全景靜態圖 API](http://developer.baidu.com/map/index.php?title=viewstatic)
+延伸閱讀：[百度全景靜態圖 API](https://developer.baidu.com/map/index.php?title=viewstatic)
 
 用百度地圖來看看  CAVEDU 大本營，不過座標和 Google Map 不太一樣，用 Google Map 查到的座標在百度地圖上有差一點，想想也是正常的啦
 
-[http://api.map.baidu.com/staticimage?center=121.514743,25.033651&amp;width=500&amp;height=500&amp;zoom=18](http://api.map.baidu.com/staticimage?center=121.514743,25.033651&width=500&height=500&zoom=18)
+[https://api.map.baidu.com/staticimage?center=121.514743,25.033651&amp;width=500&amp;height=500&amp;zoom=18](https://api.map.baidu.com/staticimage?center=121.514743,25.033651&width=500&height=500&zoom=18)
 
 程式說明：
 
@@ -49,7 +49,7 @@ Blocks：
 
 當然要加個大頭針也是沒問題的
 
-[http://api.map.baidu.com/staticimage?center=116.395479,39.99904&amp;width=400&amp;height=400&amp;zoom=17&amp;markers=116.395479,39.99904](http://api.map.baidu.com/staticimage?center=116.395479,39.99904&width=400&height=400&zoom=17&markers=116.395479,39.99904)
+[https://api.map.baidu.com/staticimage?center=116.395479,39.99904&amp;width=400&amp;height=400&amp;zoom=17&amp;markers=116.395479,39.99904](https://api.map.baidu.com/staticimage?center=116.395479,39.99904&width=400&height=400&zoom=17&markers=116.395479,39.99904)
 
 ![](/images/561b6bcad68b07ce.png)
 
@@ -57,7 +57,7 @@ Blocks：
 
 路徑
 
-[http://api.map.baidu.com/staticimage?center=116.395479,39.99904&amp;width=400&amp;height=400&amp;zoom=17&amp;markers=116.395479,39.99904&amp;paths=116.395479,39.99904;116.395509,39.99754&amp;pathStyles=0xff0000,5,1](http://api.map.baidu.com/staticimage?center=116.395479,39.99904&width=400&height=400&zoom=17&markers=116.395479,39.99904&paths=116.395479,39.99904;116.395509,39.99754&pathStyles=0xff0000,5,1)
+[https://api.map.baidu.com/staticimage?center=116.395479,39.99904&amp;width=400&amp;height=400&amp;zoom=17&amp;markers=116.395479,39.99904&amp;paths=116.395479,39.99904;116.395509,39.99754&amp;pathStyles=0xff0000,5,1](https://api.map.baidu.com/staticimage?center=116.395479,39.99904&width=400&height=400&zoom=17&markers=116.395479,39.99904&paths=116.395479,39.99904;116.395509,39.99754&pathStyles=0xff0000,5,1)
 
 ![](/images/0cc876c8d82daf43.png)
 

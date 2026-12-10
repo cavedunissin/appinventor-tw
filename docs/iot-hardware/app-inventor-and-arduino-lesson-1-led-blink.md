@@ -4,7 +4,7 @@ title: "[App Inventor and Arduino] Lesson 1: LED Blink"
 
 # [App Inventor and Arduino] Lesson 1: LED Blink
 
-Continuing from last [[App Inventor and Arduino: Lesson 0: App Inventor sending message to Arduino through Bluetooth]](http://blog.cavedu.com/appinventor-%E5%9C%96%E5%BD%A2%E5%8C%96android/appinventorandarduinowithbluetooth/). This topic is going to introduce how to use your Android phone to control Arduino's LED blinking, via Bluetooth of course.
+Continuing from last [[App Inventor and Arduino: Lesson 0: App Inventor sending message to Arduino through Bluetooth]](https://blog.cavedu.com/appinventor-%E5%9C%96%E5%BD%A2%E5%8C%96android/appinventorandarduinowithbluetooth/). This topic is going to introduce how to use your Android phone to control Arduino's LED blinking, via Bluetooth of course.
 
 Below are all lessons of how to interact with your Arduino with App Inventor, just try it~
 

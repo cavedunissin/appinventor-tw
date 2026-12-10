@@ -8,7 +8,7 @@ TextToSpeech語音文字
 
 使您的裝置能念出文字資料。要使這項元件得以運作，您的裝置必須要裝有 Eyes-Free 
 
-Project 建置的 TTS Extended Service app，在 http://code.google.com/p/eyes-free/downloads/list可以下載得到。
+Project 建置的 TTS Extended Service app，在 https://code.google.com/p/eyes-free/downloads/list可以下載得到。
 
 文字－語音轉換元件有語音文字轉換的相關屬性設定，通常是以三個字母的代碼來表示語言以及使用區域。
 

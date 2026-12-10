@@ -18,7 +18,7 @@ This tutorial will help you get started with App Inventor + IoT, controlling Lin
 
 - 
 
-  - [source .ino](http://iot.appinventor.mit.edu/assets/samples/WIFI_7697_LED.ino) /[ source .aia](http://iot.appinventor.mit.edu/assets/samples/WIFI_7697_LED.aia)
+  - [source .ino](https://iot.appinventor.mit.edu/assets/samples/WIFI_7697_LED.ino) /[ source .aia](https://iot.appinventor.mit.edu/assets/samples/WIFI_7697_LED.aia)
 
 Hardware
 
@@ -28,7 +28,7 @@ Hardware
 
 - 
 
-  1. First get[ Arduino IDE 1.8.x](http://arduino.cc) version, download the .zip file, unzip and click arduino.exe to open the IDE. From File → Preference menu, enter the link below in the Additional Boards Manager URLs field:
+  1. First get[ Arduino IDE 1.8.x](https://arduino.cc) version, download the .zip file, unzip and click arduino.exe to open the IDE. From File → Preference menu, enter the link below in the Additional Boards Manager URLs field:
 
     - [http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json](http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json)
 
@@ -46,7 +46,7 @@ Hardware
 
 - 
 
-  1. Download and install the[ CP2102N driver](http://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip) ([Windows](http://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip) /[ MAC/OSX](https://docs.labs.mediatek.com/resource/linkit7697-arduino/en/connecting-linkit-7697-to-computer/install-cp2102n-driver-on-macos)), then check the COM port in your Device manager. You should see a “Silicon Labs CP210 USB to UART Bridge(COMXX),” this is the COM port number of your LinkIt 7697.
+  1. Download and install the[ CP2102N driver](https://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip) ([Windows](https://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip) /[ MAC/OSX](https://docs.labs.mediatek.com/resource/linkit7697-arduino/en/connecting-linkit-7697-to-computer/install-cp2102n-driver-on-macos)), then check the COM port in your Device manager. You should see a “Silicon Labs CP210 USB to UART Bridge(COMXX),” this is the COM port number of your LinkIt 7697.
 
 Finally, go back to the Arduino IDE, check to see if it recognizes your LinkIt 7697 successfully in the Tools/Port menu. For MAC users, it should be something like “/dev/tty.usbserialXXX…”  For Windows users, it should look like the figure below.
 
@@ -93,7 +93,7 @@ App Inventor
   - /W: white light
   - /o: light off
 
-Now log in to your[ MIT App Inventor](http://ai2.appinventor.mit.edu/) account and create a new project.
+Now log in to your[ MIT App Inventor](https://ai2.appinventor.mit.edu/) account and create a new project.
 
 Designer
 
@@ -101,7 +101,7 @@ Designer
 
   1. We need to import BLE extension from this URL:
 
-    - [http://iot.appinventor.mit.edu/assets/com.bbc.micro:bit.profile.aix](http://iot.appinventor.mit.edu/assets/com.bbc.micro:bit.profile.aix)
+    - [https://iot.appinventor.mit.edu/assets/com.bbc.micro:bit.profile.aix](https://iot.appinventor.mit.edu/assets/com.bbc.micro:bit.profile.aix)
 
 Then add it to the project by dragging it into the Viewer.
 
@@ -167,7 +167,7 @@ The command parameter of the sendData procedure will be combined with the IP var
 
 Arduino code
 
-Please download code[ here](http://iot.appinventor.mit.edu/assets/samples/WIFI_7697_LED.ino) and upload to your LinkIt 7697. Press the "Upload" right-arrow button, this will compile and upload the Arduino sketch in Arduino IDE to your LinkIt 7697. Please make sure you see the "done uploading" message in the console below.
+Please download code[ here](https://iot.appinventor.mit.edu/assets/samples/WIFI_7697_LED.ino) and upload to your LinkIt 7697. Press the "Upload" right-arrow button, this will compile and upload the Arduino sketch in Arduino IDE to your LinkIt 7697. Please make sure you see the "done uploading" message in the console below.
 
 ![](/images/a72d650ae860c1a7.png)
 

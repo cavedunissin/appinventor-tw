@@ -50,7 +50,7 @@ Designer
 
 1. The most used components in this project are buttons (to trigger actions) and labels (to show related messages).
 
-2. And we have to import BLE extension from URL: http://iot.appinventor.mit.edu/assets/com.bbc.micro:bit.profile.aix
+2. And we have to import BLE extension from URL: https://iot.appinventor.mit.edu/assets/com.bbc.micro:bit.profile.aix
 
 3.     Add a BLE extension by dragging it into Viewer.
 

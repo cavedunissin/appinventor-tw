@@ -6,7 +6,7 @@ title: "使用 Navigation 導航元件進行路徑規劃"
 
 ## 先介紹 Navigation 導航元件幾個重要的屬性：
 
- MIT App Inventor 於日前的更新推出了 Navigation 導航元件，使用 [Openrouteservice 線上服務](https://openrouteservice.org/)，您需要先到這個網站申請一個 api key 之後就可以使用了。Navigation 導航元件位於Map分類中，直接新增到您的 app 畫面中即可。本範例 .aia 原始碼請由本頁面最下方下載，Navigation 元件 [詳細說明請點我](http://ai2.appinventor.mit.edu/reference/components/maps.html#Navigation)
+ MIT App Inventor 於日前的更新推出了 Navigation 導航元件，使用 [Openrouteservice 線上服務](https://openrouteservice.org/)，您需要先到這個網站申請一個 api key 之後就可以使用了。Navigation 導航元件位於Map分類中，直接新增到您的 app 畫面中即可。本範例 .aia 原始碼請由本頁面最下方下載，Navigation 元件 [詳細說明請點我](https://ai2.appinventor.mit.edu/reference/components/maps.html#Navigation)
 
 3. 在 GotDirections 事件中，把取得的資訊全部顯示在畫面下方的標籤來看看吧，如果路徑很長，當然就會一大堆資訊跑出來。接著顯示 lineString 元件，並把回傳的 point 直接設定為 lineString 元件的 PointsFromString，輕輕鬆鬆。
 
@@ -31,7 +31,7 @@ title: "使用 Navigation 導航元件進行路徑規劃"
 
    另外還加了兩個 Marker 標記元件來代表起始點與終點。起始點(藍色 marker) 會自動移動到您點選的地圖位置上，終點(紅色 marker) 在本範例中則為固定，您之後可以自由修改這個功能。
 
-歡迎加入 [MIT App Inventor 台灣使用者社群](https://www.facebook.com/groups/181478879867472/) ，更多有趣範例都在[ App Inventor 中文學習網](http://www.appinventor.tw/)
+歡迎加入 [MIT App Inventor 台灣使用者社群](https://www.facebook.com/groups/181478879867472/) ，更多有趣範例都在[ App Inventor 中文學習網](https://www.appinventor.tw/)
 
 ## Blocks
 

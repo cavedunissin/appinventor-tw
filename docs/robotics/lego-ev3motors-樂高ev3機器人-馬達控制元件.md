@@ -8,7 +8,7 @@ EV3機器人-馬達控制元件
 
 EV3馬達可用來製作各式各樣有趣的機械裝置，其中最常見的用途就是使用兩個馬達來製作雙輪差速機器人 (differential drive platform)，進而控制兩輪速差之後來決定機器人要前進、左轉或右轉。
 
-範例：[[Android手機按鈕控制EV3機器人](http://wp.me/p3T9Qk-4WM)]
+範例：[[Android手機按鈕控制EV3機器人](https://wp.me/p3T9Qk-4WM)]
 
 RotateIndefinitely
 

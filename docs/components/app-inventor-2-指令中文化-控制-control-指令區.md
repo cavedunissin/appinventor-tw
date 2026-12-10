@@ -72,4 +72,4 @@ close screen with plain text
 
 關閉現在的畫面並傳送一個純文字內容給呼叫端。如果您的app 有多個畫面，請使用 close screen with value 指令而非本指令。
 
-http://appinventor.mit.edu/explore/ai2/support/blocks/control.html
+https://appinventor.mit.edu/explore/ai2/support/blocks/control.html

@@ -168,23 +168,23 @@ Map
 
 LEGO MINDSTORMS EV3
 
-[Ev3Motors EV3馬達](http://www.appinventor.tw/ev3motors)
+[Ev3Motors EV3馬達](https://www.appinventor.tw/ev3motors)
 
-[Ev3ColorSensor EV3顏色感測器](http://www.appinvetor.tw/ev3color)
+[Ev3ColorSensor EV3顏色感測器](https://www.appinventor.tw/ev3color)
 
-[Ev3GyroSensor EV3陀螺儀感測器](http://www.appinvetor.tw/ev3gyro)
+[Ev3GyroSensor EV3陀螺儀感測器](https://www.appinventor.tw/ev3gyro)
 
-[Ev3TouchSensor EV3觸碰感測器](http://www.appinvetor.tw/ev3touch)
+[Ev3TouchSensor EV3觸碰感測器](https://www.appinventor.tw/ev3touch)
 
-[Ev3UltrasonicSensor EV3超音波感測器](http://www.appinventor.tw/ev3ultra)
+[Ev3UltrasonicSensor EV3超音波感測器](https://www.appinventor.tw/ev3ultra)
 
-[ Ev3Sound EV3聲音](http://www.appinvetor.tw/ev3sound)
+[ Ev3Sound EV3聲音](https://www.appinventor.tw/ev3sound)
 
-[ Ev3UI EV3螢幕](http://www.appinvetor.tw/ev3ui)
+[ Ev3UI EV3螢幕](https://www.appinventor.tw/ev3ui)
 
-[ Ev3Commands EV3直接控制指令](http://www.appinventor.tw/ev3commands)
+[ Ev3Commands EV3直接控制指令](https://www.appinventor.tw/ev3commands)
 
-[關於 LegoEv3 元件](http://www.appinventor.tw/aboutai2ev3)
+[關於 LegoEv3 元件](https://www.appinventor.tw/aboutai2ev3)
 
 LEGO MINDSTORMS NXT
 
@@ -202,7 +202,7 @@ LEGO MINDSTORMS NXT
 
 [NxtDrive NXT馬達](/components/app-inventor-2-指令中文化-nxtdrive-nxt-馬達)
 
-[BBC Micro:bit](http://iot.appinventor.mit.edu/#/microbit/microbitintro)
+[BBC Micro:bit](https://iot.appinventor.mit.edu/#/microbit/microbitintro)
 
 [MicrobitAccelemter 加速度感測器](/iot-hardware/microbit加速度感測器)
 
@@ -212,9 +212,9 @@ LEGO MINDSTORMS NXT
 
 [MicrobitLed LED5x5矩陣](/iot-hardware/microbit-led-5x5矩陣)
 
-[MicrobitMagnetometer 磁力感測器](http://www.appinventor.tw/microbitmagnetometer)
+[MicrobitMagnetometer 磁力感測器](https://www.appinventor.tw/microbitmagnetometer)
 
-[MicrobitTemperature 溫度感測器](http://www.appinventor.tw/microbittemperature)
+[MicrobitTemperature 溫度感測器](https://www.appinventor.tw/microbittemperature)
 
 [MicrobitUart UART通用非同步收發傳輸器](/iot-hardware/microbit-uart通用非同步收發傳輸器)
 

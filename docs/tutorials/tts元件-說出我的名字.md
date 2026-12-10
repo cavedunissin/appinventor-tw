@@ -8,7 +8,7 @@ TTS元件（TextToSpeech）可以讓手機說出指定的字串內容，還可�
 
 在範例中使用了 Textbox 來輸入您要念出的名字，搭配兩個 CheckBox 來更改性別，最後按下「說話」按鈕後就可以聽到手機說話了（記得打開聲音）。
 
-「選擇語言」是一個 ListPicker，點選之後可以選擇 eng, ita, fra, deu 等四種語系。分別代表英語，義大利語、法語與德語等。（詳細設定請參考 [TTS的語系與國家說明](http://appinventor.mit.edu/explore/content/other-components.html#TextToSpeech)）
+「選擇語言」是一個 ListPicker，點選之後可以選擇 eng, ita, fra, deu 等四種語系。分別代表英語，義大利語、法語與德語等。（詳細設定請參考 [TTS的語系與國家說明](https://appinventor.mit.edu/explore/content/other-components.html#TextToSpeech)）
 
 ![](/images/4c10a8a1b4d4f023.png)
 

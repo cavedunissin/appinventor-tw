@@ -44,7 +44,7 @@ title: "Micro:bit通用存取"
 
     - 參數：
 
-      - Category([?](http://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ??
+      - Category([?](https://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ??
 
 ![](/images/9276acd5d5144396.png)
 
@@ -64,9 +64,9 @@ PeripheralPreferedCnnectionParameteresReceived – ??就會自動呼叫本事件
 
 - 
 
-  - dfu_control([?](http://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ?
-  - ddfu_controlu_control([?](http://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ?
-  - Slave_Latency([?](http://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ?
-  - Connection_Supervision_Timeout_Multiplier([?](http://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ?
+  - dfu_control([?](https://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ?
+  - ddfu_controlu_control([?](https://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ?
+  - Slave_Latency([?](https://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ?
+  - Connection_Supervision_Timeout_Multiplier([?](https://appinventor.mit.edu/explore/ai2/support/blocks/listsU.html#makealist)) — ?
 
 ![](/images/69a6dba889e1cafa.png)

@@ -4,7 +4,7 @@ title: "App Inventor 控制與讀取 microbit"
 
 # App Inventor 控制與讀取 microbit
 
-本篇目的是提供一個樣板，讓您的App可以發送多種訊號給micro:bit，同時控制與讀取 micro:bit 的感測器（例如：溫度感測器），這樣，遙控機器人的基礎功能就差不多完成了。這邊當然要自賣自誇一下，[App Inventor IoT 網站上的 micro:bit  與 BLE extension](http://iot.appinventor.mit.edu/) 就是我在MIT當訪問學者時的工作項目之一。本文同時也參考了[ Mason兄的小山貓專案](https://www.facebook.com/mason.chen.1420/posts/1624121314273977)。先來看看執行影片吧
+本篇目的是提供一個樣板，讓您的App可以發送多種訊號給micro:bit，同時控制與讀取 micro:bit 的感測器（例如：溫度感測器），這樣，遙控機器人的基礎功能就差不多完成了。這邊當然要自賣自誇一下，[App Inventor IoT 網站上的 micro:bit  與 BLE extension](https://iot.appinventor.mit.edu/) 就是我在MIT當訪問學者時的工作項目之一。本文同時也參考了[ Mason兄的小山貓專案](https://www.facebook.com/mason.chen.1420/posts/1624121314273977)。先來看看執行影片吧
 
 ### microbit 端
 
@@ -22,7 +22,7 @@ App Inventor端
 
 #### Designer頁面設定
 
-請由MIT App Inventor 網站下載最新的[ micro:bit](http://iot.appinventor.mit.edu/#/microbit/microbitintro) 與[ BLE extension](https://mit-cml.github.io/extensions/)，或[由此下載 .aia / .hex 原始檔](http://www.appinventor.tw/microbit_read_)。再匯入您的 App Inventor 專案即可。
+請由MIT App Inventor 網站下載最新的[ micro:bit](https://iot.appinventor.mit.edu/#/microbit/microbitintro) 與[ BLE extension](https://mit-cml.github.io/extensions/)，或[由此下載 .aia / .hex 原始檔](https://www.appinventor.tw/microbit_read_)。再匯入您的 App Inventor 專案即可。
 
 用到的元件種類不多，一個ListPicker用來選擇要連線的藍牙裝置，一個用來斷線的按鈕。以及四個發送不同字元的按鈕，不難發現這就是控制機器人的常見介面。您之後當然可以根據您的需要來修改。
 

@@ -16,23 +16,23 @@ title: "Micro:bit I/O腳位控制"
 
 - 
 
-  - ReadPinADConfiguration – 讀取micro:bit的腳位設定狀態，讀取結果根據該腳位是設定為數位(0/1)或類比(0~255)而異。成功讀取之後會自動呼叫[PinADConfigurationReceived](http://iot.appinventor.mit.edu/#PinADConfigurationReceived)事件。
+  - ReadPinADConfiguration – 讀取micro:bit的腳位設定狀態，讀取結果根據該腳位是設定為數位(0/1)或類比(0~255)而異。成功讀取之後會自動呼叫[PinADConfigurationReceived](https://iot.appinventor.mit.edu/#PinADConfigurationReceived)事件。
 
 - 
 
-  - ReadPinData – 讀取一次micro:bit的腳位狀態。成功讀取之後會自動呼叫[PinDataReceived](http://iot.appinventor.mit.edu/#PinDataReceived)事件。在讀取之前，該腳位要先使用[WritePinIOConfiguration](http://iot.appinventor.mit.edu/#WritePinIOConfiguration)方法設定為輸入。
+  - ReadPinData – 讀取一次micro:bit的腳位狀態。成功讀取之後會自動呼叫[PinDataReceived](https://iot.appinventor.mit.edu/#PinDataReceived)事件。在讀取之前，該腳位要先使用[WritePinIOConfiguration](https://iot.appinventor.mit.edu/#WritePinIOConfiguration)方法設定為輸入。
 
 - 
 
-  - ReadPinIOConfiguration – 讀取micro:bit腳位當下的輸入/輸出設定。成功讀取之後會自動呼叫[PinIOConfigurationReceived](http://iot.appinventor.mit.edu/#PinIOConfigurationReceived)事件。
+  - ReadPinIOConfiguration – 讀取micro:bit腳位當下的輸入/輸出設定。成功讀取之後會自動呼叫[PinIOConfigurationReceived](https://iot.appinventor.mit.edu/#PinIOConfigurationReceived)事件。
 
 - 
 
-  - RequestPinDataUpdates – 要求任一個已設定為輸入的micro:bit腳位更新。要求更新之後，micro:bit只要任一隻輸入腳位數值發生變化都會呼叫[PinDataReceived](http://iot.appinventor.mit.edu/#PinDataReceived)事件。
+  - RequestPinDataUpdates – 要求任一個已設定為輸入的micro:bit腳位更新。要求更新之後，micro:bit只要任一隻輸入腳位數值發生變化都會呼叫[PinDataReceived](https://iot.appinventor.mit.edu/#PinDataReceived)事件。
 
 - 
 
-  - StopPinDataUpdates – 停止接收來自micro:bit的I/O腳位狀態更新。請注意可能會有來自裝置的pending messages，所以仍有可能觸發[PinDataReceived](http://iot.appinventor.mit.edu/#PinDataReceived)事件。
+  - StopPinDataUpdates – 停止接收來自micro:bit的I/O腳位狀態更新。請注意可能會有來自裝置的pending messages，所以仍有可能觸發[PinDataReceived](https://iot.appinventor.mit.edu/#PinDataReceived)事件。
 
 - 
 
@@ -44,7 +44,7 @@ title: "Micro:bit I/O腳位控制"
 
 - 
 
-  - WritePinADConfiguration – 本方法是用於設定指定micro:bit的腳位模式為類比或數位。Pin_AD_Config_Value是由19個位元所組成，長度為3個位元組，每一個位元分別代表micro:bit的一個腳位。位元0代表數位腳位，1則代表類比腳位。成功寫入新的腳位設定之後會自動呼叫[WrotePinADConfiguration](http://iot.appinventor.mit.edu/#WrotePinADConfiguration)事件。
+  - WritePinADConfiguration – 本方法是用於設定指定micro:bit的腳位模式為類比或數位。Pin_AD_Config_Value是由19個位元所組成，長度為3個位元組，每一個位元分別代表micro:bit的一個腳位。位元0代表數位腳位，1則代表類比腳位。成功寫入新的腳位設定之後會自動呼叫[WrotePinADConfiguration](https://iot.appinventor.mit.edu/#WrotePinADConfiguration)事件。
 
     - 參數：
 
@@ -52,7 +52,7 @@ title: "Micro:bit I/O腳位控制"
 
 - 
 
-  - WritePinData – 本方法可設定micro:bit腳位的輸出數值，但該腳位需要先用[WritePinIOConfiguration](http://iot.appinventor.mit.edu/#WritePinIOConfiguration)方法設定為輸出。成功寫入腳位之後會自動呼叫[WrotePinData](http://iot.appinventor.mit.edu/#WrotePinData)事件。
+  - WritePinData – 本方法可設定micro:bit腳位的輸出數值，但該腳位需要先用[WritePinIOConfiguration](https://iot.appinventor.mit.edu/#WritePinIOConfiguration)方法設定為輸出。成功寫入腳位之後會自動呼叫[WrotePinData](https://iot.appinventor.mit.edu/#WrotePinData)事件。
 
     - 參數：
 
@@ -70,7 +70,7 @@ title: "Micro:bit I/O腳位控制"
 
 - 
 
-  - PinADConfigurationReceived – 成功執行[ReadPinADConfiguration](http://iot.appinventor.mit.edu/#ReadPinADConfiguration)方法之後就會自動呼叫本事件。
+  - PinADConfigurationReceived – 成功執行[ReadPinADConfiguration](https://iot.appinventor.mit.edu/#ReadPinADConfiguration)方法之後就會自動呼叫本事件。
 
     - 參數：
 
@@ -78,7 +78,7 @@ title: "Micro:bit I/O腳位控制"
 
 - 
 
-  - PinDataReceived – 成功接收到micro:bit的輸入腳位狀態之後就會自動呼叫本事件。這通常是跟在[ReadPinData](http://iot.appinventor.mit.edu/#ReadPinData)或[RequestPinData](http://iot.appinventor.mit.edu/#RequestPinData)方法之後所執行。
+  - PinDataReceived – 成功接收到micro:bit的輸入腳位狀態之後就會自動呼叫本事件。這通常是跟在[ReadPinData](https://iot.appinventor.mit.edu/#ReadPinData)或[RequestPinData](https://iot.appinventor.mit.edu/#RequestPinData)方法之後所執行。
 
     - 參數：
 
@@ -110,11 +110,11 @@ title: "Micro:bit I/O腳位控制"
 
 - 
 
-  - WrotePinData – 成功透過[WritePinData](http://iot.appinventor.mit.edu/#WritePinData)方法寫入micro:bit輸出腳位之後就會呼叫本事件。
+  - WrotePinData – 成功透過[WritePinData](https://iot.appinventor.mit.edu/#WritePinData)方法寫入micro:bit輸出腳位之後就會呼叫本事件。
 
     - 參數：
 
-      - IO_Pin_Data ([清單](/components/app-inventor-2-指令中文化-清單-list-指令區)) — 最後一次由[WritePinData](http://iot.appinventor.mit.edu/#WritePinData)方法所寫入micro:bit腳位的數值清單(最多可包含19個數值，範圍0-255)。
+      - IO_Pin_Data ([清單](/components/app-inventor-2-指令中文化-清單-list-指令區)) — 最後一次由[WritePinData](https://iot.appinventor.mit.edu/#WritePinData)方法所寫入micro:bit腳位的數值清單(最多可包含19個數值，範圍0-255)。
 
 - 
 

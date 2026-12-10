@@ -12,7 +12,7 @@ VideoPlayer 元件可用來播放影像檔。VideoPlayer 元件是一個可播�
 
 我們可以在應用程式中藉由開始（Start）、暫停（Pause）和跳到影片檔中的指定時間（SeekTo）等方法來控制重播相關動作。
 
-可播放的影像檔格式可為 wmv、3gp 或 mp4 等格式。有關格式的更多詳細資訊，請參考http://developer.android.com/guide/appendix/media-formats.html。
+可播放的影像檔格式可為 wmv、3gp 或 mp4 等格式。有關格式的更多詳細資訊，請參考https://developer.android.com/guide/appendix/media-formats.html。
 
 App Inventor 接受的影像檔最大為 1MB，單一應用程式中所有的影像檔大小總和不得超
 

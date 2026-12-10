@@ -4,7 +4,7 @@ title: "Tinydb - 寫入姓名學號電話"
 
 # Tinydb - 寫入姓名學號電話
 
-本範例是介紹 App Inventor 中的本機端資料庫元件 TinyDB，相當於 Android 的[ SQLite](http://developer.android.com/reference/android/database/sqlite/package-summary.html)，只是功能很陽春而已。
+本範例是介紹 App Inventor 中的本機端資料庫元件 TinyDB，相當於 Android 的[ SQLite](https://developer.android.com/reference/android/database/sqlite/package-summary.html)，只是功能很陽春而已。
 
 請如下圖來配置畫面，一共用到 2個Button，一個 ListPicker(讀取資料)，3個 TextBox 以及一個 Label。當然啦，還有最重要的 TinyDB。
 

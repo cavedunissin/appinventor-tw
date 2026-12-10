@@ -18,7 +18,7 @@ title: "Linkit 7697 - WiFi LED控制"
 
 ### App Inventor
 
-請登入[MIT App Inventor](http://ai2.appinventor.mit.edu/)之後，建立一個新專案。或直接由App Inventor中文學習網匯入本專案原始檔，唯一要修改的地方就是LinkIt 7697於您所指定網路所取得的IP位址。
+請登入[MIT App Inventor](https://ai2.appinventor.mit.edu/)之後，建立一個新專案。或直接由App Inventor中文學習網匯入本專案原始檔，唯一要修改的地方就是LinkIt 7697於您所指定網路所取得的IP位址。
 
 #### Designer
 

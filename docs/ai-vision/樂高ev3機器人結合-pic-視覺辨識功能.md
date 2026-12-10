@@ -26,7 +26,7 @@ STEP5  取得辨識結果與信心指數並控制機器人
 
 組裝範例，基本上就是雙輪器人搭配一個可以放手機的地方就可以囉。其實按照這樣的架構，除了樂高機器人以外，其他任何支援藍牙或 W-Fi的機器人平台 (Arduino / 7697 / microbit) 都可以依樣畫葫蘆。但有了EV3元件 (CAVEDU寫的喔) 就不需要寫 EV3 端的程式，可以節省很多時間了！
 
-App Inventor結合其他物聯網開發板的文章請參考：[http://www.appinventor.tw/iot](http://www.appinventor.tw/iot)
+App Inventor結合其他物聯網開發板的文章請參考：[https://www.appinventor.tw/iot](https://www.appinventor.tw/iot)
 
 App Inventor端
 
@@ -34,7 +34,7 @@ App Inventor端
 
 #### Designer頁面設定
 
-請由MIT App Inventor 網站下載[ personalImageClassifier擴充檔](https://drive.google.com/file/d/1hA2lJtYWp28qTdds8Owzye3FER4KlLiC/view)，或[由此下載 .aia原始檔](http://www.appinventor.tw/ev3_ai)。再匯入您的 App Inventor 專案即可。請注意，PIC元件無法像 Sound元件一樣，無法透過程式指令在執行過程中修改所使用的 model （Sound元件可以隨時修改其 Source 來源檔案）
+請由MIT App Inventor 網站下載[ personalImageClassifier擴充檔](https://drive.google.com/file/d/1hA2lJtYWp28qTdds8Owzye3FER4KlLiC/view)，或[由此下載 .aia原始檔](https://www.appinventor.tw/ev3_ai)。再匯入您的 App Inventor 專案即可。請注意，PIC元件無法像 Sound元件一樣，無法透過程式指令在執行過程中修改所使用的 model （Sound元件可以隨時修改其 Source 來源檔案）
 
 本專案元件說明如下，您之後可以根據個人需要來修改介面配置：
 
@@ -62,8 +62,8 @@ STEP1   PIC元件相關設定
 
 相關連結：
 
-- [App Inventor 中文學習網](http://www.appinventor.tw/)
-- [Personal Image Classifier](http://appinventor.mit.edu/explore/resources/ai/personal-image-classifier)
+- [App Inventor 中文學習網](https://www.appinventor.tw/)
+- [Personal Image Classifier](https://appinventor.mit.edu/explore/resources/ai/personal-image-classifier)
 
 STEP2 
 

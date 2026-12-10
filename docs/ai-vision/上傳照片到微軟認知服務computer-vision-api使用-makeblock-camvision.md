@@ -11,7 +11,7 @@ title: "上傳照片到微軟認知服務Computer Vision API，使用 Makeblock 
 - 背景主色(灰色)
 - 相片標籤(indoor, cat, wall, laying)
 
-使用 [Makeblock 所開發的 CamVision extension 檔](http://learn.makeblock.com/en/user-makeblock-computer-vision-extension-for-app-inventor/)，另外也有控制其 mBot 機器人平台的 extension，我們也在測試中喔
+使用 [Makeblock 所開發的 CamVision extension 檔](https://learn.makeblock.com/en/user-makeblock-computer-vision-extension-for-app-inventor/)，另外也有控制其 mBot 機器人平台的 extension，我們也在測試中喔
 
 注意：
 
@@ -23,7 +23,7 @@ title: "上傳照片到微軟認知服務Computer Vision API，使用 Makeblock 
 
 請先匯入 [Makeblock 的 CamVision aix檔](http://appinventor.makeblock.com/com.makeblock.appinventor.CamVision.aix)(建議另外存檔起來以免哪一天不見了)
 
-#### 延伸閱讀：[如何匯入 .aix 擴充元件到 App Inventor 測試伺服器](http://www.appinventor.tw/import_aix)
+#### 延伸閱讀：[如何匯入 .aix 擴充元件到 App Inventor 測試伺服器](https://www.appinventor.tw/import_aix)
 
 #### Designer 頁面
 
