@@ -2,6 +2,8 @@
 title: "LinkIt 7697 雙輪機器人結合 PIC 視覺辨識功能"
 ---
 
+
+本頁提供 LinkIt 7697 雙輪機器人結合 PIC 視覺辨識的範例檔案。
 # LinkIt 7697 雙輪機器人結合 PIC 視覺辨識功能
 
 ::: info 相關範例檔案（Google 雲端硬碟）

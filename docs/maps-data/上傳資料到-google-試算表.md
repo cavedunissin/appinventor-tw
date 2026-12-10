@@ -2,6 +2,8 @@
 title: "上傳資料到 Google 試算表"
 ---
 
+
+本頁提供上傳資料到 Google 試算表的範例檔案。
 # 上傳資料到 Google 試算表
 
 ::: info 相關範例檔案（Google 雲端硬碟）

@@ -2,6 +2,8 @@
 title: "Micro:bit - RGB LED"
 ---
 
+
+本頁提供 micro:bit RGB LED 的範例檔案。
 # Micro:bit - RGB LED
 
 ::: info 相關範例檔案（Google 雲端硬碟）

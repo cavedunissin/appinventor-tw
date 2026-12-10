@@ -39,7 +39,6 @@ Arduino、Arduino 101、LinkIt 7697、BLE 與 micro:bit 整合教學（共 39 �
 - [Micro:bit按鈕](/iot-hardware/microbit按鈕)
 - [Micro:bit溫度感測器](/iot-hardware/microbit溫度感測器)
 - [Micro:bit磁力感測器](/iot-hardware/microbit磁力感測器)
-- [Micro:bit裝置資訊](/iot-hardware/microbit裝置資訊)
 - [Micro:bit通用存取](/iot-hardware/microbit通用存取)
 - [Micro:bit通用屬性](/iot-hardware/microbit通用屬性)
 - [使用 BLE 與 LinkIt 7697 開發板互動](/iot-hardware/使用-ble-與-linkit-7697-開發板互動)
