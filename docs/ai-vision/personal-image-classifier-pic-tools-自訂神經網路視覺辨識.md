@@ -2,7 +2,7 @@
 title: "Personal Image Classifier (PIC) Tools 自訂神經網路視覺辨識"
 ---
 
-# Personal Image Classifier (PIC) Tools 自訂神經網路視覺辨識
+# Personal `Image` Classifier (PIC) Tools 自訂神經網路視覺辨識
 
 MIT App Inventor 團隊蠻早就發佈了[ look extension](https://mit-cml.github.io/extensions/)，概念上是使用預先訓練好的 tensorflowjs 模型來做到簡單的物件分類，但除非您本身會 tensorflowjs 還要會打包 app inventor extension，不然就是玩玩看 look 就算了，談不上什麼客製化。對於AI視覺辨識來說：
 
@@ -52,7 +52,7 @@ d. 訓練
 
 3. 加入測試資料
 
-訓練完了要考試1才知道成效如何。請加入測試資料（最好是未用於訓練的資料）。您可以換一個背景試試看偵測的效果如何。請上傳照片或使用 webcam 拍照，完成後按下 [Predict] 按鈕，會直接跳到 (4).
+   訓練完了要考試1才知道成效如何。請加入測試資料（最好是未用於訓練的資料）。您可以換一個背景試試看偵測的效果如何。請上傳照片或使用 webcam 拍照，完成後按下 [Predict] 按鈕，會直接跳到 (4).
 
 4. 檢視結果與下載神經網路模型檔
 
@@ -62,7 +62,7 @@ d. 訓練
 
 #### 匯入訓練好的模型
 
-請用我們寫好的 .aia吧 (感謝CAVEDU 2019 實習生陳俊霖同學)，已經載入了 PersonalImageClassifier 這個元件，請點選它的 Model 欄位後上傳訓練好的模型檔即可。
+請用我們寫好的 .aia吧 (感謝CAVEDU 2019 實習生陳俊霖同學)，已經載入了 `PersonalImageClassifier` 這個元件，請點選它的 Model 欄位後上傳訓練好的模型檔即可。
 
 按照這樣的架構，只要在app允許的專案大小之下，可以針對專案需求來切換不同的模型檔。但目前無法動態切換，在元件屬性調整之後要重新打包才行。
 
@@ -86,7 +86,7 @@ d. 訓練
 
 本範例關鍵在於上述訓練模型的網頁，匯入模型檔之後app寫起來相當輕鬆，記得載入您訓練好的模型檔即可。
 
-按下按鈕之後會呼叫 PersonalImageClassifier.ClassifyVideoData  來辨識連續影像。您也可以改用 .ClassifyImageData 來辨識單張照片，端看您的需求。
+按下按鈕之後會呼叫 `PersonalImageClassifier.ClassifyVideoData`  來辨識連續影像。您也可以改用 .ClassifyImageData 來辨識單張照片，端看您的需求。
 
 接著在 ClassifierReady 事件中呼叫 .GetModelLabel 取得辨識結果。
 
