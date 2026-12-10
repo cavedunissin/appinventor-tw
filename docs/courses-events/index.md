@@ -6,9 +6,7 @@ title: "課程、認證與競賽"
 
 營隊課程、大專院校教材、TQC+ 認證與競賽活動（共 19 篇）
 
-- [10/20   平板電腦公用帳號](/courses-events/課程公告-1020-平板電腦公用帳號)
 - [10/25   minus免費網路空間申請  10GB](/courses-events/課程公告-1025-minus免費網路空間申請-10gb)
-- [2012暑期營隊班課程](/courses-events/2012暑期營隊班課程)
 - [Canvas運用之兩點觸控畫方形](/courses-events/北科大互動媒體設計系-android系統互動創作課程-canvas運用之兩點觸控畫方形)
 - [MIT App Inventor Hackathon 2020](/courses-events/mit-app-inventor-hackathon-2020)
 - [TQC+ 創意App程式設計 (App Inventor) 認證](/courses-events/tqc-創意app程式設計-app-inventor-認證)

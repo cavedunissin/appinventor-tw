@@ -25,7 +25,6 @@ Arduino、Arduino 101、LinkIt 7697、BLE 與 micro:bit 整合教學（共 39 �
 - [lesson1](/iot-hardware/lesson1)
 - [lesson2](/iot-hardware/lesson2)
 - [lesson3](/iot-hardware/lesson3)
-- [lesson4](/iot-hardware/lesson4)
 - [lesson5](/iot-hardware/lesson5)
 - [lesson6_藍牙](/iot-hardware/lesson6_藍牙)
 - [Linkit 7697 - WiFi LED控制](/iot-hardware/linkit-7697-wifi-led控制)

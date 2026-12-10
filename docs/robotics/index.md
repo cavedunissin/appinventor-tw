@@ -32,5 +32,4 @@ LEGO EV3、LEGO NXT、雙輪機器人與機械手臂控制（共 34 篇）
 - [手機掃描QR二維條碼決定機器人動作](/robotics/手機掃描qr二維條碼決定機器人動作)
 - [機器人自走車](/robotics/北科大互動媒體設計系-android系統互動創作課程-機器人自走車)
 - [物聯網教學範例：Arduino/Lego/LinkIt系列開發平台](/robotics/物聯網教學範例arduinolegolinkit系列開發平台)
-- [組裝基礎雙輪機器人](/robotics/組裝基礎雙輪機器人)
 - [關於 AI2 的 Lego EV3 機器人控制元件](/robotics/關於-ai2-的-lego-ev3-機器人控制元件)
