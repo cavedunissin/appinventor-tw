@@ -6,7 +6,7 @@ title: "App Inventor 直接控制樂高 EV3 機器人 Direct Command"
 
 CAVEDU EV3 藍牙系列教學文，最大也最不好寫一篇...  終於寫出來了。必須要先謝謝[探奇邱老師的分享](https://touchclassroom.blogspot.tw/2014/02/bot-bench-ev3.html)。我相信 App Inventor 2 應該很快就會發布 EV3 相關的控制元件，到時候要控制EV3就不用這麼辛苦了。
 
-本程式的 .aia 原始檔與 Lego 技術文件請由本頁面最末下載
+本程式的 `.aia` 原始檔與 Lego 技術文件請由本頁面最末下載
 
 請先參考 [Xander 的教學文](https://blog.cavedu.com/wp-admin/%28http://botbench.com/blog/2014/02/19/ev3-build-your-own-block-and-hdksdk-docs-available/), 文中提到這些文件是從樂高非正式管道流出的. 雖然還未正式公布, 但既然我們已經做出來了, 就分享吧. 請參考樂高官方文件的 Communication Developer Kit 文件。 
 
@@ -31,7 +31,7 @@ Direct Command 是樂高公司所提供的一種通訊格式。可以在機器�
 1. 取得感測器值與狀態
 1. 其餘請參考官方文件
 
-[slideshare id=36179584&amp;doc=legomindstormsev3communicationdeveloperkit-140622235723-phpapp01&amp;type=d]
+[slideshare `id=36179584`&amp;`doc=legomindstormsev3communicationdeveloperkit`-140622235723-phpapp01&amp;`type=d`]
 
 我可以用 App Inventor 的 Nxt 相關元件來控制樂高EV3機器人嗎？
 
@@ -45,7 +45,7 @@ Designer
 
 控制介面分成幾個元件：
 
-1. 最上面的ListPicker 用來選擇藍牙裝置，並在挑選完畢之後試著連線。
+1. 最上面的`ListPicker` 用來選擇藍牙裝置，並在挑選完畢之後試著連線。
 
 2. 中間的 Slider 用來調整電力，也就是 speed 變數值。
 
@@ -59,9 +59,9 @@ Blocks
 
 以 start 副程式來說，它可接受兩個參數：port / speed。您可以看到每次呼叫它時，都會初始化一個名為 data 的空清單，以這個範例來說，每一個清單元素代表一個位元組長度的內容。格式為：(13, 0, 0, 0, 128, 0, 0, 165, 0, port , 129, speed , 166 ,0, port )。這當然需要您去查找官方文件中，哪一個欄位是代表哪一筆資料。在此我們是將 port 與 speed 做出來。透過 speed 變數就可以直接控制馬達。這樣的架構，當您要改用姿態控制、觸碰點控制、語音控制時，整體架構是不變的，差別只在於如何修改speed 變數值而已。
 
-連線設定，這裡就比較簡單，設定ListPicker 內容為藍牙裝置配對清單，點選之後就呼叫 BluetoothClient元件去發起連線。
+連線設定，這裡就比較簡單，設定`ListPicker` 內容為藍牙裝置配對清單，點選之後就呼叫 `BluetoothClient`元件去發起連線。
 
-接下來是各個按鈕事件，由於相當類似我們就不一一介紹了。按下前進按鈕[Button_FORWARD] 會先呼叫 stop 副程式停下所有馬達動作之後再用 start 副程式讓馬達轉動。speed 變數值是由 Slider 的位置所決定的。
+接下來是各個按鈕事件，由於相當類似我們就不一一介紹了。按下前進按鈕[`Button_FORWARD`] 會先呼叫 stop 副程式停下所有馬達動作之後再用 start 副程式讓馬達轉動。speed 變數值是由 `Slider` 的位置所決定的。
 
 左轉與右轉
 

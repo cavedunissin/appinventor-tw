@@ -22,11 +22,11 @@ title: "北科大互動媒體設計系 - Android系統互動創作課程"
 
 2/27 資料型態與陣列運用、Canvas基本介紹
 
-3/06 WebViewer基本介紹、Google map定位
+3/06 `WebViewer`基本介紹、Google map定位
 
-3/13 TextToSpeech、簡訊寄送、用ActivityStarter寄email
+3/13 `TextToSpeech`、簡訊寄送、用`ActivityStarter`寄email
 
-3/20 校園行動導覽(BarcodeScanner、VideoPlayer等運用)
+3/20 校園行動導覽(`BarcodeScanner`、`VideoPlayer`等運用)
 
 3/27 手機藍芽控制樂高機器人
 
@@ -36,7 +36,7 @@ title: "北科大互動媒體設計系 - Android系統互動創作課程"
 
 4/24 用AppInventor控制機器人自走車
 
-5/01 語音控制機器人自走車、scratch_S4A基本程式介紹
+5/01 語音控制機器人自走車、`scratch_S4A`基本程式介紹
 
 5/08 Arduino傳送資訊至AppInventor
 

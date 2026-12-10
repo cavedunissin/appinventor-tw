@@ -20,9 +20,9 @@ title: "Google Image Charts API 雲端圖表工具"
 
 ![](/images/1fd58abc08749fd4.png)
 
-程式設計相當簡單，就是使用 WebViewer 元件去載入 Google Chart API 來顯示圖表。並透過TextBox 搭配按鈕來達到互動效果。首先WebViewer 元件會先載入 [https://chart.googleapis.com/chart?cht=p3&amp;chs=320x320&amp;chd=t:10,10,10 ](https://chart.googleapis.com/chart?cht=p3&chs=320x320&chd=t:10,10,10) 作為初始畫面。
+程式設計相當簡單，就是使用 `WebViewer` 元件去載入 Google Chart API 來顯示圖表。並透過`TextBox` 搭配按鈕來達到互動效果。首先`WebViewer` 元件會先載入 [https://chart.googleapis.com/chart?cht=p3&amp;chs=320x320&amp;chd=t:10,10,10 ](https://chart.googleapis.com/chart?cht=p3&chs=320x320&chd=t:10,10,10) 作為初始畫面。
 
-接著把三個TextBox 的內容搭配", "逗號組合成一個字串s，再把 s 塞到語法中的 chd=t: 之後就完成了。chd 就是chart data 的意思。Google Chart API 會自動根據三個數字去調整比例，您不需要將三個數字去湊到100%。
+接著把三個`TextBox` 的內容搭配", "逗號組合成一個字串s，再把 s 塞到語法中的 `chd=t`: 之後就完成了。chd 就是chart data 的意思。Google Chart API 會自動根據三個數字去調整比例，您不需要將三個數字去湊到100%。
 
 ![](/images/7c16360fdb39d8d3.png)
 

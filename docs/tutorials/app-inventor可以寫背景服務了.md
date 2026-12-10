@@ -17,42 +17,42 @@ App Inventor 從發佈以來只能作為一個app(Android的[ activity](https://
 
 [service.appinventor.mit.edu](http://service.appinventor.mit.edu)
 
-Designer - Screen1
+Designer - `Screen1`
 
-請新增兩個Button就好，這兩個按鈕分別用來啟動/停止 task。
+請新增兩個`Button`就好，這兩個按鈕分別用來啟動/停止 task。
 
-Designer - Task1
+Designer - `Task1`
 
 請點擊工具列的 Add Task... 來新增一個背景服務。
 
 ![](/images/a699d2723c2a1b56.png)
 
-完成之後就可以由此選單來切換到 Task1
+完成之後就可以由此選單來切換到 `Task1`
 
 ![](/images/355b2f226130ac6c.png)
 
 ![](/images/57a0592245e84bf7.png)
 
-由此可以看到，Task1無法使用任何視覺元件，在此請新增一個Clock與 NotificationComponent (負責推播訊息)
+由此可以看到，`Task1`無法使用任何視覺元件，在此請新增一個`Clock`與 NotificationComponent (負責推播訊息)
 
-Blocks - Screen1
+Blocks - `Screen1`
 
-兩個按鈕的Click事件分別呼叫了 Screen 的 StartTask 與 StopTask指令，請指名所要啟動的 task 就好。也會在螢幕狀態列顯示相關訊息。
+兩個按鈕的`Click`事件分別呼叫了 `Screen` 的 StartTask 與 StopTask指令，請指名所要啟動的 task 就好。也會在螢幕狀態列顯示相關訊息。
 
 ![](/images/edaf256db9a0fb48.png)
 
 ![](/images/5d5bea0c639d1107.png)
 
-Beginner - Task1
+Beginner - `Task1`
 
-從Screen1啟動Task1之後，會呼叫Task1.TakStarted事件，
+從`Screen1`啟動`Task1`之後，會呼叫`Task1.TakStarted`事件，
 
-在Clock.Timer中，會定期(我們設定為10秒) 發出通知 (LaunchNotification)，您可以自由指定 title 與 text
+在`Clock.Timer`中，會定期(我們設定為10秒) 發出通知 (LaunchNotification)，您可以自由指定 title 與 text
 
 ![](/images/dd58f73203bad546.png)
 
 ![](/images/995ffe9344ec54dc.png)
 
-執行時，請點選主畫面的[背景服務開始]按鈕，接著可以按下手機 home 鍵，如看到如下圖的通知(使用 Genymotion 模擬器截圖) 代表背景服務正確啟動。點選主畫面的[背景服務結束]按鈕即可結束 Task1。
+執行時，請點選主畫面的[背景服務開始]按鈕，接著可以按下手機 home 鍵，如看到如下圖的通知(使用 Genymotion 模擬器截圖) 代表背景服務正確啟動。點選主畫面的[背景服務結束]按鈕即可結束 `Task1`。
 
 ![](/images/de9cab085d6809c8.png)

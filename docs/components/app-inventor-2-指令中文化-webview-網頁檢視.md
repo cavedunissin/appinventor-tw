@@ -10,23 +10,23 @@ title: "App Inventor 2 指令中文化  Webview  網頁檢視"
 
 注意！本元件並非完整的瀏覽器。舉例來說，按下裝置的 Back 鍵會退出該應用程式，而非瀏覽器的回到上一頁。
 
-您可使用 WebViewer 的 WebViewString 欄位，讓您的 app 得以與在 Webviewer 中執行 Javascript 的網頁來溝通。在 app 中，您需要取得與設定 WebViewString 這項屬性。在 WebViewer，則需要包含參照到 window.AppInventor 物件的 Javascript，在此須使用 setWebViewString(text) 指令。
+您可使用 `WebViewer` 的 WebViewString 欄位，讓您的 app 得以與在 Webviewer 中執行 Javascript 的網頁來溝通。在 app 中，您需要取得與設定 WebViewString 這項屬性。在 `WebViewer`，則需要包含參照到 `window.AppInventor` 物件的 Javascript，在此須使用 `setWebViewString`(text) 指令。
 
-舉例來說，如果要 WebViewer 去開啟包含這樣 Javacript 指令的網頁時：
+舉例來說，如果要 `WebViewer` 去開啟包含這樣 Javacript 指令的網頁時：
 
 document.write("The answer is" + window.AppInventor.getWebViewString()); 
 
-且您將 WebView 的WebVewString 屬性設為"hello"，那麼就會顯示： 
+且您將 WebView 的WebVewString 屬性設為`hello`，那麼就會顯示： 
 
 The answer is hello. 
 
 如果該網頁的 Javascript 會執行以下指令：
 
-window.AppInventor.setWebViewString("hello from Javascript") 
+`window.AppInventor.setWebViewString`(`hello from Javascript`) 
 
 那麼then the value of the WebViewString 的值就是 
 
-"hello from Javascript" 。
+`hello from Javascript` 。
 
 屬性
 
@@ -42,7 +42,7 @@ Visible
 
 WebViewString
 
-取得 WebView 的字串，可透過 Javascript 在 WebView 中，以 window.AppInventor 物件來檢視。
+取得 WebView 的字串，可透過 Javascript 在 WebView 中，以 `window.AppInventor` 物件來檢視。
 
 ![](/images/0258459f5611a7fb.png)
 
@@ -58,11 +58,11 @@ Width
 
 CanGoBack()
 
-如果 WebViewer 在歷史檢視清單中可回到上一頁，回傳 true。
+如果 `WebViewer` 在歷史檢視清單中可回到上一頁，回傳 true。
 
 CurrentUrl
 
-當下檢視頁面的 URL 。如果新頁面是藉由追蹤連結來檢視的話，本項目可能會和首頁 Home URL 不一樣。
+當下檢視頁面的 `URL` 。如果新頁面是藉由追蹤連結來檢視的話，本項目可能會和首頁 Home URL 不一樣。
 
 ![](/images/69e378b4ac1bf4f1.png)
 
@@ -70,11 +70,11 @@ CurrentUrl
 
 CanGoForward()
 
-如果 WebViewer 在歷史檢視清單中可回到下一頁，回傳 true。
+如果 `WebViewer` 在歷史檢視清單中可回到下一頁，回傳 true。
 
 FollowLinks
 
-設定當在 WebViewer 中點擊連結時，是否要追蹤該連結。如果追蹤的話，您就能在 GoBack 與 GoForward 指令在瀏覽器歷史檢視清單中移動。
+設定當在 `WebViewer` 中點擊連結時，是否要追蹤該連結。如果追蹤的話，您就能在 GoBack 與 GoForward 指令在瀏覽器歷史檢視清單中移動。
 
 ![](/images/3dd82bac278c208c.png)
 
@@ -98,7 +98,7 @@ GoBack()
 
 HomeUrl
 
-WebViewer 一開始要開啟的網頁 URL。設定本欄位就會自動開啟該網頁，請注意網址需包含 http:// 或 https//。
+`WebViewer` 一開始要開啟的網頁 `URL`。設定本欄位就會自動開啟該網頁，請注意網址需包含 http:// 或 https//。
 
 GoForward()
 
@@ -122,7 +122,7 @@ PromptforPermission
 
 GoToUrl(text url)
 
-開啟指定 URL 的網頁。
+開啟指定 `URL` 的網頁。
 
 UsesLocation (只能在 Designer 頁面中設定)
 

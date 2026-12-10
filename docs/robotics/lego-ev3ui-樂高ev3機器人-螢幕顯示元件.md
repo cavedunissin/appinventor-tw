@@ -32,9 +32,9 @@ DrawIcon
 
 ![](/images/333248df07facc10.png)
 
-BluetoothClient
+`BluetoothClient`
 
-設定本元件所連結的BluetoothClient元件，也就是EV3主機
+設定本元件所連結的`BluetoothClient`元件，也就是EV3主機
 
 DrawLine
 

@@ -6,9 +6,9 @@ title: "App Inventor 2 指令中文化 螢幕 Screen元件"
 
 Screen螢幕
 
-componentScreen1
+`componentScreen1`
 
-Screen元件不會顯示在palette區中，但每個App Inventor都會有一個（也只能有一個）Screen元件，您無法更改Screen元件的名稱，都叫做Screen1。
+`Screen`元件不會顯示在palette區中，但每個App Inventor都會有一個（也只能有一個）`Screen`元件，您無法更改`Screen`元件的名稱，都叫做`Screen1`。
 
 屬性
 
@@ -16,15 +16,15 @@ BackgroundColor
 
 設定背景顏色。 
 
-Screen1.BackgroundColor : 取得 Screen 背景顏色
+`Screen1.BackgroundColor` : 取得 Screen 背景顏色
 
-Set Screen1.BackgroundColor : 設定 Screen 背景顏色
+Set `Screen1.BackgroundColor` : 設定 `Screen` 背景顏色
 
 Height 
 
 元件高度（y軸像素）。 
 
-Screen1.Height  : 取得 Screen 現在高度(integer)
+`Screen1.Height`  : 取得 Screen 現在高度(integer)
 
 ![](/images/8f94af80646add6b.png)
 
@@ -32,7 +32,7 @@ Width 
 
 元件寬度 （x軸像素）。 
 
-Screen1.Width  : 取得 Screen 現在寬度(integer)
+`Screen1.Width`  : 取得 Screen 現在寬度(integer)
 
 ![](/images/a18cc45cacc30246.png)
 
@@ -42,15 +42,15 @@ Image
 
 設定背景圖片。 
 
-Screen1.BackgroundImage : 取得 Screen 背景圖片
+`Screen1.BackgroundImage` : 取得 Screen 背景圖片
 
-Set Screen1.BackgroundImage : 設定 Screen 背景圖片
+Set `Screen1.BackgroundImage` : 設定 `Screen` 背景圖片
 
 事件 
 
 Initialize 
 
-When Screen1.Initialize : 應用程式一啟動時就同步呼叫本事件，本事件可用來初始化某些變數以及執行一些前置性的操作。
+When `Screen1.Initialize` : 應用程式一啟動時就同步呼叫本事件，本事件可用來初始化某些變數以及執行一些前置性的操作。
 
 ![](/images/ad06895f1019d154.png)
 
@@ -58,7 +58,7 @@ When Screen1.Initialize : 應用程式一啟動時就同步呼叫本事件，本
 
 ErrorOccurred
 
-(component component, text functionName, number errorNumber, test message)
+(component component, text `functionName`, number `errorNumber`, test message)
 
 ScreenOrientation
 
@@ -78,15 +78,15 @@ Scrollable
 
 本屬性是在Designer中的一個checkbox，如果點選，螢幕上將會有一個垂直捲軸，代表可上下捲動，應用程式的高度可以超過螢幕的實際Y軸解析度；反之未點選時，代表應用程式高度被限制設備的螢幕Y軸解析度。 
 
-Screen1.Scrollable : 取得 Screen 現在是否可上下捲動(boolean)
+`Screen1.Scrollable` : 取得 Screen 現在是否可上下捲動(boolean)
 
-Set Screen1.Scrollable : 設定 Screen 為可/不可上下捲動
+Set `Screen1.Scrollable` : 設定 `Screen` 為可/不可上下捲動
 
 ![](/images/2de30cf7844e2c4e.png)
 
 ![](/images/dfd2061e449e8402.png)
 
-When Screen1.ErrorOccurred  : 應用程式發生錯誤時呼叫本事件。ErrorOccurred 事件可處理的錯誤（不太多）包括： 
+When `Screen1.ErrorOccurred`  : 應用程式發生錯誤時呼叫本事件。`ErrorOccurred` 事件可處理的錯誤（不太多）包括： 
 
 § LEGO MINDSTORMS Nxt*等元件發生錯誤。 
 
@@ -94,26 +94,26 @@ When Screen1.ErrorOccurred  : 應用程式發生錯誤時呼叫本事件。Erro
 
 § Twitter元件發生錯誤。 
 
-§ SoundRecorder元件發生錯誤。 
+§ `SoundRecorder`元件發生錯誤。 
 
-§ ActivityStarter元件：當StartActivity被呼叫，但無正確對應於activity屬性的activity。 
+§ `ActivityStarter`元件：當StartActivity被呼叫，但無正確對應於activity屬性的activity。 
 
-§ LocationSensor元件：當LatitudeFromAddress 或 LongitudeFromAddress失敗。 
+§ `LocationSensor`元件：當LatitudeFromAddress 或 LongitudeFromAddress失敗。 
 
-§ Player元件：when設置聲音屬性失敗 
+§ `Player`元件：when設置聲音屬性失敗 
 
-§ Sound元件：當設置聲音元件屬性失敗或當播放功能失敗 
+§ `Sound`元件：當設置聲音元件屬性失敗或當播放功能失敗 
 
-§ VideoPlayer元件：當設置聲音屬性失敗時。 
+§ `VideoPlayer`元件：當設置聲音屬性失敗時。 
 
-發生以上錯誤時，系統將以選單來顯示錯誤碼與錯誤訊息。您可以使用此事件處理器來預先處理各種異於上述的錯誤，這可藉由檢查錯誤碼（errorNumber）並採取適當的行動。
+發生以上錯誤時，系統將以選單來顯示錯誤碼與錯誤訊息。您可以使用此事件處理器來預先處理各種異於上述的錯誤，這可藉由檢查錯誤碼（`errorNumber`）並採取適當的行動。
 
 Title
 
-設定螢幕的標題，就是程式運行時螢幕左上角的那一串文字，一般來說都是Screen1。比較常見的做法是將Title設為本應用程式的檔名，當然您也可以好好運用它，例如讓它顯示某些訊息或是運算結果。 
+設定螢幕的標題，就是程式運行時螢幕左上角的那一串文字，一般來說都是`Screen1`。比較常見的做法是將Title設為本應用程式的檔名，當然您也可以好好運用它，例如讓它顯示某些訊息或是運算結果。 
 
-Screen1.Title ：取得螢幕左上角的文字內容。
+`Screen1.Title` ：取得螢幕左上角的文字內容。
 
-Set Screen1.Title ：設定螢幕左上角的文字內容。
+Set `Screen1.Title` ：設定螢幕左上角的文字內容。
 
 ![](/images/ec1cb17bfc438108.png)

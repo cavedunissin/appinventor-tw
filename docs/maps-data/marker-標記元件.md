@@ -74,7 +74,7 @@ EnableInfobox 使用資訊框
 
 #### Methods 方法
 
-BearingToFeature(component mapFeature, boolean centroids)
+BearingToFeature(component `mapFeature`, boolean centroids)
 
 對特徵的方位角(地圖特徵(元件),重心(布林值))
 
@@ -106,11 +106,11 @@ HeightPercent 高度百分比
 
 ![](/images/101e1e80fabb757c.png)
 
-DistanceToFeature(component mapFeature, boolean centroids)
+DistanceToFeature(component `mapFeature`, boolean centroids)
 
 到特徵的距離（地圖特徵（元件）,重心（布林值） ）
 
-計算標記與被指定的地圖特徵（mapFeature）之間的距離。若重心（centroids）為真，計算出來的結果會是兩項特徵的重心之間的距離。否則，會根據兩項功能最接近的點進行計算。此外，當重心為否，若圓形與地圖功能相交或包含，這個方法會回傳0，。如果一項錯誤產生，此項方法將會回傳-1。
+計算標記與被指定的地圖特徵（`mapFeature`）之間的距離。若重心（centroids）為真，計算出來的結果會是兩項特徵的重心之間的距離。否則，會根據兩項功能最接近的點進行計算。此外，當重心為否，若圓形與地圖功能相交或包含，這個方法會回傳0，。如果一項錯誤產生，此項方法將會回傳-1。
 
 ImageAsset 圖像資料
 

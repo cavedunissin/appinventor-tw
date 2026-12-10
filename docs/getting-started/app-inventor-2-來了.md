@@ -20,7 +20,7 @@ MIT 行動學習中心已發表 App Inventor 2 (本文後簡稱 AI2)，省略了
 
 2. 程式設計概念不變，一樣是在 Designer 頁面初步決定好畫面元件配置之後，再到 Blocks Editor 新增指令來決定程式的行為。 
 
-3. App Inventor Classic 的原始檔格式為 .zip，AI2 則是 .aia，兩者不通用。您可使用[ MIT 開發團隊的轉換網頁](https://convert.appinventor.mit.edu/)將 .zip 轉為 .aia，但可能會有一些轉換上的錯誤，但絕大多數狀況下都是無痛轉換喔！
+3. App Inventor Classic 的原始檔格式為 `.zip`，AI2 則是 `.aia`，兩者不通用。您可使用[ MIT 開發團隊的轉換網頁](https://convert.appinventor.mit.edu/)將 `.zip` 轉為 `.aia`，但可能會有一些轉換上的錯誤，但絕大多數狀況下都是無痛轉換喔！
 
 4. Blocks 頁面可輸入正體中文！不會再出現可怕的框框了
 
@@ -44,7 +44,7 @@ B. Connect 連結選單，在此您可選擇 AI Companion 將程式經由 WiFi �
 
 ![](/images/5955556c30b559fc.png)
 
-C. Build 打包選單，provide QR code 會在畫面上出現一個 QR code，您的手機掃描之後即可下載 .apk 安裝檔。或使用 save to my computer 將 .apk 安裝檔下載到您的電腦。
+C. Build 打包選單，provide QR code 會在畫面上出現一個 QR code，您的手機掃描之後即可下載 `.apk` 安裝檔。或使用 save to my computer 將 `.apk` 安裝檔下載到您的電腦。
 
 ![](/images/ba783b7bbabe7055.png)
 

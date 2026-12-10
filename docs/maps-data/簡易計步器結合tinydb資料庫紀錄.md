@@ -2,7 +2,7 @@
 title: "簡易計步器結合tinyDB資料庫紀錄"
 ---
 
-# 簡易計步器結合tinyDB資料庫紀錄
+# 簡易計步器結合`tinyDB`資料庫紀錄
 
 Designer頁面
 
@@ -12,15 +12,15 @@ Designer頁面
 
 Blocks程式設計
 
-如果今日已開始計步，讀取今日步數，並將先前資料放至ListPicker。
+如果今日已開始計步，讀取今日步數，並將先前資料放至`ListPicker`。
 
 ![](/images/6561d66dedf4799c.png)
 
-程序readStep為讀取微資料庫，取得今日步數。
+程序`readStep`為讀取微資料庫，取得今日步數。
 
 ![](/images/27284830031d1ffd.png)
 
-按下Button1開始計步，Button暫停計步。
+按下`Button1`開始計步，Button暫停計步。
 
 ![](/images/c9dd21b197b69709.png)
 
@@ -34,7 +34,7 @@ Blocks程式設計
 
 ![](/images/935ed07439115071.png)
 
-於Listpicker1選擇日期後，讀取微資料庫，顯示當日步數，並換算成大卡數顯示。
+於`Listpicker1`選擇日期後，讀取微資料庫，顯示當日步數，並換算成大卡數顯示。
 
 ![](/images/9b0ce9c276021572.png)
 

@@ -14,13 +14,11 @@ Notice: You don’t have to write a program for the EV3, just power it on and pa
 
 Core component of this project:
 
-- 
-
-  1. Lego EV3 intelligent brick, x1
-  1. Lego EV3 motor, x2
-  1. Wire, x2
-  1. rubber tires, x2
-  1. Lego parts
+1. Lego EV3 intelligent brick, x1
+1. Lego EV3 motor, x2
+1. Wire, x2
+1. rubber tires, x2
+1. Lego parts
 
 ![](/images/1779b98962e06f50.png)
 
@@ -66,11 +64,11 @@ Figure 1c, 1d. Check EV3 Bluetooth is turned on.
 
 In the Designer page of App Inventor platform, please add these components and place them as shown in Figure 2. For details, please refer to Table 1.
 
-For connection, the ListPicker selects a paired Bluetooth device, your Lego EV3 in this case. A Disconnect button closes the Bluetooth connection with Lego EV3.
+For connection, the `ListPicker` selects a paired Bluetooth device, your Lego EV3 in this case. A Disconnect button closes the Bluetooth connection with Lego EV3.
 
 There is a canvas with a ball component inside, user can drag this ball to drive the robot moving around.
 
-Note: Ball1 is in Canvas1, since we set its Visible property to false, then you can not see it on Designer.
+Note: `Ball1` is in `Canvas1`, since we set its `Visible` property to false, then you can not see it on Designer.
 
 ![](/images/bec58dcee775e0fa.png)
 
@@ -84,14 +82,12 @@ Table 1.  Required components of this project
 
 This project used several variables:
 
-- 
-
-  - _X: new X coordinate with origin at the canvas center.
-  - _Y: new Y coordinate with origin at the canvas center.
-  - theta: angle between touch point and the X-axis, derived from _X and _Y.
-  - r: distance between touch point and the new origin, derived from _X and _Y.
-  - speedL: the final computed result for left motor(connect to Ev3’s C port) speed, , derived from theta and r.
-  - speedR: the final computed result for right motor(connect to Ev3’s B port) speed, derived from theta and r.
+- `_X`: new X coordinate with origin at the canvas center.
+- `_Y`: new Y coordinate with origin at the canvas center.
+- theta: angle between touch point and the X-axis, derived from `_X` and `_Y`.
+- r: distance between touch point and the new origin, derived from `_X` and `_Y`.
+- `speedL`: the final computed result for left motor(connect to Ev3’s C port) speed, , derived from theta and r.
+- `speedR`: the final computed result for right motor(connect to Ev3’s B port) speed, derived from theta and r.
 
 ![](/images/c4cf6d58a1aed11a.png)
 
@@ -99,9 +95,9 @@ Figure 3.
 
 #### STEP2 ListPicker for connecting Lego EV3
 
-We use a ListPicker to show paired devices with your Android device and connect to it by selecting in the Listpicker. This is a better approach and less chance of type error for user to input EV3’s bluetooth address in a TextBox.
+We use a `ListPicker` to show paired devices with your Android device and connect to it by selecting in the Listpicker. This is a better approach and less chance of type error for user to input EV3’s bluetooth address in a `TextBox`.
 
-Before we click the Listpicker, we must set its elements first(ListPicker1.BeforePicking event). Here we have to set its element to paired devices (BluetoothClient1.AddressAndNames).  
+Before we click the Listpicker, we must set its elements first(`ListPicker1.BeforePicking` event). Here we have to set its element to paired devices (`BluetoothClient1.AddressAndNames`).  
 
 ![](/images/51f714ba7792ea1d.png)
 
@@ -111,9 +107,9 @@ Before we click the Listpicker, we must set its elements first(ListPicker1.Befor
 
 ](https://i1.wp.com/blog.cavedu.com/wp-content/uploads/2016/04/Screenshot_2016-04-15-14-50-53-02.png)
 
-Figure 4a. Initialize and what’s inside the ListPicker  
+Figure 4a. Initialize and what’s inside the `ListPicker`  
 
- Click to open the ListPicker, we are going to connect (BluetoothClient1.Connect) our paired EV3 by selecting it (ListPicker1.AfterPicking). If connect successfully, Listpicker will be disabled, and Ball1 will show up at the center of Canvas, means user can touch the canvas to drive the robot.
+ Click to open the `ListPicker`, we are going to connect (`BluetoothClient1.Connect`) our paired EV3 by selecting it (`ListPicker1.AfterPicking`). If connect successfully, Listpicker will be disabled, and `Ball1` will show up at the center of Canvas, means user can touch the canvas to drive the robot.
 
 ![](/images/ae8d1c2e73829cc7.png)
 
@@ -123,37 +119,29 @@ Figure 4b. Select an item to connect to Lego EV3
 
 This is the largest code of this project, including three parts:
 
-- 
-
-  1. move origin of coordinated to the center of canvas and calculate theta and r
-  1. move the ball component and calculate speedL/speedR
-  1. drive motor
+1. move origin of coordinated to the center of canvas and calculate theta and r
+1. move the ball component and calculate `speedL`/`speedR`
+1. drive motor
 
 Let’s discuss them in detail:
 
-- 
-
-  1. move origin of coordinated to the center of canvas and calculate theta and r
+1. move origin of coordinated to the center of canvas and calculate theta and r
 
 First take a look of the relationship of these variables. We would like to transfer the current touch point coordinate to motors’ speed. According the figure below:
 
 Figure 5a.
 
-           The origin of canvas is at the top-left corner not the center, so we have to shift the origin: representing by _X and _Y:
+           The origin of canvas is at the top-left corner not the center, so we have to shift the origin: representing by `_X` and `_Y`:
 
-- 
-
-  - _X = (currentX - 160 ) /1.6
-  - _Y = (currentX - 160 ) /1.6
+- `_X` = (`currentX` - 160 ) /1.6
+- `_Y` = (`currentX` - 160 ) /1.6
 
            And for theta and r, we will use trigonometric function to calculate the angle theta.
 
            which means with larger r with, this will make your robot more controllable and fun.
 
-- 
-
-  - theta: atan (( _Y/_X) ) - 45
-  - r: square root of (_X)2 + (_Y)2
+- theta: atan (( `_Y`/`_X`) ) - 45
+- r: square root of (`_X`)2 + (`_Y`)2
 
 ![](/images/735533019ddcb883.png)
 
@@ -161,31 +149,25 @@ Figure 5a.
 
 Figure 5b.
 
-- 
+1. move the ball component and calculate `speedL`/`speedR`
 
-  1. move the ball component and calculate speedL/speedR
+          We want the ball component to follow our finger movement, so use `Ball.MoveTo` command with x as `currentX` and y as `currentY`. And calculate `speedL` and `speedR` by the follow equation and show these two values on Screen title.
 
-          We want the ball component to follow our finger movement, so use Ball.MoveTo command with x as currentX and y as currentY. And calculate speedL and speedR by the follow equation and show these two values on Screen title.
-
-- 
-
-  - speedL: cos(theta * r)
+- `speedL`: cos(theta * r)
 
 ![](/images/1738889eb54c44be.png)
 
 Figure 5c.
 
-- 
+1. drive motor
 
-  1. drive motor
-
-Use Ev3Motor.RotateIndefinitely command to control rightmotor(B) and left motor (C).
+Use `Ev3Motor.RotateIndefinitely` command to control rightmotor(B) and left motor (C).
 
 ![](/images/78447a019570cb5d.png)
 
 Figure 5d.
 
-Finally, our Canvas.Dragged event is finished:
+Finally, our `Canvas.Dragged` event is finished:
 
 ![](/images/8c509f01e9c10243.png)
 
@@ -193,7 +175,7 @@ Figure 5e.
 
 #### STEP4 Finger up to stop the robot
 
-In our case, we wish the robot will stop when our finger is no longer touch the screen. Therefore in Canvas.TouchUp event, we use two Ev3Motor.Stop(set useBrake to true) command to stop two motors and let the ball component return to the canvas center.
+In our case, we wish the robot will stop when our finger is no longer touch the screen. Therefore in `Canvas.TouchUp` event, we use two `Ev3Motor.Stop`(set `useBrake` to true) command to stop two motors and let the ball component return to the canvas center.
 
 ![](/images/fa96d943d7307e80.png)
 
@@ -201,7 +183,7 @@ Figure 6. Set power variable to slider’s thumb position.
 
 #### STEP5 Disconnect:
 
-When Button_Disconnect is pressed (Button_Disconnect.Click event), we tell BluetoothClient to disconnect from EV3 brick and set listpicker and ball to original status, ready for the next connection. Like Figure 8.
+When `Button_Disconnect` is pressed (`Button_Disconnect.Click` event), we tell `BluetoothClient` to disconnect from EV3 brick and set listpicker and ball to original status, ready for the next connection. Like Figure 8.
 
 ![](/images/1a8199f9235ce28a.png)
 
@@ -211,7 +193,7 @@ Figure 7. Disconnect from Bluetooth device
 
 Once you have paired your device with EV3 robot, then press its power button and check that the EV3’s BT is switched on. Press the [Choose your EV3] listpicker and choose the name of the paired EV3 to connect, you will see the ball appeared when connected successfully. Please click each button to see how robot moves and also drag the slider to adjust motor power.
 
-App starts up like Figure 9, please click Connect ListPicker and select your EV3 (figure 10). Click and connect successfully, you can click the five buttons in the middle of the app to control your robot. Enjoy!
+App starts up like Figure 9, please click Connect `ListPicker` and select your EV3 (figure 10). Click and connect successfully, you can click the five buttons in the middle of the app to control your robot. Enjoy!
 
 Click Disconnect button to close the Bluetooth connection with EV3,
 
@@ -225,9 +207,7 @@ Figure 9b. robot turns right with left/right motor speed (-20, 56)
 
 ### Brainstorming
 
-- 
-
-  1. Build a maze, see if you can drive your robot to conquer the maze.
+1. Build a maze, see if you can drive your robot to conquer the maze.
 
 ::: info 相關範例檔案（Google 雲端硬碟）
 此區塊原本嵌入了 Google 雲端硬碟資料夾：[點此開啟雲端資料夾](https://drive.google.com/drive/folders/1qbzsYMKIvncBHtlaiobn7vGAQOZ8wnLq)

@@ -36,13 +36,13 @@ And for LED, you can use onboard LED directly or connect another LED to Arduino 
 
 App Inventor Designer:
 
-Quite easy interface with one of one ListPicker and two Button components. And one Bluetooth client components for Bluetooth communication. Please check the description below:
+Quite easy interface with one of one `ListPicker` and two `Button` components. And one Bluetooth client components for Bluetooth communication. Please check the description below:
 
 1. BTList (LIstPicker): To show all the paired devices. The app will connect to the device that user selected.
 
-2. LEDTurnOn (Button): To send out Bluetooth message( char 'a' and 'b').
+2. LEDTurnOn (`Button`): To send out Bluetooth message( char 'a' and 'b').
 
-3. Disconnect (Button): Disconnect from Arduino.
+3. Disconnect (`Button`): Disconnect from Arduino.
 
 How to play:
 
@@ -52,23 +52,23 @@ There is only BTList which is enabled when you first open the app. Please click 
 
 ![](/images/3a510c716dc46f8a.png)
 
-Please click the name of your module, it should take 1~2 seconds to connect and back the main screen. You can see that the [LED Turn On] button is now clickable and the module's LED is keep lighted up. Just click the button, the LED on Arduino will light up and the button's text will become "LED Turn Off". Click again will turn off the LED and switch back the button text. 
+Please click the name of your module, it should take 1~2 seconds to connect and back the main screen. You can see that the [LED Turn On] button is now clickable and the module's LED is keep lighted up. Just click the button, the LED on Arduino will light up and the button's text will become `LED Turn Off`. Click again will turn off the LED and switch back the button text. 
 
 Please click the [Disconnect] button when you don't want to play anymore, this will disconnect the connection of your phone and bluetooth module and the module's LED will flashing again.
 
 App Inventor Blocks:
 
-STEP1: Within Screen1.Initialize event, we set that only BTList is enabled, other two button are both disabled. It enforce the user must to select the device they want to use, otherwise sending out Bluetooth message without connecting will cause error on your screen (annoying...).
+STEP1: Within `Screen1.Initialize` event, we set that only BTList is enabled, other two button are both disabled. It enforce the user must to select the device they want to use, otherwise sending out Bluetooth message without connecting will cause error on your screen (annoying...).
 
-STEP2: Within ListPicker1.BeforePicking event, we set the BTList.Elements to BluetoothClient1.AddressAndNames. Therefore we can put paired devices pist into this ListPicker.
+STEP2: Within `ListPicker1.BeforePicking` event, we set the `BTList.Elements` to `BluetoothClient1.AddressAndNames`. Therefore we can put paired devices pist into this `ListPicker`.
 
 STEP3: Within ListPicker1.AfterPicking event, we first use an if statement to check whether the connection is established (BluetoothClient1.Connect -&gt; BTList.Selection). If yes, then flip two buttons to be enabled, BTList to be disabled. (You CAN NOT connect again while you are connected, right? )
 
 STEP4:
 
-The key of this app is that when LEDTurnOn Button is clicked(LEDTurnOn.Click event), the phone will send out a character 'a' to Arduino through Bluetooth(BluetoothClient1.SentText), at the time the Arduino LED should light up! Meanwhile. the text of the button is changed to "LED Turn Off". 
+The key of this app is that when LEDTurnOn Button is clicked(`LEDTurnOn.Click` event), the phone will send out a character 'a' to Arduino through Bluetooth(`BluetoothClient1.SentText`), at the time the Arduino LED should light up! Meanwhile. the text of the button is changed to `LED Turn Off`. 
 
-When click the button again, it will send out a 'b' to Arduino, which turn off the Arduino LED and change the button text back to "LED Turn On". We use an if statement to check LEDTurnOn button's text to decide which character to be sent, you can change this condition to whatever you like, of course.
+When click the button again, it will send out a 'b' to Arduino, which turn off the Arduino LED and change the button text back to `LED Turn On`. We use an if statement to check LEDTurnOn button's text to decide which character to be sent, you can change this condition to whatever you like, of course.
 
 STEP5: Click Disconnect button will disconnect the connection of your phone and bluetooth module. And flip all visible components to their initial settings.
 

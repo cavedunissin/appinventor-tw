@@ -48,7 +48,7 @@ upcase / downcase
 
 starts at
 
-回傳指定子字串在指定字串中的位置，找不到則回傳0。例如子字串"ana"在"Havana"中的位置為4。
+回傳指定子字串在指定字串中的位置，找不到則回傳0。例如子字串`ana`在`Havana`中的位置為4。
 
 請注意！在一般程式設計語言中，陣列的第一個元素編號為0，但AppInventor中的第一個元素編號為1。
 
@@ -60,7 +60,7 @@ contains
 
 split at first
 
-將字串從指定分割點(at)第一次出現的地方分成兩個子字串，並回傳一個包含這兩個子字串的清單，一個是從原字串第一個字母到分割點前一個字母，另一個則是分割點後一個字母到原字串結尾。例如將字串"apple,banana,cherry,dogfood"使用逗號","來分割，回傳結果會是兩個子字串：第一個子字串為"apple"，第二個子字串為"banana,cherry,dogfood"。請注意逗號","這個分割點不包含在任何一個子字串中。
+將字串從指定分割點(at)第一次出現的地方分成兩個子字串，並回傳一個包含這兩個子字串的清單，一個是從原字串第一個字母到分割點前一個字母，另一個則是分割點後一個字母到原字串結尾。例如將字串"apple,banana,cherry,dogfood"使用逗號","來分割，回傳結果會是兩個子字串：第一個子字串為`apple`，第二個子字串為"banana,cherry,dogfood"。請注意逗號","這個分割點不包含在任何一個子字串中。
 
 split at first of any 
 
@@ -68,11 +68,11 @@ split at first of any
 
 split
 
-將字串從指定分割點切割，並以清單回傳切割結果。例如將字串"one,two,three,four"從逗號","分割的結果是(one two three four)這個清單。將字串 "one-potato,two-potato,three-potato,four"從"at -potato"分割的結果是(one two three four) 這個清單。
+將字串從指定分割點切割，並以清單回傳切割結果。例如將字串"one,two,three,four"從逗號","分割的結果是(one two three four)這個清單。將字串 "one-potato,two-potato,three-potato,four"從`at -potato`分割的結果是(one two three four) 這個清單。
 
 split at any
 
-將字串從清單項目(at)來切割，意即使用清單項目來切割字串，並回傳結果。例如將字串"appleberry,banana,cherry,dogfoodwith"以一個具有兩個項目的清單來切割，第一個項目為逗號","，第二個項目為"rry"，切割結果為(applebe banana che dogfood)這個字串。
+將字串從清單項目(at)來切割，意即使用清單項目來切割字串，並回傳結果。例如將字串"appleberry,banana,cherry,dogfoodwith"以一個具有兩個項目的清單來切割，第一個項目為逗號","，第二個項目為`rry`，切割結果為(applebe banana che dogfood)這個字串。
 
 split at spaces 
 

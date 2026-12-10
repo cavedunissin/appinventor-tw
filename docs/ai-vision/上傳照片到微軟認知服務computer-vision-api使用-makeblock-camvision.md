@@ -11,7 +11,7 @@ title: "上傳照片到微軟認知服務Computer Vision API，使用 Makeblock 
 - 背景主色(灰色)
 - 相片標籤(indoor, cat, wall, laying)
 
-使用 [Makeblock 所開發的 CamVision extension 檔](https://learn.makeblock.com/en/user-makeblock-computer-vision-extension-for-app-inventor/)，另外也有控制其 mBot 機器人平台的 extension，我們也在測試中喔
+使用 [Makeblock 所開發的 CamVision extension 檔](https://learn.makeblock.com/en/user-makeblock-computer-vision-extension-for-app-inventor/)，另外也有控制其 `mBot` 機器人平台的 extension，我們也在測試中喔
 
 注意：
 
@@ -27,13 +27,11 @@ title: "上傳照片到微軟認知服務Computer Vision API，使用 Makeblock 
 
 #### Designer 頁面
 
-- 
-
-  1. Button_Prepare：開啟照相機、設定API Key
-  1. Button_Photo：照相
-  1. Label：顯示 Microsoft Computer Vision API 辨識結果 - 相片描述、前景主色、背景主色
-  1. ListView：顯示 Microsoft Computer Vision API 辨識結果 - 標籤
-  1. CamVision：負責上傳照片到 Microsoft Computer Vision API 並取得回傳結果。
+1. `Button_Prepare`：開啟照相機、設定API Key
+1. `Button_Photo`：照相
+1. `Label`：顯示 Microsoft Computer Vision API 辨識結果 - 相片描述、前景主色、背景主色
+1. `ListView`：顯示 Microsoft Computer Vision API 辨識結果 - 標籤
+1. CamVision：負責上傳照片到 Microsoft Computer Vision API 並取得回傳結果。
 
 辨識結果如下圖：
 
@@ -46,15 +44,15 @@ title: "上傳照片到微軟認知服務Computer Vision API，使用 Makeblock 
 
 Step1：
 
-宣告變數。點選 Button_Prepare之後會打開照相機(此時其他會用到相機的程式已不可用)，設定 API Key，如果順利打開照相機的話，會在 Screen Title 上顯示 true 字樣。
+宣告變數。點選 `Button_Prepare`之後會打開照相機(此時其他會用到相機的程式已不可用)，設定 API Key，如果順利打開照相機的話，會在 Screen Title 上顯示 true 字樣。
 
-接著再點選 Button_Photo，這時會拍攝一張照片 (本範例沒有將照片顯示在畫面中)。如果順利拍攝照片話，會在 Screen Title 上顯示 true 字樣。
+接著再點選 `Button_Photo`，這時會拍攝一張照片 (本範例沒有將照片顯示在畫面中)。如果順利拍攝照片話，會在 Screen Title 上顯示 true 字樣。
 
 STEP2：
 
-照相完成之後，會自動呼叫 CamVision.AfterPictureTaken事件，將照片上傳到雲端。
+照相完成之後，會自動呼叫 `CamVision.AfterPictureTaken`事件，將照片上傳到雲端。
 
-接著會呼叫 CamVision.AfterComputerVisionResult事件，將相關結果都顯示出來。在此我們想知道的資訊有：辨識結果(DescriptionFromCV)、前景主色(ForegroundColorNameFromCV)、背景主色(BackgroundColorNameFromCV)與標籤(TagsFromCV)。
+接著會呼叫 `CamVision.AfterComputerVisionResult`事件，將相關結果都顯示出來。在此我們想知道的資訊有：辨識結果(DescriptionFromCV)、前景主色(ForegroundColorNameFromCV)、背景主色(BackgroundColorNameFromCV)與標籤(TagsFromCV)。
 
 請注意如果API錯誤的話，將無法取得結果。
 

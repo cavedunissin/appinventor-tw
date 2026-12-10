@@ -4,7 +4,7 @@ title: "使用 Web 元件取得Facebook 粉絲專頁按讚數 V1.0"
 
 # 使用 Web 元件取得Facebook 粉絲專頁按讚數 V1.0
 
-本範例使用 Web 元件去取得[ CAVEDU 教育團隊粉絲專頁](https://www.facebook.com/CAVEEducation)的 JSON 格式之後，將按讚次數顯示在畫面中。
+本範例使用 `Web` 元件去取得[ CAVEDU 教育團隊粉絲專頁](https://www.facebook.com/CAVEEducation)的 JSON 格式之後，將按讚次數顯示在畫面中。
 
  接下來看到程式：
 
@@ -12,10 +12,10 @@ Designer頁面：
 
 只有四個元件：
 
-- Label：顯示按讚數
-- TextBox：顯示取回的 JSON 資料
-- Button：按鈕取回資料
-- Web：負責取回指令網址的資料
+- `Label`：顯示按讚數
+- `TextBox`：顯示取回的 JSON 資料
+- `Button`：按鈕取回資料
+- `Web`：負責取回指令網址的資料
 
 ![](/images/f9e0f9c04523b899.jpg)
 
@@ -31,17 +31,17 @@ source code 請於本頁面下方下載：
 
 您只要把 www 改成 graph 就可以看到以下的畫面 ([https://graph.facebook.com/CAVEEducation](https://graph.facebook.com/CAVEEducation))
 
-您可以看到例如 id、can post、catagory 等欄位，另外像 cover(封面照片) 等則是本身還是一個JSON物件，裡面有更多子欄位。
+您可以看到例如 `id`、can post、catagory 等欄位，另外像 cover(封面照片) 等則是本身還是一個JSON物件，裡面有更多子欄位。
 
 Blocks頁面：
 
 先宣告一個名為 json 的空清單，用來存放解析後的 json 物件。
 
-按下 Button_get (CAVEDU頭像) 之後，會呼叫 Web1.Get 方法去取得 https://graph.facebook.com/CAVEEducation 網頁內容。
+按下 `Button_get` (CAVEDU頭像) 之後，會呼叫 `Web1.Get` 方法去取得 https://graph.facebook.com/CAVEEducation 網頁內容。
 
-順利取得資料之後，會啟動 Web1.GetText方法，並把內容以 responseContent 變數回傳。我們把 responseContent 用 , 來切割，並數一下 likes 出現在第 27 項，所以我們把 responseContent 切割結果的第27項存入 json 清單並顯示在 TextBox 中。長這樣：
+順利取得資料之後，會啟動 `Web1.GetText`方法，並把內容以 `responseContent` 變數回傳。我們把 `responseContent` 用 , 來切割，並數一下 likes 出現在第 27 項，所以我們把 `responseContent` 切割結果的第27項存入 json 清單並顯示在 `TextBox` 中。長這樣：
 
-"likes":2664
+`likes`:2664
 
 這也是一個清單，所以我們再切一次！這次用 : 隔開取第2項就可以取得按讚數，最後顯示在 Label 上就可以了。
 

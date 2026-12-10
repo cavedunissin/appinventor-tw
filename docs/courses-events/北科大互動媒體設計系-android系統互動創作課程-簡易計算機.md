@@ -4,7 +4,7 @@ title: "簡易計算機"
 
 # 簡易計算機
 
-說明:運用TextBox撰寫能運算加減乘除的簡易計算機。
+說明:運用`TextBox`撰寫能運算加減乘除的簡易計算機。
 
 注意事項:防止除法時分母數輸入0或輸入為空。
 
@@ -18,17 +18,17 @@ title: "簡易計算機"
 
 ![](/images/a954a7bc10f863c7.jpg)
 
-由上下兩個TextBox輸入數字，按下四則運算Button，將結果顯示於Label。
+由上下兩個`TextBox`輸入數字，按下四則運算`Button`，將結果顯示於`Label`。
 
 ![](/images/6c5253405840cc8f.jpg)
 
-使用Notifier跳出提示，避免輸入為空或是運算除法時分母為0。
+使用`Notifier`跳出提示，避免輸入為空或是運算除法時分母為0。
 
 延伸功能:清空。
 
 ![](/images/3c6e0a060915f79d.png)
 
-利用按鈕變色整合enter運算，同樣使用Notifier避免除法分母為0。
+利用按鈕變色整合enter運算，同樣使用`Notifier`避免除法分母為0。
 
 ![](/images/77d035ddd9cc9fa0.png)
 
@@ -42,7 +42,7 @@ title: "簡易計算機"
 
 ![](/images/ca609e75b8b61581.jpg)
 
-多了一個輸入運算子的TextBox，並用一個按鈕整合所有運算，其程式碼如下:
+多了一個輸入運算子的`TextBox`，並用一個按鈕整合所有運算，其程式碼如下:
 
 ![](/images/bfe8ea67c5d82c8b.jpg)
 
@@ -64,7 +64,7 @@ title: "簡易計算機"
 
 1. 初始值設定
 
-    Temp_Imput：設定輸入之暫存檔。 
+    `Temp_Imput`：設定輸入之暫存檔。 
 
     Final：執行功能後知暫存檔。 
 
@@ -78,7 +78,7 @@ title: "簡易計算機"
 
     由於一開始在設定函式判斷時，已將dot的初始值設為0，以代表目前Label畫面未使用小數點，
 
-    確定Label未使用小數點時，則判斷Label的Imput是否有數值，有數值則加一個小數點，
+    確定Label未使用小數點時，則判斷`Label`的Imput是否有數值，有數值則加一個小數點，
 
     定且在結束回圈時將dot設為1，以代表Label已有使用小數點，因此再次點擊小數點dot鍵則會沒有反應。
 
@@ -102,7 +102,7 @@ title: "簡易計算機"
 
    而加減乘除則以Slect的判斷式來作運算，Slect等於1時作加法，Slect等於2時做減法，
 
-   Slect等於3時做乘法，Slect等於4時做除法，另外以Final = Temp_imput做為傳回的值來作運算。
+   Slect等於3時做乘法，Slect等於4時做除法，另外以Final = `Temp_imput`做為傳回的值來作運算。
 
 ![](/images/517cf0146f5c6fb6.jpg)
 

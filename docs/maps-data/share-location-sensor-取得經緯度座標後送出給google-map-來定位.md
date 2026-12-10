@@ -8,25 +8,25 @@ title: "Location Sensor 取得經緯度座標後，送出給Google Map 來定位
 
 使用元件：
 
-Label（標籤）、HorizontalArrangement（水平排列）、Button（按鈕）、Notifier（通知元件）、ActivityStarter(啟動活動)、LocationSensor(位置感應器)。
+`Label`（標籤）、`HorizontalArrangement`（水平排列）、`Button`（按鈕）、`Notifier`（通知元件）、`ActivityStarter`(啟動活動)、`LocationSensor`(位置感應器)。
 
 畫面配置：
 
 1. 進入MIT App Inventor官方網站 --&gt; App Inventor2 --&gt; Start new project（新建一個專案）--&gt; Project name為「WhereAmI」或自行命名。
 
-2. User Interface 元件區新增一個Button（按鈕），將元件名稱改為「Button_location」，在右側的Properties屬性欄中將Text欄位改為「按我定位」，FontSize欄位改為「30」，其餘不變，在依序新增以上所需的Button（按鈕）。
+2. User Interface 元件區新增一個`Button`（按鈕），將元件名稱改為「`Button_location`」，在右側的Properties屬性欄中將Text欄位改為「按我定位」，FontSize欄位改為「30」，其餘不變，在依序新增以上所需的`Button`（按鈕）。
 
-3. Layout元件區新增一個HorizontalArrangement（水平排列），將元件名稱為「Button_location」與「Button_Gmap」拖到HorizontalArrangement1元件內。
+3. Layout元件區新增一個`HorizontalArrangement`（水平排列），將元件名稱為「`Button_location`」與「`Button_Gmap`」拖到`HorizontalArrangement1`元件內。
 
-4. User Interface 元件區新增一個Label（標籤），將元件名稱改為「Label_info」，在右側的Properties屬性欄中將FontSize欄位改為「20」，其餘不變，在依序新增以上所需的Label（標籤）。
+4. User Interface 元件區新增一個`Label`（標籤），將元件名稱改為「`Label_info`」，在右側的Properties屬性欄中將FontSize欄位改為「20」，其餘不變，在依序新增以上所需的`Label`（標籤）。
 
 ![](/images/44972e84a3c1f083.png)
 
-5. User Interface 元件區新增一個Notifier（通知元件），Connectivity 元件區新增一個 ActivityStarter(啟動活動)，Sensors元件區新增一個LocationSensor(位置感應器)。
+5. User Interface 元件區新增一個`Notifier`（通知元件），Connectivity 元件區新增一個 `ActivityStarter`(啟動活動)，Sensors元件區新增一個`LocationSensor`(位置感應器)。
 
 程式碼說明：
 
-1. 點選"Blocks"開啟Blocks Editor視窗。
+1. 點選`Blocks`開啟Blocks Editor視窗。
 
 2. 進入Blocks Editor之後，依序新增以下指令，並組合如下圖
 
@@ -70,9 +70,9 @@ L. Screen --&gt; LocationSensor1 --&gt; when LocationSensor1.LocationChanged事�
 
 手機模擬畫面展示：
 
-1. 點選Blocks Editor右上方的 "New Emulator"來啟動模擬器。（如您使用實體Android裝置，本段可跳過）。
+1. 點選Blocks Editor右上方的 `New Emulator`來啟動模擬器。（如您使用實體Android裝置，本段可跳過）。
 
-2. 點選Blocks Editor右上方的 "Connect to Device..." ，接著點選"Emulator 5554" 或您的裝置將程式安裝到指定裝置. 安裝時電話圖樣會變成黃色並閃動。
+2. 點選Blocks Editor右上方的 `Connect to Device...` ，接著點選`Emulator 5554` 或您的裝置將程式安裝到指定裝置. 安裝時電話圖樣會變成黃色並閃動。
 
 ![](/images/fae8fe6f386e4d23.jpg)
 

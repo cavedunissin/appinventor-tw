@@ -42,7 +42,7 @@ title: "成績輸出查詢系統"
 
 ![](/images/731a45a3a0304b41.png)
 
-輸入更改成績，用按鈕分開國文與數學成績輸入，並限定輸入範圍與使用Notifier提醒
+輸入更改成績，用按鈕分開國文與數學成績輸入，並限定輸入範圍與使用`Notifier`提醒
 
 ![](/images/7c93c5fcdebe5f8e.png)
 
@@ -50,7 +50,7 @@ title: "成績輸出查詢系統"
 
 ![](/images/e1fe94cb100b8637.png)
 
-使用foreach抓取不及格名單，並用ActivityStarter設定寄email
+使用foreach抓取不及格名單，並用`ActivityStarter`設定寄email
 
 ![](/images/5ac934129bdef3d9.png)
 

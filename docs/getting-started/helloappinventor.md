@@ -8,29 +8,29 @@ title: "HelloAppInventor"
 
 難度: 0.5 (滿分10)
 
-使用元件: Button(按鈕), Label(標籤).
+使用元件: `Button`(按鈕), `Label`(標籤).
 
 1. 進入App Inventor官方網站 --&gt;  My Projects頁面, 建立一個名為HelloAppInventor的專案.
 
-2. 由左側的Basic 元件區新增一個按鈕Button, 背景顏色設為綠色, 字體大小設為30, 文字設為"請按我", 寬度設為"Fill Parent". 其餘不變.
+2. 由左側的Basic 元件區新增一個按鈕`Button`, 背景顏色設為綠色, 字體大小設為30, 文字設為"請按我", 寬度設為`Fill Parent`. 其餘不變.
 
 ![](/images/9fa8a69c983131c9.jpg)
 
 (點選可檢視大圖)
 
-3. 由左側的Basic 元件區新增一個標籤Label, 字體大小設為30, 文字設為"" (無內容, 因為要另外指定內容), 寬度設為"Fill Parent". 其餘不變.
+3. 由左側的Basic 元件區新增一個標籤Label, 字體大小設為30, 文字設為"" (無內容, 因為要另外指定內容), 寬度設為`Fill Parent`. 其餘不變.
 
 ![](/images/f599b856cb67c24a.jpg)
 
 (點選可檢視大圖)
 
-4. 將Screen1的Title設為"Hello App Inventor", 代表本程式名稱. 到本步驟頁面設計完成.
+4. 將`Screen1`的Title設為`Hello App Inventor`, 代表本程式名稱. 到本步驟頁面設計完成.
 
 ![](/images/55a061c14cc2b6c1.jpg)
 
 (點選可檢視大圖)
 
-5. 點選"Open the Blocks Editor"進入Blocks Editor, 會先下載一個AppInventorForAndroidCodeblocks.jnlp檔, 點選後即可開啟Java並進入Blocks Editor.
+5. 點選`Open the Blocks Editor`進入Blocks Editor, 會先下載一個`AppInventorForAndroidCodeblocks.jnlp`檔, 點選後即可開啟Java並進入Blocks Editor.
 
 6. 進入Blocks Editor之後, 依序新增以下三個指令, 並組合如下圖.
 
@@ -40,15 +40,15 @@ title: "HelloAppInventor"
 
     iii. Built-in --&gt; Text --&gt; text參數, 將其內容"text" 改為 "Hello! App Inventor"
 
-    本段指令代表: 按下Button1時, 將Label1的文字內容改為 "Hello! App Inventor".
+    本段指令代表: 按下`Button1`時, 將`Label1`的文字內容改為 "Hello! App Inventor".
 
 ![](/images/5a6edbe6b0ef23fe.jpg)
 
 (點選可檢視大圖)
 
-7. 點選Blocks Editor右上方的 "New Emulator"來啟動模擬器. (如您使用實體Android裝置, 本段可跳過).
+7. 點選Blocks Editor右上方的 `New Emulator`來啟動模擬器. (如您使用實體Android裝置, 本段可跳過).
 
-8. 點選Blocks Editor右上方的 "Connect to Device..." , 接著點選"Emulator 5554" 或您的裝置將程式安裝到指定裝置. 安裝時電話圖樣會變成黃色並閃動.
+8. 點選Blocks Editor右上方的 `Connect to Device...` , 接著點選`Emulator 5554` 或您的裝置將程式安裝到指定裝置. 安裝時電話圖樣會變成黃色並閃動.
 
 ![](/images/9cec1c691616b9ae.jpg)
 

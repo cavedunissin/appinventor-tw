@@ -4,7 +4,7 @@ title: "App Inventor 2 指令中文化 近場通訊 NearField元件"
 
 # App Inventor 2 指令中文化 近場通訊 NearField元件
 
-NearField 近場通訊
+`NearField` 近場通訊
 
 近場通訊為一非可視元件，提供近場通訊(Near Field Communication)功能。目前為止，本元件只提供文字標籤的讀寫功能，且您的裝置必須支援NFC才行。
 
@@ -32,7 +32,7 @@ WriteType ­ 
 
 TagRead
 
-代表是否偵測到新的標籤。目前為止只支援一般的文字標籤，如同在 manifest 中所註明。請參閱 Compiler.java 檔案。
+代表是否偵測到新的標籤。目前為止只支援一般的文字標籤，如同在 manifest 中所註明。請參閱 `Compiler.java` 檔案。
 
 TagWritten
 

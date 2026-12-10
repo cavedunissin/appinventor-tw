@@ -12,15 +12,15 @@ title: "利用Google Chart API畫圖表"
 
 更改google chart 字串以取得不同的圖表
 
-長條圖:cht=bvg
+長條圖:`cht=bvg`
 
-圓餅圖:cht=p
+圓餅圖:`cht=p`
 
-折線圖:cht=lc
+折線圖:`cht=lc`
 
-3D圓餅圖:cht=p3
+3D圓餅圖:`cht=p3`
 
-雷達圖:cht=r
+雷達圖:`cht=r`
 
 ![](/images/61440a9d8c08bdef.png)
 
@@ -28,7 +28,7 @@ title: "利用Google Chart API畫圖表"
 
 ![](/images/dc3c526bd7894cc7.png)
 
-2. 以Clock.Timer抓取手機Orientation值，再產生圖表。
+2. 以`Clock.Timer`抓取手機`Orientation`值，再產生圖表。
 
 ![](/images/2489d0712f9c07b8.png)
 

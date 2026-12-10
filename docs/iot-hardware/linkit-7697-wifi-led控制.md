@@ -22,12 +22,10 @@ title: "Linkit 7697 - WiFi LED控制"
 
 #### Designer
 
-- 
-
-  1. 新增一個HorizontalArrangement，其中放入一個按鈕與Label，按鈕是用於設定IP，label則是用於顯示各種訊息。
-  1. 新增一個Textbox，Text設為空，Hint則設為"check 7697 ip in serial monitor"，用於輸入7697的實際IP
-  1. 新增一個TableArrangement，寬度設為Fill parent，高度為200像素。Row=2。Column=3。接著放入五個按鈕，寬度各為33%，高度則為100像素。這些分別用於讓RGB LED亮紅色(R)、綠色(G)、藍色(B)、白色(W)與熄滅。
-  1. 新增一個
+1. 新增一個`HorizontalArrangement`，其中放入一個按鈕與`Label`，按鈕是用於設定IP，label則是用於顯示各種訊息。
+1. 新增一個Textbox，`Text`設為空，Hint則設為`check 7697 ip in serial monitor`，用於輸入7697的實際IP
+1. 新增一個`TableArrangement`，寬度設為Fill parent，高度為200像素。`Row=2`。`Column=3`。接著放入五個按鈕，寬度各為33%，高度則為100像素。這些分別用於讓RGB LED亮紅色(`R`)、綠色(G)、藍色(B)、白色(W)與熄滅。
+1. 新增一個
 
 完成後如下圖：
 
@@ -41,15 +39,15 @@ title: "Linkit 7697 - WiFi LED控制"
 
 STEP1  IP變數與設定IP按鈕
 
-在此宣告一個變數，內容為”http://192.168.1.73”，這是LinkIt 7697於您所指定網路中所取得的IP。後續會把這個變數值用於Web元件的Url屬性。如果您只有一片LinkIt 7697或已經確定其IP的話，可以在此把它寫死不用修改。
+在此宣告一個變數，內容為”http://192.168.1.73”，這是LinkIt 7697於您所指定網路中所取得的IP。後續會把這個變數值用於`Web`元件的Url屬性。如果您只有一片LinkIt 7697或已經確定其IP的話，可以在此把它寫死不用修改。
 
-不過為了方便起見，我們可以透過Textbox來設定新的IP，這在您現場有多片LinkIt 7697要控制時很方便。按下Button_setIP按鈕，會先檢查Textbox是為空，如果已輸入內容就將設定結果顯示於Label，否則將顯示錯誤訊息於Label。
+不過為了方便起見，我們可以透過Textbox來設定新的IP，這在您現場有多片LinkIt 7697要控制時很方便。按下`Button_setIP`按鈕，會先檢查Textbox是為空，如果已輸入內容就將設定結果顯示於`Label`，否則將顯示錯誤訊息於`Label`。
 
-STEP2   副程式用於設定URL與顯示訊息
+STEP2   副程式用於設定`URL`與顯示訊息
 
-在此宣告一個副程式來管理每次按下按鈕時所發送的字元與顯示訊息。請新增一個procedure，並點選藍色方塊來新增參數，點選副程式與參數名稱即可修改名稱。在此副程式名稱改為sendData，參數名稱為message / command。
+在此宣告一個副程式來管理每次按下按鈕時所發送的字元與顯示訊息。請新增一個procedure，並點選藍色方塊來新增參數，點選副程式與參數名稱即可修改名稱。在此副程式名稱改為`sendData`，參數名稱為message / command。
 
-在sendData副程式中，我們會把送進來的參數分別用於7697的網址(組合結果：http://192.168.1.73/R，不同字元對應不同動作)與要顯示的訊息。最後再呼叫Web.Get來呼叫LinkIt 7697所產生的網址即可。
+在`sendData`副程式中，我們會把送進來的參數分別用於7697的網址(組合結果：http://192.168.1.73/R，不同字元對應不同動作)與要顯示的訊息。最後再呼叫`Web.Get`來呼叫LinkIt 7697所產生的網址即可。
 
 ![](/images/b8fc69c0b301eebe.png)
 
@@ -57,13 +55,11 @@ STEP3   各顏色燈光按鈕
 
 這樣做程式是否變的很清爽呢？每個按鈕的差別只在於參數不同而已，當然如果我們要發送/W出去的話，LinkIt 7697也要有對應的程式才行。簡列如下：
 
-- 
-
-  - Button_R(紅燈)：Red 與 /R
-  - Button_G(綠燈)：Green 與 /G
-  - Button_B(藍燈)：Blue 與 /B
-  - Button_W(白燈)：white 與 /R
-  - Button_off(紅燈)：Red 與 /o   (小寫的o~)
+- `Button_R`(紅燈)：Red 與 /`R`
+- `Button_G`(綠燈)：Green 與 /G
+- `Button_B`(藍燈)：Blue 與 /B
+- `Button_W`(白燈)：white 與 /`R`
+- `Button_off`(紅燈)：Red 與 /o   (小寫的o~)
 
 ![](/images/6f766957271904d4.png)
 
@@ -71,11 +67,9 @@ STEP3   各顏色燈光按鈕
 
 本範例修改自LinkIt 7697的SimpleWebServerWifi範例(就是多加幾個字元而已)，重點段落
 
-- 
+1. 連上指定網路
 
-  1. 連上指定網路
-
-while (status != WL_CONNECTED) {
+while (status != `WL_CONNECTED`) {
 
    Serial.print("Attempting to connect to Network named: ");
 
@@ -91,9 +85,7 @@ while (status != WL_CONNECTED) {
 
  printWifiStatus();                        // you're connected now, so print out the status
 
-- 
-
-  1. 於7697簡易網頁中網頁顯示訊息，您可在7697所產生的網頁上編寫簡易的html。在此使用超連結可以直接點選。當然目標是透過App Inventor來發送囉。
+1. 於7697簡易網頁中網頁顯示訊息，您可在7697所產生的網頁上編寫簡易的html。在此使用超連結可以直接點選。當然目標是透過App Inventor來發送囉。
 
 client.print("Click &lt;a href=\"/R\"&gt;here&lt;/a&gt; to light red&lt;br&gt;");
 
@@ -105,15 +97,13 @@ client.print("Click &lt;a href=\"/W\"&gt;here&lt;/a&gt; to light white&lt;br&gt;
 
 client.print("Click &lt;a href=\"/o\"&gt;here&lt;/a&gt; to light off&lt;br&gt;");
 
-- 
+1. 檢查網址並呼叫自定義函式來控制LED。如果我們檢查到某次client request(手機或透過網頁點選)的結尾等於我們所指定的字元，就呼叫led()函式，並透過參數來決定哪一個顏色亮起。1,0,0就是紅色，0,0,1是藍色等。
 
-  1. 檢查網址並呼叫自定義函式來控制LED。如果我們檢查到某次client request(手機或透過網頁點選)的結尾等於我們所指定的字元，就呼叫led()函式，並透過參數來決定哪一個顏色亮起。1,0,0就是紅色，0,0,1是藍色等。
-
-          在此我們並沒有調整每一種顏色的亮度，所以只有亮暗兩種狀態，您可以思考一下如何透過這樣的架構把參數送進來給analogWrite()函式來調整RGB LED的亮度，例如(128, 130, 255)，這樣顏色的變化會更繽紛喔！
+          在此我們並沒有調整每一種顏色的亮度，所以只有亮暗兩種狀態，您可以思考一下如何透過這樣的架構把參數送進來給`analogWrite`()函式來調整RGB LED的亮度，例如(128, 130, 255)，這樣顏色的變化會更繽紛喔！
 
 // Check client request
 
-       if (currentLine.startsWith("GET /R")) {  // GET /R to light red
+       if (`currentLine.startsWith`("GET /R")) {  // GET /R to light red
 
          led(1,0,0);     
 
@@ -139,7 +129,7 @@ void led(int R, int G, int B) {
 
 008
 
-  確認好IP之後，先開啟瀏覽器，您所使用的裝置需與7697位於同一個網段之下才行喔，如以下的192.168.1.73。
+  確認好IP之後，先開啟瀏覽器，您所使用的裝置需與7697位於同一個網段之下才行喔，如以下的`192.168.1.73`。
 
 ![](/images/fb0508eec1d9b919.png)
 

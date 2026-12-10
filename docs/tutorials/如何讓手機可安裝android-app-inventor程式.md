@@ -16,7 +16,7 @@ Android手機預設是只能安裝從Android Market上下載的程式, 所以當
 
 ![](/images/62a79511f15f9b1c.png)
 
-3. 最後是將手機以USB與電腦連接, 並設定為"HTC Sync", 請勿設定為其他選項, 否則無法安裝程式.
+3. 最後是將手機以USB與電腦連接, 並設定為`HTC Sync`, 請勿設定為其他選項, 否則無法安裝程式.
 
 ![](/images/d4a397c2a858fe7a.png)
 

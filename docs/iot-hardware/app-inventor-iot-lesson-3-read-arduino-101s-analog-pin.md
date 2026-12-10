@@ -10,7 +10,7 @@ MIT App Inventor will use Arduino 101 as the core dev board of its IoT solutions
 
 <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/uuapPq8GZYQ" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
-[Arduino 101](https://www.arduino.cc/en/Main/ArduinoBoard101) is the latest dev board under cooperation between Arduino.cc and Intel, which is named as Genuino 101 out side USA.
+[Arduino 101](https://www.arduino.cc/en/Main/ArduinoBoard101) is the latest dev board under cooperation between `Arduino.cc` and Intel, which is named as Genuino 101 out side USA.
 
 More topics: 
 
@@ -33,15 +33,15 @@ This example will continuously reading Arduino'101 analog A0 pin, and update Lab
 
 Designer
 
-This example had used 3 Clock components, and their TimerInterval are found after several tests, you may need to adjust them according to the real situation. Since different protocol, you can not use old BluetoothClient component to talk with Arduino 101.
+This example had used 3 `Clock` components, and their TimerInterval are found after several tests, you may need to adjust them according to the real situation. Since different protocol, you can not use old `BluetoothClient` component to talk with Arduino 101.
 
 How to play:
 
-For simplicity, this project connect to your Arduino 101 directly, which means the Bluetooth address is assigned in the code. If your app has to connect from several devices, I think pairing with these devices first and pick them by ListPicker component in App Inventor is a better solution.
+For simplicity, this project connect to your Arduino 101 directly, which means the Bluetooth address is assigned in the code. If your app has to connect from several devices, I think pairing with these devices first and pick them by `ListPicker` component in App Inventor is a better solution.
 
 How to pair your Arduino 101 and Andorid phone: First you must pair the Bluetooth module with your Android phone. After you connect all the hardware, you can see that the Bluetooth module's red LED is flashing, means ready for connecting. Then please open your Android phone's Bluetooth setting page (which should under Settings... , differs on each phone), click the name of your module (something like HC-05). Please enter 1234 (or 0000) when there is a prompt asking the paring key. Done~
 
-There is only BTList which is enabled when you first open the app. Please click BTList, it will show all paired Bluetooth devices on your phone. Please click the name of your module, it should take 1~2 seconds to connect and back the main screen. You can see that the [LED Turn On] button is now clickable and the module's LED is keep lighted up. Just click the button, the LED on Arduino will light up and the button's text will become "LED Turn Off". Click again will turn off the LED and switch back the button text. 
+There is only BTList which is enabled when you first open the app. Please click BTList, it will show all paired Bluetooth devices on your phone. Please click the name of your module, it should take 1~2 seconds to connect and back the main screen. You can see that the [LED Turn On] button is now clickable and the module's LED is keep lighted up. Just click the button, the LED on Arduino will light up and the button's text will become `LED Turn Off`. Click again will turn off the LED and switch back the button text. 
 
 Please click the [Disconnect] button when you don't want to play anymore, this will disconnect the connection of your phone and bluetooth module and the module's LED will flashing again.
 
@@ -49,37 +49,37 @@ Please click the [Disconnect] button when you don't want to play anymore, this w
 
 1. Initialize and connect
 
-While initializing(Screen1.Initializing event), BluetoothLE1 component will scan for avalible devices, which means your Arduino 101 should be ready by then. 
+While initializing(`Screen1.Initializing` event), `BluetoothLE1` component will scan for avalible devices, which means your Arduino 101 should be ready by then. 
 
-When you click the ConnectButton (Button_Connect.Click event),  BluetoothLE1 component will try to connect the specified device, we put our Arduino 101's bluetooth address here (98:4F…), please modify this string according to your Arduino 101's.
+When you click the ConnectButton (`Button_Connect.Click` event),  `BluetoothLE1` component will try to connect the specified device, we put our Arduino 101's bluetooth address here (98:4F…), please modify this string according to your Arduino 101's.
 
 2. Connection confirmed
 
-BluetoothLE1.connected event will be called after the connection is established, we show a message on Screen's titlebar. It's quite useful for display some shor messages.
+`BluetoothLE1.connected` event will be called after the connection is established, we show a message on Screen's titlebar. It's quite useful for display some shor messages.
 
-3. Clock1 (called every 1 second): read data sent back by Arduino 101
+3. `Clock1` (called every 1 second): read data sent back by Arduino 101
 
-Clock1 component can tell whether it had already connected with an Arduino 101 by disconnect variable value. If it is true, the App Inventor will further check if there was a connection, if connected then cut off connection(BluetoothLE.DisconnectWithAddress), otherwise then start scanning BLE devices (BluetoothLE.StartScanning).
+`Clock1` component can tell whether it had already connected with an Arduino 101 by disconnect variable value. If it is true, the App Inventor will further check if there was a connection, if connected then cut off connection(`BluetoothLE.DisconnectWithAddress`), otherwise then start scanning BLE devices (`BluetoothLE.StartScanning`).
 
-On the other hand, if disconnect variable value is false, then App Inventor will start to combine two variables (data1 and data2) to get real analog pin status. But first you need to enable the Timer event of Clock2 and Clock3.
+On the other hand, if disconnect variable value is false, then App Inventor will start to combine two variables (data1 and data2) to get real analog pin status. But first you need to enable the Timer event of `Clock2` and `Clock3`.
 
 The reason why combining two variables is because the range of Arduino's analog pin is 0~1023, so it need two integer variables(data2 and data1) to represent. Finally to show this combined value on Label and Slider, done~
 
-4. Clock2 (called every 0.9 second): 
+4. `Clock2` (called every 0.9 second): 
 
-Clock2 will disable the Timer event of itsefl and Clock3's every 0.9 second, then re-activate the timer event according to the value of disconnect .
+`Clock2` will disable the Timer event of itsefl and `Clock3`'s every 0.9 second, then re-activate the timer event according to the value of disconnect .
 
-5. Clock3 (called every 0.005 second): control offset value and combine 2 data into real reading
+5. `Clock3` (called every 0.005 second): control offset value and combine 2 data into real reading
 
-Clock3 will control how to read a integer from Arduino 101(BluetoothLE.ReadIntValue) according to status variable(0 or 1). Then assign the result of BluetoothLE.IntGattValue to data variable, if the value of data is within 128~256, then minus 128 from it before assigning to data2.
+`Clock3` will control how to read a integer from Arduino 101(`BluetoothLE.ReadIntValue`) according to status variable(0 or 1). Then assign the result of `BluetoothLE.IntGattValue` to data variable, if the value of data is within 128~256, then minus 128 from it before assigning to data2.
 
-However, if data is less than 128, them assign data to data1, we will combine it in Clock1.Timer event.
+However, if data is less than 128, them assign data to data1, we will combine it in `Clock1.Timer` event.
 
-service_uuid and characteristic_uuid are also specified in the sketch as “19B10011-E8F2-537E-4F6C-D104768A1214″,  which must be the same with the string you use in App Inventor.
+`service_uuid` and `characteristic_uuid` are also specified in the sketch as “19B10011-E8F2-537E-4F6C-D104768A1214″,  which must be the same with the string you use in App Inventor.
 
 6. Disconnect
 
-When click Button_Disconnect, we will set disconnect varaible to true, which will trigger BluetoothLE.DisconnectWithAddress)in Clock1.Timer event (STEP3). 
+When click `Button_Disconnect`, we will set disconnect varaible to true, which will trigger `BluetoothLE.DisconnectWithAddress`)in `Clock1.Timer` event (STEP3). 
 
 ![](/images/f2acc99760e425df.png)
 
@@ -87,7 +87,7 @@ When click Button_Disconnect, we will set disconnect varaible to true, which wil
 
 Copy the code and paste it onto Arduino 101. Please notice that Arduino 101 has onboard BLE hardware, therefore you don't need to connect other Bluetooth modules such as HC05.
 
-service_uuid and characteristic_uuid are also specified in the sketch as “19B10011-E8F2-537E-4F6C-D104768A1214″,  which must be the same with the string you use in App Inventor.
+`service_uuid` and `characteristic_uuid` are also specified in the sketch as “19B10011-E8F2-537E-4F6C-D104768A1214″,  which must be the same with the string you use in App Inventor.
 
 #include &lt;CurieBLE.h&gt; BLEPeripheral blePeripheral; // BLE Peripheral Device (the board you're programming) BLEService ARead("19B10010-E8F2-537E-4F6C-D104768A1214"); // BLE AnalogRead Service// BLE LED Switch Characteristic - custom 128-bit UUID, read and writable by central BLEUnsignedIntCharacteristic AnalogData( "19B10011-E8F2-537E-4F6C-D104768A1214", BLERead | BLENotify); BLEUnsignedIntCharacteristic AnalogData2("19B10012-E8F2-537E-4F6C-D104768A1214", BLERead | BLENotify);int old_data ;void setup() { Serial.begin(9600); // set advertised local name and service UUID: blePeripheral.setLocalName("ARead"); blePeripheral.setAdvertisedServiceUuid(ARead.uuid());// add service and characteristic: blePeripheral.addAttribute(ARead); blePeripheral.addAttribute(AnalogData); blePeripheral.addAttribute(AnalogData2);// begin advertising BLE Light service: blePeripheral.begin(); Serial.println("BLE AnalogRead service.");}void loop() {// listen for BLE peripherals to connect: BLECentral central = blePeripheral.central();// if a central is connected to peripheral:if (central) { Serial.print("Connected to central: ");// print the central's MAC address: Serial.println(central.address());// while the central is still connected to peripheral:while (central.connected()) {int new_data = analogRead(A0);if (old_data != new_data){int data1 = new_data % 128;int data2 = new_data / 128 + 128; //divide new_data into 2 value (1 byte is 8 bits)int send_data = data2 * 256 + data1; AnalogData.setValue(send_data); Serial.println(new_data); old_data = new_data;delay(50);&#125;&#125;// when the central disconnects, print it out: Serial.print(F("Disconnected from central: ")); Serial.println(central.address());&#125;&#125;
 

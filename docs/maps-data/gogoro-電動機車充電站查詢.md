@@ -6,14 +6,14 @@ title: "Gogoro 電動機車充電站查詢"
 
 Gogoro 電動機車最近在路上的能見度愈來愈高了，想不想寫一個app來查詢各充電站的資料呢？
 
-Gogoro 將所有充電站的站點資料以 json 格式提供在網路上([https://wapi.gogoro.com/tw/api/vm/list](https://wapi.gogoro.com/tw/api/vm/list))，這樣就能透過 Web元件的 jsonTextDecode 指令來拆成 list。後續就很好做啦
+Gogoro 將所有充電站的站點資料以 json 格式提供在網路上([https://wapi.gogoro.com/tw/api/vm/list](https://wapi.gogoro.com/tw/api/vm/list))，這樣就能透過 `Web`元件的 `jsonTextDecode` 指令來拆成 list。後續就很好做啦
 
 一個充電站結構長這樣：
 
 - Id: 站點ID
 - LocName：站點名稱
-- Latitude：站點緯度
-- Longitude：站點經度
+- `Latitude`：站點緯度
+- `Longitude`：站點經度
 - ZipCode：郵遞區號
 - Address：地址
 - District：行政區

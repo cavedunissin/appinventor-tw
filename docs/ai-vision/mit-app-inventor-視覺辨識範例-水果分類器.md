@@ -16,7 +16,7 @@ title: "MIT App Inventor 視覺辨識範例 - 水果分類器"
 
 #### Designer頁面設定
 
-請由MIT App Inventor 網站下載[ personalImageClassifier擴充檔](https://drive.google.com/file/d/1hA2lJtYWp28qTdds8Owzye3FER4KlLiC/view)，或[由此下載 .aia原始檔](https://www.appinventor.tw/ai_pic_2)。再匯入您的 App Inventor 專案即可。請注意，PIC元件無法像 Sound元件一樣，無法透過程式指令在執行過程中修改所使用的 model （Sound元件可以隨時修改其 Source 來源檔案）
+請由MIT App Inventor 網站下載[ personalImageClassifier擴充檔](https://drive.google.com/file/d/1hA2lJtYWp28qTdds8Owzye3FER4KlLiC/view)，或[由此下載 .aia原始檔](https://www.appinventor.tw/ai_pic_2)。再匯入您的 App Inventor 專案即可。請注意，PIC元件無法像 `Sound`元件一樣，無法透過程式指令在執行過程中修改所使用的 model （`Sound`元件可以隨時修改其 Source 來源檔案）
 
 STEP3  切換前後鏡頭與辨識影像資料
 
@@ -30,17 +30,15 @@ STEP4  取得辨識結果與信心指數
 
 本專案元件說明如下，您之後可以根據個人需要來修改介面配置：
 
-- 
-
-  - personalImageClassifier 元件(本文後簡稱PIC元件)，別忘了匯入喔
-  - 一個 WebViewer 用來即時預覽相機的畫面
-  - 切換前後鏡頭的按鈕 (ButtonSwitch)
-  - 拍照的按鈕(ButtonTake)
-  - 顯示結果用的標籤 (Label_Result)
+- `personalImageClassifier` 元件(本文後簡稱PIC元件)，別忘了匯入喔
+- 一個 `WebViewer` 用來即時預覽相機的畫面
+- 切換前後鏡頭的按鈕 (ButtonSwitch)
+- 拍照的按鈕(ButtonTake)
+- 顯示結果用的標籤 (`Label_Result`)
 
 ### 執行畫面
 
-開啟程式會直接開啟相機鏡頭並顯示於app中的 WebViewer元件，隨後會看到 ModelLabel (模型可分辨的影像類別），對準要辨識的物體按下 [Take Picture]按鈕就可以辨識了，看看訓練的結果如何吧~
+開啟程式會直接開啟相機鏡頭並顯示於app中的 `WebViewer`元件，隨後會看到 ModelLabel (模型可分辨的影像類別），對準要辨識的物體按下 [Take `Picture`]按鈕就可以辨識了，看看訓練的結果如何吧~
 
 如果想要自拍辨識自己的表情的話，也可以切換前後鏡頭喔
 
@@ -52,7 +50,7 @@ STEP4  取得辨識結果與信心指數
 
 STEP1   PIC元件相關設定
 
-當PIC元件準備完成之後，把在PIC網站上訓練好的模型的 ModelLabel 顯示在Label 上。可以先檢查有沒有匯入錯的辨識模型檔。
+當PIC元件準備完成之後，把在PIC網站上訓練好的模型的 ModelLabel 顯示在`Label` 上。可以先檢查有沒有匯入錯的辨識模型檔。
 
 成功辨識為橘子，信心：72.119
 
@@ -64,7 +62,7 @@ STEP1   PIC元件相關設定
 
 STEP2 
 
-如果PIC元件發生錯誤的話，把 errorCode 顯示出來
+如果PIC元件發生錯誤的話，把 `errorCode` 顯示出來
 
 <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/YaDrg3Tke5o" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 

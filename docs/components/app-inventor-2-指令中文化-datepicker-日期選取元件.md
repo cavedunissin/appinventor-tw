@@ -32,7 +32,7 @@ Visible
 
 Day
 
-使用 DatePicker 所選取的最後一次 Day 日期數。
+使用 `DatePicker` 所選取的最後一次 Day 日期數。
 
 ![](/images/0beeb9950ae42253.png)
 
@@ -52,7 +52,7 @@ Enabled
 
 Year
 
-使用 DatePicker 所選取的最後一次Year 值。
+使用 `DatePicker` 所選取的最後一次`Year` 值。
 
 FontBold
 
@@ -76,7 +76,7 @@ FontItalic
 
 ![](/images/ef740ecfa485b804.png)
 
-GotFocus()
+`GotFocus`()
 
 當指頭移到 DataPicker 之上，代表現在可以點選本元件時呼叫本事件。
 
@@ -88,11 +88,11 @@ FontSize
 
 ![](/images/830f9592513fcd00.png)
 
-LostFocus()
+`LostFocus`()
 
 當指頭移出 DataPicker，代表不能點選本元件時呼叫本事件。
 
-FontTypeface(只能在Designer頁面設定)
+`FontTypeface`(只能在Designer頁面設定)
 
 設定文字字形。
 
@@ -104,9 +104,9 @@ Height
 
 ![](/images/6a9451a0aa2b2d68.png)
 
-TouchDown()
+`TouchDown`()
 
-When DataPicker.TouchDown : 當使用者點擊DataPicker時，手指放置在DataPicker上，並讓手指留在那裏，回傳（x,y）座標代表使用者所點擊的位置。
+When `DataPicker.TouchDown` : 當使用者點擊DataPicker時，手指放置在DataPicker上，並讓手指留在那裏，回傳（x,y）座標代表使用者所點擊的位置。
 
 Image
 
@@ -116,13 +116,13 @@ Image
 
 ![](/images/2e95624501f8c0d7.png)
 
-TouchUp()
+`TouchUp`()
 
-When DataPicker.Up : 當使用者點擊DataPicker，手指離開DataPicker時回傳（x,y）座標代表使用者手指離開的位置。
+When `DataPicker.Up` : 當使用者點擊DataPicker，手指離開DataPicker時回傳（x,y）座標代表使用者手指離開的位置。
 
 Month
 
-使用 DatePicker 所選取的最後一次 Month 月數。請注意 1 代表一月，2代表二月，...12 代表十二月。
+使用 `DatePicker` 所選取的最後一次 `Month` 月數。請注意 1 代表一月，2代表二月，...12 代表十二月。
 
 ![](/images/1eda318bbc39e21f.png)
 
@@ -132,11 +132,11 @@ Month
 
 LaunchPicker()
 
-啟動 DatePicker 快顯視窗。
+啟動 `DatePicker` 快顯視窗。
 
 MonthInText
 
-回傳使用 DatePicker 所選取的最後一次月份名稱，資料型態為文字。
+回傳使用 `DatePicker` 所選取的最後一次月份名稱，資料型態為文字。
 
 ![](/images/8cff7aff13907437.png)
 

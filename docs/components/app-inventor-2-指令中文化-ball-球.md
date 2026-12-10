@@ -2,7 +2,7 @@
 title: "App Inventor 2 指令中文化 Ball 球"
 ---
 
-# App Inventor 2 指令中文化 `Ball` 球
+# App Inventor 2 指令中文化 Ball 球
 
 `Ball` 元件為一球型的特殊動畫元件
 
@@ -12,7 +12,7 @@ title: "App Inventor 2 指令中文化 Ball 球"
 
 `Ball` 元件也可依照其屬性自行移動，例如要讓一個 `Ball` 元件每 500 毫秒往畫布上緣移動4 個像素，您可以設置 `Speed` 屬性設為 4，`Interval` 屬性為 500，`Heading` 屬性為 90（度）和 `Enabled` 屬性為真，您可以調整這些屬性來改變球的行為。
 
-`Ball` 元件和 Imagesprite 之間的不同就是 Imagesprite 可以透過上傳圖檔來改變其外觀，但Ball 元件只能調顏色（PaintColor）和大小（Radius）。
+`Ball` 元件和 Imagesprite 之間的不同就是 Imagesprite 可以透過上傳圖檔來改變其外觀，但`Ball` 元件只能調顏色（`PaintColor`）和大小（`Radius`）。
 
 屬性
 
@@ -24,17 +24,17 @@ Radius
 
 Set `Ball.Radius` : 設定球的半徑。
 
-Dragged(number startX, number startY, number prevX, number prevY, number currentX, number currentY) 
+`Dragged`(number `startX`, number `startY`, number `prevX`, number `prevY`, number `currentX`, number `currentY`) 
 
 when `Ball.Dragged` : 球被拖移時呼叫本事件，參數說明請參閱 `Canvas` 元件。
 
 ![](/images/360fd58f558c076a.png)
 
-Flung(number x, number y, number speed, number heading, number xvel, number yvel)
+`Flung`(number x, number y, number speed, number heading, number xvel, number yvel)
 
 When `Ball.Flung` : 當使用者手指滑過 `Ball` 時，回傳（x,y）座標代表使用者所起始的位置。
 
-`speed`代表手指在畫布上移動的速度，`heading`代表逆時針旋轉的角度，從 0 開始為水平，（xvel, yvel）這組值代表X與Y的速度分量。
+`speed`代表手指在畫布上移動的速度，`heading`代表逆時針旋轉的角度，從 0 開始為水平，（xvel, yvel）這組值代表`X`與`Y`的速度分量。
 
 ![](/images/044e46654c64aa70.png)
 
@@ -48,7 +48,7 @@ PaintColor
 
 Set `Ball.PaintColor` : 設定球的顏色。
 
-EdgeReached(number edge)
+`EdgeReached`(number edge)
 
 when `Ball.EdgeReached` : 當球與螢幕邊緣接觸時呼叫本事件，參數 edge 代表球接觸的位置，如下所示：
 
@@ -60,13 +60,13 @@ when `Ball.EdgeReached` : 當球與螢幕邊緣接觸時呼叫本事件，參數
 
 - `southeast = 4`，螢幕右下（東南）角
 
-- south = -1，螢幕下（南）緣
+- `south = -1`，螢幕下（南）緣
 
-- southwest = -2，螢幕左下（西南）角
+- `southwest = -2`，螢幕左下（西南）角
 
-- west = -3，螢幕左（西）緣
+- `west = -3`，螢幕左（西）緣
 
-- northwest = -4，螢幕左上（西北）角
+- `northwest = -4`，螢幕左上（西北）角
 
 請注意相反的方向是彼此互為相反數
 
@@ -76,7 +76,7 @@ Enabled
 
 本項需設定為真，球才可移動。
 
-`Ball.Eabled` : 取得 `Ball` 現在是否可使用(boolean)
+`Ball.Eabled` : 取得 Ball 現在是否可使用(boolean)
 
 Set `Ball.Eabled` : 設定 `Ball` 為可/不可使用
 
@@ -92,7 +92,7 @@ Interval
 
 Set `Ball.Interval` : 設定球的移動頻率。
 
-NoLongerCollidingWith(component other) 
+`NoLongerCollidingWith`(component other) 
 
 when `Ball.NoLongerCollidingWith` : 當兩個動畫元件不再碰撞時呼叫本事件。
 
@@ -124,9 +124,9 @@ Heading
 
 Set `Ball.Heading` : 設定球的移動方向。
 
-TouchDown(number x, number y)
+`TouchDown`(number x, number y)
 
-When `Ball.TouchDown` : 當使用者點擊 `Ball` 時，手指放置在 Ball上，並讓手指留在那裏，回傳（x,y）座標代表使用者所點擊的位置。
+When `Ball.TouchDown` : 當使用者點擊 `Ball` 時，手指放置在 `Ball`上，並讓手指留在那裏，回傳（x,y）座標代表使用者所點擊的位置。
 
 ![](/images/a94288790067d554.png)
 
@@ -134,15 +134,15 @@ When `Ball.TouchDown` : 當使用者點擊 `Ball` 時，手指放置在 Ball上�
 
 X
 
-球的 X 座標。
+球的 `X` 座標。
 
-`Ball.X` : 取得球現在的 X 座標。
+`Ball.X` : 取得球現在的 `X` 座標。
 
-Set `Ball.X`: 設定球的 X 座標。
+Set `Ball.X`: 設定球的 `X` 座標。
 
-TouchUp(number x, number y)
+`TouchUp`(number x, number y)
 
-When `Ball.Up` : 當使用者點擊 `Ball` ，手指離開 `Ball` 時回傳（x,y）座標代表使用者手指離開的位置。
+When `Ball.Up` : 當使用者點擊 `Ball` ，手指離開 Ball 時回傳（x,y）座標代表使用者手指離開的位置。
 
 ![](/images/8e2bb3c5a828ced3.png)
 
@@ -158,11 +158,11 @@ Bounce(number edge) 
 
 Y
 
-球的 Y 座標。
+球的 `Y` 座標。
 
-`Ball.Y` : 取得球現在的 Y 座標。
+`Ball.Y` : 取得球現在的 `Y` 座標。
 
-Set `Ball.Y`: 設定球的 Y 座標。
+Set `Ball.Y`: 設定球的 `Y` 座標。
 
 ![](/images/a7e76a680fcb481a.png)
 
@@ -174,11 +174,11 @@ CollidingWith(component other) 
 
 Z
 
-球的 Z 座標。
+球的 `Z` 座標。
 
-`Ball.Z` : 取得球現在的 Z 座標。
+`Ball.Z` : 取得球現在的 `Z` 座標。
 
-Set `Ball.Z`: 設定球的 Z 座標。
+Set `Ball.Z`: 設定球的 `Z` 座標。
 
 ![](/images/9817a3981e785471.png)
 
@@ -212,7 +212,7 @@ PointTowards(component target)
 
 事件
 
-CollidedWith(component other) 
+`CollidedWith`(component other) 
 
 when `Ball.CollidedWith` : 當兩個動畫元件（動畫或球）相撞時呼叫本事件，參數 other 代表在本次碰撞中的另一個元件。
 

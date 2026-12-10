@@ -25,7 +25,7 @@ title: "百度地圖 SDK - 靜態地圖 static map"
 
 程式說明：
 
-Designer 頁面：很簡單，只有 Button、WebViewer 與 LocationSensor 而已
+Designer 頁面：很簡單，只有 `Button`、`WebViewer` 與 `LocationSensor` 而已
 
 ![](/images/00dbc98e83a5272f.png)
 
@@ -33,13 +33,13 @@ Designer 頁面：很簡單，只有 Button、WebViewer 與 LocationSensor 而�
 
 Blocks：
 
-宣告一個副程式方便管理更新地圖的作業。會把當下的座標顯示在 Screen 的狀態列，也會呼叫 WebViewer 來更新畫面
+宣告一個副程式方便管理更新地圖的作業。會把當下的座標顯示在 `Screen` 的狀態列，也會呼叫 `WebViewer` 來更新畫面
 
 ![](/images/ef86ef296ab2a6ca.png)
 
 來看看北京水立方！
 
-觸發的事件有兩種：按鈕強制更新與 LocationSensor 自動更新(60秒) ，不建議太頻繁更新不燃手機會很耗電喔
+觸發的事件有兩種：按鈕強制更新與 `LocationSensor` 自動更新(60秒) ，不建議太頻繁更新不燃手機會很耗電喔
 
 ![](/images/a64e0a1804ed0b56.png)
 

@@ -4,7 +4,7 @@ title: "地圖、雲端與開放資料"
 
 # 地圖、雲端與開放資料
 
-Map/GPS、Google API、TinyDB/CloudDB 與台灣開放資料應用（共 48 篇）
+Map/GPS、Google API、`TinyDB`/`CloudDB` 與台灣開放資料應用（共 48 篇）
 
 - [ai2_storage_tinydb](/maps-data/ai2_storage_tinydb)
 - [App Inventor Classic 單機版(無網路)](/maps-data/app-inventor-classic-單機版無網路)

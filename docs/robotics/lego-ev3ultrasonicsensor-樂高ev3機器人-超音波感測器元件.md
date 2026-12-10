@@ -42,9 +42,9 @@ BelowRangeEventEnable
 
 ![](/images/933278d3448edc49.png)
 
-BluetoothClient
+`BluetoothClient`
 
-設定本元件所連結的BluetoothClient元件，也就是EV3主機
+設定本元件所連結的`BluetoothClient`元件，也就是EV3主機
 
 BelowRange
 
@@ -80,7 +80,7 @@ GetDistance
 
 Unit
 
-設定距離量測單位，以字串指定為"cm"或"inch"
+設定距離量測單位，以字串指定為`cm`或`inch`
 
 ![](/images/6e58e8211397fc35.png)
 

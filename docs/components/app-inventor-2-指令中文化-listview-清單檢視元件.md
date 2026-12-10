@@ -8,7 +8,7 @@ title: "App Inventor 2 指令中文化  Listview 清單檢視元件"
 
 清單檢視元件為可視元件，可在畫面上顯示一個由文字元素所組成的清單。該清單可用 ElementsFromString 欄位設定或在 Blocks 頁面中用 Elements 指令來設定其內容。
 
-注意：如果您的 Screen 設定為可捲動(scrollable) ，則本元件將無法正確運作。
+注意：如果您的 `Screen` 設定為可捲動(scrollable) ，則本元件將無法正確運作。
 
 屬性
 
@@ -20,13 +20,13 @@ SelectionIndex
 
 使用者所選擇項目的索引號碼，由1開始。如果未選擇任何項目，則本值為 0 。
 
-如果要將本項目設為小於1或是大於 ListView 項目數量的數值的話，SelectionIndex 會被設為0，且 Selection 會被設為一空白文字。
+如果要將本項目設為小於1或是大於 `ListView` 項目數量的數值的話，SelectionIndex 會被設為0，且 Selection 會被設為一空白文字。
 
 ![](/images/4ebf6b45e319470f.png)
 
 ShowFilterBar
 
-設定 ShowFilterBar 是否可視。True 則可視，False 則隱藏。
+設定 `ShowFilterBar` 是否可視。True 則可視，False 則隱藏。
 
 ![](/images/05ea3b1f1f00f94d.png)
 

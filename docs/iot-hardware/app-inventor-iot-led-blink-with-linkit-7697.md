@@ -16,7 +16,7 @@ Hardware 
 
 Arduino IDE Setup
 
-1. Frist get Arduino IDE 1.8.x version, download the .zip file, unzip and click arduino.exe to open the IDE. From File / Preference menu, enter the link below to Additional Boards Manager URLs field: http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json
+1. Frist get Arduino IDE 1.8.x version, download the `.zip` file, unzip and click `arduino.exe` to open the IDE. From File / Preference menu, enter the link below to Additional Boards Manager URLs field: http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json
 
 ![](/images/ee8b1fb791ecb6f1.png)
 
@@ -26,7 +26,7 @@ Arduino IDE Setup
 
 3. Download and install CP2102N driver(Windows / MAC/OSX) , then check the COM port in your Device manager. Check if you can see a “Silicon Labs CP210 USB to UART Bridge(COMXX)”, this is the COM port number of your LinkIt 7697.
 
-Finally go back to Arduino IDE, check if IDE had recognized your LinkIt 7697 successfully from Tools/Port menu. For MAC user, it should be something like “/dev/tty.usbserialXXX…”
+Finally go back to Arduino IDE, check if IDE had recognized your LinkIt 7697 successfully from Tools/Port menu. For MAC user, it should be something like “`/dev/tty.usbserialXXX`…”
 
 ![](/images/e51633fafd363702.png)
 
@@ -36,13 +36,13 @@ Get the BLE address of LinkIt 7697
 
 ![](/images/f67bd54b6d3414bb.png)
 
-2. Compile and upload to your LinkIt 7697 then open Arduino IDE’s Serial Monitor, should see similar image like below. The [XX:XX:XX:XX:XX:XX] 12-digit string is the Bluetooth address of your LinkIt 7697, we have to modify the addr variable value of your AI2 project. Later we will use the same .ino to receive command from App Inventor.
+2. Compile and upload to your LinkIt 7697 then open Arduino IDE’s Serial Monitor, should see similar image like below. The [XX:XX:XX:XX:XX:XX] 12-digit string is the Bluetooth address of your LinkIt 7697, we have to modify the addr variable value of your AI2 project. Later we will use the same `.ino` to receive command from App Inventor.
 
 ![](/images/9b16b5d6cfe1089b.png)
 
 App Inventor
 
-  The purpose of this project is to interact with LinkIt 7697 dev board with App Inventor through BLE communication. The main idea is to toggle the digital pin on/off by two buttons, but since there are so many components in AI2, you can use whatever components which can implement the same idea, that’s why we put a SpeechRecognizer component here. You can easily change the trigger from buttons to speech without modifying the Arduino code. 
+  The purpose of this project is to interact with LinkIt 7697 dev board with App Inventor through BLE communication. The main idea is to toggle the digital pin on/off by two buttons, but since there are so many components in AI2, you can use whatever components which can implement the same idea, that’s why we put a `SpeechRecognizer` component here. You can easily change the trigger from buttons to speech without modifying the Arduino code. 
 
 Now login to your App Inventor account and create a new project. 
 
@@ -50,11 +50,11 @@ Designer
 
 1. The most used components in this project are buttons (to trigger actions) and labels (to show related messages).
 
-2. And we have to import BLE extension from URL: https://iot.appinventor.mit.edu/assets/com.bbc.micro:bit.profile.aix
+2. And we have to import BLE extension from `URL`: https://iot.appinventor.mit.edu/assets/com.bbc.micro:bit.profile.aix
 
 3.     Add a BLE extension by dragging it into Viewer.
 
-4. Add a SpeechRecognizer from Media drawer.
+4. Add a `SpeechRecognizer` from Media drawer.
 
    After some adjusting, your designer should be like this. Don’t have to be exactly the same, feel free to modify:
 
@@ -70,15 +70,15 @@ Please replace the value with what you get from Arduino’s Serial Monitor.
 
 2. Initialize and connect
 
-The app will start scanning for BLE devices nearby. In Button_connect event, we will check current connect status then decide to connect or disconnect.
+The app will start scanning for BLE devices nearby. In `Button_connect` event, we will check current connect status then decide to connect or disconnect.
 
 3. BLE Connected
 
-When connected successfully (BluetoothLE.Connected event), we show related messages on several components and enabled Button_open and Button_close to be clicked.
+When connected successfully (`BluetoothLE.Connected` event), we show related messages on several components and enabled `Button_open` and `Button_close` to be clicked.
 
 4. Turn on LED when you touch the button
 
-When you touch the button (Button_open.TouchDown event), first we show related message and send out a number 1 by BluetoothLE.WriteIntValue method. Notice that the service_uuid and characteristic_uuid must be identical with what in Arduino sketch. LinkIt 7697 will put its digital pin #7 to HIGH voltage level, therefore the LED is turned on.
+When you touch the button (`Button_open.TouchDown` event), first we show related message and send out a number 1 by `BluetoothLE.WriteIntValue` method. Notice that the `service_uuid` and `characteristic_uuid` must be identical with what in Arduino sketch. LinkIt 7697 will put its digital pin #7 to HIGH voltage level, therefore the LED is turned on.
 
 ![](/images/65db06595758a88a.png)
 
@@ -90,25 +90,25 @@ When you touch the button (Button_open.TouchDown event), first we show related m
 
 5. Turn off LED when you no longer touch the button
 
-We are doing almost exactly the same when you remove finger off the button (Button_open.TouchUp event) except sending out number 0 instead of 1. LinkIt 7697 will put its digital pin #7 to LOW voltage level, therefore the LED is turned off.
+We are doing almost exactly the same when you remove finger off the button (`Button_open.TouchUp` event) except sending out number 0 instead of 1. LinkIt 7697 will put its digital pin #7 to LOW voltage level, therefore the LED is turned off.
 
 ![](/images/1504b07baf635b48.png)
 
 6. Click to start recognizing speech
 
-SpeechRecognizer will ready to receive any voices(SpeechRecognizer.GetText) when Button_Speech is clicked, you screen will show up a Google microphone icon, you can say “light on” and “light off” for now.
+`SpeechRecognizer` will ready to receive any voices(`SpeechRecognizer.GetText`) when `Button_Speech` is clicked, you screen will show up a Google microphone icon, you can say “light on” and “light off” for now.
 
 ![](/images/270fc1ad96c67a9f.png)
 
 In SpeechRecognizer.AfterGettingText event, we check whether the processed result(one at a time) by Google is matched with what we set: “light on” and “light off”. If it is “light on”, then send out a number 1 by BluetoothLE.WriteIntValue method; and if it is “light off” then send out number 0.
 
-Any idea? Here we just change the trigger of App Inventor, LinkIy 7697 is still wait 0/1 to toggle its pin. You can extend the same idea to other trigger events like orientation sensor or someone is give a call (PhoneCall.PhoneCallStarted event).
+Any idea? Here we just change the trigger of App Inventor, LinkIy 7697 is still wait 0/1 to toggle its pin. You can extend the same idea to other trigger events like orientation sensor or someone is give a call (`PhoneCall.PhoneCallStarted` event).
 
 ![](/images/cf958c8a52637b3f.png)
 
 7. Disconnect
 
-The Bluetooth connection will be disconnected if you click the Button_connect or pressed the USS button(D6) of LinkIt 7697. This will reset the app to initial state and wait for next connect request.
+The Bluetooth connection will be disconnected if you click the `Button_connect` or pressed the USS button(D6) of LinkIt 7697. This will reset the app to initial state and wait for next connect request.
 
 Arduino code
 
@@ -122,7 +122,7 @@ Arduino code
 
     *
 
-  Build &amp; install it on Android id
+  Build &amp; install it on Android `id`
 
   created Mar 2017
 
@@ -158,7 +158,7 @@ void setup() {
 
   LBLE.begin();
 
-  while (!LBLE.ready()) {
+  while (!`LBLE.ready`()) {
 
     delay(100);
 
@@ -216,7 +216,7 @@ void loop() {
 
   Serial.println(LBLEPeripheral.connected());
 
-  if (digitalRead(6))  //force to disconnect if USR button is pressed
+  if (`digitalRead`(6))  //force to disconnect if USR button is pressed
 
   {
 
@@ -226,7 +226,7 @@ void loop() {
 
   }
 
-  if (switchCharacteristic.isWritten()) {
+  if (`switchCharacteristic.isWritten`()) {
 
     const char value = switchCharacteristic.getValue();
 

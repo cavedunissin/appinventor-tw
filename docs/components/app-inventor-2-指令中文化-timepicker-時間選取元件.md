@@ -46,7 +46,7 @@ TextColor
 
 設定文字顏色。
 
-FontBold(只能在Designer頁面設定)
+`FontBold`(只能在Designer頁面設定)
 
 設定文字粗體。 
 
@@ -58,7 +58,7 @@ Visible
 
 本項需設為真，才能在螢幕上看到本元件。
 
-FontItalic(只能在Designer頁面設定)
+`FontItalic`(只能在Designer頁面設定)
 
 設定文字斜體。
 
@@ -70,7 +70,7 @@ Width
 
 元件寬度 （x軸像素）。
 
-FontSize(只能在Designer頁面設定)
+`FontSize`(只能在Designer頁面設定)
 
 設定文字大小。 
 
@@ -80,11 +80,11 @@ FontSize(只能在Designer頁面設定)
 
 事件
 
-AfterTimeSet()
+`AfterTimeSet`()
 
 當使用者在對話框中選定某個時間之後，呼叫本事件。
 
-FontTypeface(只能在Designer頁面設定)
+`FontTypeface`(只能在Designer頁面設定)
 
 設定文字字形。
 
@@ -96,7 +96,7 @@ Height
 
 ![](/images/9ceb7a861360d666.png)
 
-GotFocus()
+`GotFocus`()
 
 當指頭移到本元件之上，代表現在可以點選本元件時呼叫本事件。
 
@@ -108,13 +108,13 @@ Hour
 
 ![](/images/7c958aec140a0afe.png)
 
-LostFocus()
+`LostFocus`()
 
 當指頭移出本元件，代表不能點選本元件時呼叫本事件。
 
 Image
 
-設定本按鈕的圖片路徑。如果您同時指定了 Image 與 BackgroundColor 的話，那麼只會顯示 Image。
+設定本按鈕的圖片路徑。如果您同時指定了 Image 與 `BackgroundColor` 的話，那麼只會顯示 `Image`。
 
 ![](/images/ef30bde52c4fb9b1.png)
 

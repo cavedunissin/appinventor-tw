@@ -10,9 +10,7 @@ title: "Micro:bit通用屬性"
 
 ### 屬性
 
-- 
-
-  - BluetoothDevice – 連接至micro:bit 裝置之BluetoothLE元件。
+- BluetoothDevice – 連接至micro:bit 裝置之BluetoothLE元件。
 
 ![](/images/21444c73d82dfd44.png)
 

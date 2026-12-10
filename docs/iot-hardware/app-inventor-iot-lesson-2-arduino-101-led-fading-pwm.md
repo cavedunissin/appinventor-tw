@@ -10,7 +10,7 @@ The second article of operating App Inventor of BLE with Arduino 101 is here! Th
 
 <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/ihMyDoxapBQ" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
-[Arduino 101](https://www.arduino.cc/en/Main/ArduinoBoard101) is the latest development board under cooperation between Arduino.cc (NOT .org) and Intel, also known as Genuino 101 outside of the USA.
+[Arduino 101](https://www.arduino.cc/en/Main/ArduinoBoard101) is the latest development board under cooperation between `Arduino.cc` (NOT .org) and Intel, also known as Genuino 101 outside of the USA.
 
 App Inventor
 
@@ -18,7 +18,7 @@ Basically, this example is almost identical with [[App Inventor and Arduino: Les
 
 Designer Page
 
-Here a Slider that is used to control the brightness of the LED, along with Clock components that regularly send the position of the slider pointer to Arduino 101 through BLE components. The position of the slider pointer is also displayed in the TextBox. You cannot use the original BluetoothClient components to communicate with Arduino because of the difference in the communication protocol.
+Here a Slider that is used to control the brightness of the LED, along with `Clock` components that regularly send the position of the slider pointer to Arduino 101 through BLE components. The position of the slider pointer is also displayed in the `TextBox`. You cannot use the original `BluetoothClient` components to communicate with Arduino because of the difference in the communication protocol.
 
 ![](/images/1d6210428c0694e0.png)
 
@@ -26,9 +26,9 @@ Blocks
 
 1. Initialize and connect
 
-In the Initializing window use BluetoothLE1 to scan for available devices, which will detect if your Arduino 101 is ready. 
+In the Initializing window use `BluetoothLE1` to scan for available devices, which will detect if your Arduino 101 is ready. 
 
-Next, click the ConnectButton and in the ConnectButton.Click window choose BluetoothLE1 to connect to the specified device. Type in your Arduino 101 bluetooth address here (98:4F…). Please modify the address string according to your Arduino 101.
+Next, click the ConnectButton and in the `ConnectButton.Click` window choose `BluetoothLE1` to connect to the specified device. Type in your Arduino 101 bluetooth address here (98:4F…). Please modify the address string according to your Arduino 101.
 
 ![](/images/f925b98413bd581c.png)
 
@@ -36,23 +36,23 @@ Next, click the ConnectButton and in the ConnectButton.Click window choose Bluet
 
 2. Connection confirmed
 
-BluetoothLE1.connected window will be called after the connection is established, as shown below.
+`BluetoothLE1.connected` window will be called after the connection is established, as shown below.
 
 ![](/images/a326e49400de1bb2.png)
 
 3. Continuous Transmission Signal
 
-Use the Clock.Timer command to accomplish the following two tasks with a time interval of 100 (every 0.1 second)
+Use the `Clock.Timer` command to accomplish the following two tasks with a time interval of 100 (every 0.1 second)
 
-· Display the position of the pointer of the slider in the TextBox.
+· Display the position of the pointer of the slider in the `TextBox`.
 
-· Use BluetoothLE1.WriteIntValue command to send out the pointer position, then with this information Arduino 101 will control the brightness of the LED via the analogWrite command. Type in “19B10011-E8F2-537E-4F6C-D104768A1214″ in both service_uuid and characteristic_uuid columns. Arduino 101 uses this parameter as its BLE service.
+· Use `BluetoothLE1.WriteIntValue` command to send out the pointer position, then with this information Arduino 101 will control the brightness of the LED via the `analogWrite` command. Type in “19B10011-E8F2-537E-4F6C-D104768A1214″ in both `service_uuid` and `characteristic_uuid` columns. Arduino 101 uses this parameter as its BLE service.
 
 ![](/images/d8386466040c9fdf.png)
 
 4. Disconnect
 
-When you press the Button_Disconnect button (Button_Disconnect.Click window), BluetoothLE1 component will disconnect with the specified device (Arduino 101).
+When you press the `Button_Disconnect` button (`Button_Disconnect.Click` window), `BluetoothLE1` component will disconnect with the specified device (Arduino 101).
 
 ![](/images/f8826fdea1b35e17.png)
 
@@ -60,7 +60,7 @@ Arduino 101 Code
 
 Copy the code and paste it onto Arduino 101. Please notice that Arduino 101 has onboard BLE hardware, therefore you don't need to connect other Bluetooth modules such as HC05.
 
-service_uuid and characteristic_uuid are also specified in the sketch as “19B10011-E8F2-537E-4F6C-D104768A1214″,  which must be the same with the string you use in App Inventor.
+`service_uuid` and `characteristic_uuid` are also specified in the sketch as “19B10011-E8F2-537E-4F6C-D104768A1214″,  which must be the same with the string you use in App Inventor.
 
 /*   
 
@@ -80,7 +80,7 @@ BLEService lightService("19B10010-E8F2-537E-4F6C-D104768A1214"); // BLE LED Serv
 
 BLEUnsignedIntCharacteristic switchCharacteristic("19B10011-E8F2-537E-4F6C-D104768A1214", BLERead | BLEWrite);
 
-const int lightPin = 9; // pin to use for the Light
+const int `lightPin` = 9; // pin to use for the Light
 
 void setup() {
 
@@ -132,13 +132,13 @@ void loop() {
 
     // while the central is still connected to peripheral:
 
-    while (central.connected()) {
+    while (`central.connected`()) {
 
       // if the remote device wrote to the characteristic,
 
       // use the value to control the Light:
 
-      if (switchCharacteristic.written()) {
+      if (`switchCharacteristic.written`()) {
 
           Serial.println(switchCharacteristic.value());
 

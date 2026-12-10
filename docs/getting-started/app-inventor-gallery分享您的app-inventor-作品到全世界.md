@@ -4,7 +4,7 @@ title: "App Inventor Gallery：分享您的App Inventor 作品到全世界！"
 
 # App Inventor Gallery：分享您的App Inventor 作品到全世界！
 
-App Inventor 新增 Gallery，讓您可以與全世界的 App Inventor 開發者分享您的作品( .aia 原始檔)，如果是 .apk 安裝檔還是要到 Google Play。
+App Inventor 新增 Gallery，讓您可以與全世界的 App Inventor 開發者分享您的作品( `.aia` 原始檔)，如果是 `.apk` 安裝檔還是要到 Google Play。
 
 當然別忘了 CAVEDU 的[ App Inventor 中文學習網](https://www.appinventor.tw/)，在 Google 的搜尋是第三名喔！排行僅次於 MIT App Inventor 的網站。
 

@@ -4,7 +4,7 @@ title: "Screen 螢幕元件說明"
 
 # Screen 螢幕元件說明
 
-Screen 螢幕元件扮演了與正規Android開發中的 AndroidManifest.xml，包含了專案中的許多設定。
+Screen 螢幕元件扮演了與正規Android開發中的 `AndroidManifest.xml`，包含了專案中的許多設定。
 
 請看右側欄位的說明。
 
@@ -12,7 +12,7 @@ Screen 螢幕元件扮演了與正規Android開發中的 AndroidManifest.xml，�
 
 2. AlignVertical：垂直對齊方式。 
 
-3. BackgroundColor：背景顏色。 
+3. `BackgroundColor`：背景顏色。 
 
 4. BackgroundImage：背景圖案。 
 
@@ -26,7 +26,7 @@ Screen 螢幕元件扮演了與正規Android開發中的 AndroidManifest.xml，�
 
 9. Scrollable：畫面可否捲動，如取消勾選的話需注意元件是否超出畫面高度，否則會看不到。 
 
-10. Title：標題列內容 
+10. `Title`：標題列內容 
 
 11. VersionCode：版本號碼，自行設定即可。
 

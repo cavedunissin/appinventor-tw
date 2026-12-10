@@ -12,9 +12,9 @@ title: "lesson1"
 
    2. 編寫第一個程式 -&gt; 點擊按鈕(Button)來改變標籤(Label)的文字(Text) 或背景顏色(BackgroundColor).
 
-回家作業: 幾何面積計算. 可自由選擇圓形, 三角形或是梯形等. 在TextBox中輸入完成之後, 按下按鈕即可在Label上顯示計算結果.
+回家作業: 幾何面積計算. 可自由選擇圓形, 三角形或是梯形等. 在`TextBox`中輸入完成之後, 按下按鈕即可在Label上顯示計算結果.
 
-PS: 可練習使用procedureWithResult, 但本次作業無需使用procedureWithResult亦可完成.
+PS: 可練習使用`procedureWithResult`, 但本次作業無需使用`procedureWithResult`亦可完成.
 
 已附上範例程式(本頁下方), 請大家自由擴充功能.
 

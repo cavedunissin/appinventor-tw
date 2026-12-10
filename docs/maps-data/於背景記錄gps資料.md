@@ -10,7 +10,7 @@ title: "於背景記錄GPS資料"
 
 注意事項: 這個Service 網站仍然在發展中，必須使用英文版，不然編譯會出現錯誤；
 
-另外撰寫好的程式，必須自行轉成 *.apk 下載到手機端執行。
+另外撰寫好的程式，必須自行轉成 *`.apk` 下載到手機端執行。
 
 請登入 http://services.appinventor.mit.edu 
 
@@ -20,27 +20,27 @@ Designer
 
 參考下圖加上畫面上的元件，其中必較特別的是放置不可視元件Sensors-&gt;ApplicationMessenger，命名為Screen_ApplicationMessenger；它的LocalMessagesToReceive屬性設定成MsgName，稍後會用到
 
-(二) 撰寫 Task1程式
+(二) 撰寫 `Task1`程式
 
-1. 按下Start_Button按鈕啟動Task1任務，Task1從startValue取得傳入參數，用來設定Clock1.TimerInterval屬性，同時也將TimerEnabled、TimerAlwaysFires都設定為True，開始定期啟動。
+1. 按下`Start_Button`按鈕啟動`Task1`任務，`Task1`從`startValue`取得傳入參數，用來設定`Clock1.TimerInterval`屬性，同時也將`TimerEnabled`、`TimerAlwaysFires`都設定為True，開始定期啟動。
 
 ![](/images/ef2bcf93e8d03a38.png)
 
-2. 每次Clock1啟動，就會將目前時間，連同"MsgName”標題一併打包起來，送給Screen程式
+2. 每次`Clock1`啟動，就會將目前時間，連同"MsgName”標題一併打包起來，送給Screen程式
 
 ![](/images/b3210847dfd032b1.png)
 
 ![](/images/fed2ce5276be7f6d.png)
 
-3. Task1區域完整程式如下
+3. `Task1`區域完整程式如下
 
 ![](/images/0a38947698f0a54e.png)
 
-新增一個task命名為Task1
+新增一個task命名為`Task1`
 
 程式撰寫完畢，編譯並下載程式，請點選Build-&gt;App(provide QR code for .apk)。再用手機掃描條碼，下載程式安裝完畢後，執行程式
 
-畫面中按下 [1.Start] 按鈕啟動Service，每隔1秒鐘就會看到Task1傳回來的最新時間，
+畫面中按下 [1.Start] 按鈕啟動Service，每隔1秒鐘就會看到`Task1`傳回來的最新時間，
 
 若按下 [2.Stop] 就會中止service
 
@@ -48,17 +48,17 @@ Designer
 
 ![](/images/65da4f7a2c057350.png)
 
-放置不可視元件Clock、ApplicationMessenger，並且命名為Task_ApplicationMessenger
+放置不可視元件`Clock`、ApplicationMessenger，並且命名為`Task_ApplicationMessenger`
 
-再將Clock1的屬性TimerEnabled設定為False
+再將`Clock1`的屬性`TimerEnabled`設定為False
 
 加上GPS資料
 
 接著來試試看如何自動記錄GPS經緯度資料
 
-請在Task1中加入一個 LocationSensor元件
+請在`Task1`中加入一個 `LocationSensor`元件
 
-程式碼加入如下圖紅框內程式，就是把時間加上LocationSensor1的緯度與經度資料，整理成字串，傳送給Screen1程式顯示
+程式碼加入如下圖紅框內程式，就是把時間加上`LocationSensor1`的緯度與經度資料，整理成字串，傳送給`Screen1`程式顯示
 
 ![](/images/0b9edc06322e4ad8.png)
 
@@ -66,13 +66,13 @@ Designer
 
 Blocks
 
-接下來撰寫程式，分兩部分進行 : (一) Screen1的程式 (二) Task1的程式
+接下來撰寫程式，分兩部分進行 : (一) `Screen1`的程式 (二) `Task1`的程式
 
-(一) 撰寫Screen1的程式
+(一) 撰寫`Screen1`的程式
 
-1.宣告cnt全域變數
+1. 宣告cnt全域變數
 
-2.按下Start_Button按鈕，就啟動Task1這個任務，並且把Interval_TextBox1.Text的參數傳給Task1。接著在Label1顯示訊息 "Service Start….”
+2. 按下`Start_Button`按鈕，就啟動`Task1`這個任務，並且把`Interval_TextBox1.Text`的參數傳給`Task1`。接著在`Label1`顯示訊息 "Service Start….”
 
 ![](/images/b28804764c316d45.png)
 
@@ -82,9 +82,9 @@ Blocks
 
 ![](/images/b394dd97c95fb886.png)
 
-3.按下Stop_Button，就停止Task1任務，同時在Label1顯示訊息 "Service Stop”
+3. 按下`Stop_Button`，就停止`Task1`任務，同時在`Label1`顯示訊息 "Service Stop”
 
-4.稍後Task1會傳送訊息過來，所以當接收到訊息時，就把變數cnt遞增1單位，連同接收到的message組合成新字串後，顯示到data_Label
+4. 稍後`Task1`會傳送訊息過來，所以當接收到訊息時，就把變數cnt遞增1單位，連同接收到的message組合成新字串後，顯示到`data_Label`
 
 5. Screen區域完整的程式如下
 
@@ -94,26 +94,26 @@ Blocks
 
 寫入手機的 txt 檔
 
-接著要將這些GPS資料寫入手機上的txt檔，因此要用到File元件。
+接著要將這些GPS資料寫入手機上的txt檔，因此要用到`File`元件。
 
-請新增一個File元件到Task1的 Desiner畫面中。
+請新增一個`File`元件到`Task1`的 Desiner畫面中。
 
-修改Task1內的Clock1.Timer事件，程式碼如下圖
+修改`Task1`內的`Clock1.Timer`事件，程式碼如下圖
 
 1. 首先宣告一個ldata的字串區域變數，並將時間、緯度、經度、換行字元，整理成字串
 
-2. 將ldata的訊息送出去給Screen的程式顯示在螢幕上
+2. 將ldata的訊息送出去給`Screen`的程式顯示在螢幕上
 
-3. 然後再把ldata的訊息存到根目錄下的檔案內 /gpsdata.txt
+3. 然後再把ldata的訊息存到根目錄下的檔案內 `/gpsdata.txt`
 
 ![](/images/710fc3870cc994c5.png)
 
 ![](/images/7998f6a217c250bf.png)
 
-Task1完整程式如下圖
+`Task1`完整程式如下圖
 
 ![](/images/b083eb64bc12202b.png)
 
-啟動程式後，按下 [1.Start] 按鈕啟動服務，過一會兒，再到根目錄下找到 gpsdata.txt，打開檔案看到內容如下圖。 如果不要操作時，記得要按下 [2.Stop] 按鈕，不然Task1可是會一直運作，GPS是相當耗電的。
+啟動程式後，按下 [1.Start] 按鈕啟動服務，過一會兒，再到根目錄下找到 `gpsdata.txt`，打開檔案看到內容如下圖。 如果不要操作時，記得要按下 [2.Stop] 按鈕，不然`Task1`可是會一直運作，GPS是相當耗電的。
 
 ![](/images/0d1f8adb80effdfd.png)

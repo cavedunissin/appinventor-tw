@@ -6,7 +6,7 @@ title: "App Inventor 2 指令中文化  Spinner 下拉式選單"
 
 Spinner下拉式選單
 
-Spinner 元件會以一個快顯示窗來顯示清單元素。這些元素可在 Designer 或 Blocks 頁面中設定都可以，是透過將 ElementsFromString 屬性欄位設定為一個由逗號隔開的字串(例如：aaa, bbb, ccc 這樣的格式) ；或是在 Blocks 頁面去指定 Elements 。
+`Spinner` 元件會以一個快顯示窗來顯示清單元素。這些元素可在 Designer 或 Blocks 頁面中設定都可以，是透過將 `ElementsFromString` 屬性欄位設定為一個由逗號隔開的字串(例如：aaa, bbb, ccc 這樣的格式) ；或是在 Blocks 頁面去指定 `Elements` 。
 
 屬性
 

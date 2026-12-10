@@ -8,31 +8,29 @@ title: "App Inventor for LEGO MindStorms EV3 robot"
 
 LEGO and MINDSTORMS are registered trademarks of the LEGO Group.
 
-IMPORTANT : All of these components have a BluetoothClient property that must be set in the App Inventor designer (in the browser). The property cannot be set in the blocks editor. The property tells which BluetoothClient component to use for communication with the robot. You will need to explicitly add a BluetoothClient component to your project. If you have one robot, you should have one BluetoothClient component. If you are lucky enough to have two robots and you want to control both of them simultaneously from one application, you'll need two BluetoothClient components in your project. The BluetoothClient component is available from the "Not ready for prime time" section of the palette.
+IMPORTANT : All of these components have a `BluetoothClient` property that must be set in the App Inventor designer (in the browser). The property cannot be set in the blocks editor. The property tells which `BluetoothClient` component to use for communication with the robot. You will need to explicitly add a `BluetoothClient` component to your project. If you have one robot, you should have one `BluetoothClient` component. If you are lucky enough to have two robots and you want to control both of them simultaneously from one application, you'll need two `BluetoothClient` components in your project. The `BluetoothClient` component is available from the `Not ready for prime time` section of the palette.
 
 Here's a list of the initial steps you'll need to perform to use one or more of the NXT components:
 
-- 
-
-  1. Go to the Palette and click on "Not ready for prime time".
-  1. Drag a BluetoothClient component and drop it on to the Viewer .
-  1. The component will automatically be named BluetoothClient1 .
-  1. In the Palette , click on "LEGO MINDSTORMS".
-  1. Drag one of the components, for example NxtDirectCommands , and drop it on to the Viewer .
-  1. In the Properties box , click on the area after BluetoothClient (currently "None...").
-  1. A box appears with a list of all the BluetoothClient components in your project.
-  1. Click on BluetoothClient1 and click OK .
-  1. If desired, add another component, for example NxtColorSensor , and repeat steps 6-8 to set its BluetoothClient property.
+1. Go to the Palette and click on `Not ready for prime time`.
+1. Drag a `BluetoothClient` component and drop it on to the Viewer .
+1. The component will automatically be named `BluetoothClient1` .
+1. In the Palette , click on `LEGO MINDSTORMS`.
+1. Drag one of the components, for example `NxtDirectCommands` , and drop it on to the Viewer .
+1. In the Properties box , click on the area after `BluetoothClient` (currently `None...`).
+1. A box appears with a list of all the `BluetoothClient` components in your project.
+1. Click on `BluetoothClient1` and click OK .
+1. If desired, add another component, for example `NxtColorSensor` , and repeat steps 6-8 to set its `BluetoothClient` property.
 
 ### Table of Contents
 
-- NxtDirectCommands
-- NxtColorSensor
-- NxtLightSensor
-- NxtSoundSensor
-- NxtTouchSensor
-- NxtUltrasonicSensor
-- NxtDrive
+- `NxtDirectCommands`
+- `NxtColorSensor`
+- `NxtLightSensor`
+- `NxtSoundSensor`
+- `NxtTouchSensor`
+- `NxtUltrasonicSensor`
+- `NxtDrive`
 - Ev3Motors
 - Ev3ColorSensor
 - Ev3GyroSensor
@@ -47,13 +45,13 @@ A component that provides a low-level interface to a LEGO MINDSTORMS NXT robot, 
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 #### Methods
 
-DeleteFile (text fileName)
+DeleteFile (text `fileName`)
 
 Delete a file on the robot.
 
@@ -77,31 +75,31 @@ GetFirmwareVersion ()
 
 Get the firmware and protocol version numbers for the robot as a list where the first element is the firmware version number and the second element is the protocol version number.
 
-GetInputValues (text sensorPortLetter)
+GetInputValues (text `sensorPortLetter`)
 
 Reads the values of an input sensor on the robot. Assumes sensor type has been configured via SetInputMode.
 
-GetOutputState (text motorPortLetter)
+GetOutputState (text `motorPortLetter`)
 
 Reads the output state of a motor on the robot.
 
 KeepAlive ()
 
-Keep Alive. Returns the current sleep time limit in milliseconds.
+Keep Alive. Returns the current `sleep` time limit in milliseconds.
 
 ListFiles (text wildcard)
 
 Returns a list containing the names of matching files found on the robot.
 
-LsGetStatus (text sensorPortLetter)
+LsGetStatus (text `sensorPortLetter`)
 
 Returns the count of available bytes to read.
 
-LsRead (text sensorPortLetter)
+LsRead (text `sensorPortLetter`)
 
 Reads unsigned low speed data from an input sensor on the robot. Assumes sensor type has been configured via SetInputMode.
 
-LsWrite (text sensorPortLetter, list list, number rxDataLength)
+LsWrite (text `sensorPortLetter`, list list, number `rxDataLength`)
 
 Writes low speed data to an input sensor on the robot. Assumes sensor type has been configured via SetInputMode.
 
@@ -113,19 +111,19 @@ MessageWrite (number mailbox, text message)
 
 Write a message to a mailbox (1-10) on the robot.
 
-PlaySoundFile (text fileName)
+PlaySoundFile (text `fileName`)
 
 Play a sound file on the robot.
 
-PlayTone (number frequencyHz, number durationMs)
+PlayTone (number `frequencyHz`, number `durationMs`)
 
 Make the robot play a tone.
 
-ResetInputScaledValue (text sensorPortLetter)
+ResetInputScaledValue (text `sensorPortLetter`)
 
 Reset the scaled value of an input sensor on the robot.
 
-ResetMotorPosition (text motorPortLetter, boolean relative)
+ResetMotorPosition (text `motorPortLetter`, boolean relative)
 
 Reset motor position.
 
@@ -133,15 +131,15 @@ SetBrickName (text name)
 
 Set the brick name of the robot.
 
-SetInputMode (text sensorPortLetter, number sensorType, number sensorMode)
+SetInputMode (text `sensorPortLetter`, number `sensorType`, number `sensorMode`)
 
 Configure an input sensor on the robot.
 
-SetOutputState (text motorPortLetter, number power, number mode, number regulationMode, number turnRatio, number runState, number tachoLimit)
+SetOutputState (text `motorPortLetter`, number power, number mode, number `regulationMode`, number `turnRatio`, number `runState`, number `tachoLimit`)
 
 Sets the output state of a motor on the robot.
 
-StartProgram (text programName)
+StartProgram (text `programName`)
 
 Start execution of a previously downloaded program on the robot.
 
@@ -159,9 +157,9 @@ A component that provides a high-level interface to a color sensor on a LEGO MIN
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 SensorPort
 
@@ -251,9 +249,9 @@ A component that provides a high-level interface to a light sensor on a LEGO MIN
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 SensorPort
 
@@ -309,9 +307,9 @@ A component that provides a high-level interface to a sound sensor on a LEGO MIN
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 SensorPort
 
@@ -363,9 +361,9 @@ A component that provides a high-level interface to a touch sensor on a LEGO MIN
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 SensorPort
 
@@ -401,9 +399,9 @@ A component that provides a high-level interface to an ultrasonic sensor on a LE
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 SensorPort
 
@@ -455,9 +453,9 @@ A component that provides a high-level interface to a LEGO MINDSTORMS NXT robot,
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 DriveMotors
 
@@ -507,9 +505,9 @@ A component that provides both high- and low-level interfaces to a LEGO MINDSTOR
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 MotorPorts
 
@@ -541,31 +539,31 @@ RotateIndefinitely (number power)
 
 Start to rotate the motors.
 
-RotateInTachoCounts (number power, number tachoCounts, boolean useBrake)
+RotateInTachoCounts (number power, number `tachoCounts`, boolean `useBrake`)
 
 Rotate the motors in a number of tacho counts.
 
-RotateInDuration (number power, number milliseconds, boolean useBrake)
+RotateInDuration (number power, number milliseconds, boolean `useBrake`)
 
 Rotate the motors in a period of time.
 
-RotateInDistance (number power, number distance, boolean useBrake)
+RotateInDistance (number power, number distance, boolean `useBrake`)
 
 Rotate the motors in a distance.
 
-RotateSyncIndefinitely (number power, number turnRatio)
+RotateSyncIndefinitely (number power, number `turnRatio`)
 
 Start to rotate the motors at the same speed.
 
-RotateSyncInDuration (number power, number milliseconds, number turnRatio, boolean useBrake)
+RotateSyncInDuration (number power, number milliseconds, number `turnRatio`, boolean `useBrake`)
 
 Rotate the motors at the same speed in a period of time.
 
-RotateSyncInTachoCounts (number power, number tachoCounts, number turnRatio, boolean useBrake)
+RotateSyncInTachoCounts (number power, number `tachoCounts`, number `turnRatio`, boolean `useBrake`)
 
 Rotate the motors at the same speed in a number of tacho counts.
 
-Stop (boolean useBrake)
+Stop (boolean `useBrake`)
 
 Stop the motors of the robot.
 
@@ -587,9 +585,9 @@ A component that provides a high-level interface to a color sensor on a LEGO MIN
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 SensorPort
 
@@ -617,7 +615,7 @@ Whether the AboveRange event should fire when the light level goes above the Top
 
 ColorChangedEventEnabled
 
-Whether the ColorChanged event should fire when the Mode property is set to "color" and the detected color changes.
+Whether the ColorChanged event should fire when the Mode property is set to `color` and the detected color changes.
 
 Mode
 
@@ -635,7 +633,7 @@ It returns the color code for the detected color.
 
 GetColorName ()
 
-Return the color name in one of "No Color", "Black", "Blue", "Green", "Yellow", "Red", "White", "Brown".
+Return the color name in one of `No Color`, `Black`, `Blue`, `Green`, `Yellow`, `Red`, `White`, `Brown`.
 
 SetColorMode ()
 
@@ -655,9 +653,9 @@ A component that provides a high-level interface to a gyro sensor on a LEGO MIND
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 SensorPort
 
@@ -665,7 +663,7 @@ The sensor port that the sensor is connected to. Must be set in the Designer
 
 Mode
 
-The sensor mode can be a text constant of either "rate" or "angle", which correspond to SetAngleMode or SetRateMode respectively.
+The sensor mode can be a text constant of either `rate` or `angle`, which correspond to SetAngleMode or SetRateMode respectively.
 
 SensorValueChangedEventEnabled
 
@@ -691,9 +689,9 @@ A component that provides a high-level interface to a touch sensor on a LEGO MIN
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 SensorPort
 
@@ -719,9 +717,9 @@ A component that provides a high-level interface to an ultrasonic sensor on a LE
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 SensorPort
 
@@ -749,7 +747,7 @@ Whether the AboveRange event should fire when the distance goes above the TopOfR
 
 Unit
 
-The distance unit, which can be either "cm" or "inch".
+The distance unit, which can be either `cm` or `inch`.
 
 #### Methods
 
@@ -771,9 +769,9 @@ A component that provides a high-level interface to a LEGO MINDSTORMS EV3 robot,
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 #### Methods
 
@@ -807,15 +805,15 @@ A component that provides a low-level interface to a LEGO MINDSTORMS EV3 robot, 
 
 #### Properties
 
-BluetoothClient
+`BluetoothClient`
 
-The BluetoothClient component that should be used for communication. Must be set in the Designer
+The `BluetoothClient` component that should be used for communication. Must be set in the Designer
 
 #### Methods
 
 KeepAlive (number minutes)
 
-Keep the EV3 brick from shutdown for a period of time.
+Keep the EV3 brick from `shutdown` for a period of time.
 
 GetBatteryVoltage ()
 

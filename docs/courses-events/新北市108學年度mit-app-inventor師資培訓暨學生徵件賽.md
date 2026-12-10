@@ -76,7 +76,7 @@ title: "新北市108學年度MIT App Inventor師資培訓暨學生徵件賽"
 
 4. 執行畫面：請附上重要的app功能截圖，幫助評審更快理解你的用心。
 
-5. 程式原始碼與執行檔：MIT App Inventor的原始碼格式為 .aia，打包後執行檔為 .apk。請附於報名信件附件或提供下載連結。
+5. 程式原始碼與執行檔：MIT App Inventor的原始碼格式為 `.aia`，打包後執行檔為 `.apk`。請附於報名信件附件或提供下載連結。
 
 6. 專題影片連結(1分鐘)：用影片說明本專題的功能與執行過程，請附上YouTube等影像串流網址或影片檔案下載網址，格式不限，但請確認可以播放。
 
@@ -120,9 +120,7 @@ title: "新北市108學年度MIT App Inventor師資培訓暨學生徵件賽"
 
    一、可否使用第三方開發的擴充檔？
 
-- 
-
-  - 僅開放[ MIT App Inventor 所開發之擴充檔](https://mit-cml.github.io/extensions/)，例如 BluetoothLE、.PersonalImageClassifier 以及[ MIT App Inventor IoT](https://iot.appinventor.mit.edu/) 網上站所列之擴充元件。MIT App Inventor 自 2016年之後開放[使用Java所編寫之擴充檔](https://mit-cml.github.io/extensions/)，但為求公平起見，參賽元件只限[MIT App Inventor 所開發之元件與擴充檔件](https://appinventor.mit.edu/explore/library.html)，不開放使用第三方開發的擴充檔。 
+- 僅開放[ MIT App Inventor 所開發之擴充檔](https://mit-cml.github.io/extensions/)，例如 BluetoothLE、.PersonalImageClassifier 以及[ MIT App Inventor IoT](https://iot.appinventor.mit.edu/) 網上站所列之擴充元件。MIT App Inventor 自 2016年之後開放[使用Java所編寫之擴充檔](https://mit-cml.github.io/extensions/)，但為求公平起見，參賽元件只限[MIT App Inventor 所開發之元件與擴充檔件](https://appinventor.mit.edu/explore/library.html)，不開放使用第三方開發的擴充檔。 
 
    二、可否使用 iphone / iPad 來參賽？
 

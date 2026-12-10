@@ -4,7 +4,7 @@ title: "將GPS座標透過 email 送出"
 
 # 將GPS座標透過 email 送出
 
-本範例示範如何使用 ActivityStarter 元件將當下的GPS座標值透過 email 寄送出去。在此使用按鈕或是手機晃動時都會自動切換到 Gmail 郵件軟體畫面。App Inventor 2 程式碼請於本頁面最下方下載。
+本範例示範如何使用 `ActivityStarter` 元件將當下的GPS座標值透過 email 寄送出去。在此使用按鈕或是手機晃動時都會自動切換到 Gmail 郵件軟體畫面。App Inventor 2 程式碼請於本頁面最下方下載。
 
 請注意：
 
@@ -14,7 +14,7 @@ title: "將GPS座標透過 email 送出"
 
 3. 為了避免手機變成病毒郵件跳板，因此Android 預設只能自動切換到 Gmail 畫面，使用者需要親自按下發送才能寄送郵件。
 
-畫面很簡潔，三個 TextBox 、一個按鈕、ActivityStarter用來啟動 Gmail、一個 LocationSensor、一個AccelerometerSensor。
+畫面很簡潔，三個 `TextBox` 、一個按鈕、`ActivityStarter`用來啟動 Gmail、一個 `LocationSensor`、一個`AccelerometerSensor`。
 
 以下為程式安裝於手機後的截圖：
 
@@ -26,7 +26,7 @@ title: "將GPS座標透過 email 送出"
 
 點選[寄信]按鈕之後會詢問您所要使用的郵件軟體，在此請選擇Gmail
 
-宣告一個 email 副程式，用來組合相關參數後填入 ActivityStarter.DatUri。也就是 Gmail 所需的欄位：
+宣告一個 email 副程式，用來組合相關參數後填入 `ActivityStarter.DatUri`。也就是 Gmail 所需的欄位：
 
 mailto: --&gt;收件人
 
@@ -34,7 +34,7 @@ subject= --&gt;信件主題
 
 body= --&gt;郵件內文
 
-在此使用 TextBox.Text，或者您可自行寫成固定值。
+在此使用 `TextBox.Text`，或者您可自行寫成固定值。
 
 ![](/images/86effaeaebe19c1e.png)
 

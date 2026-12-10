@@ -4,7 +4,7 @@ title: "App Inventor 2 指令中文化 ProximitySensor 接近感應器"
 
 # App Inventor 2 指令中文化 ProximitySensor 接近感應器
 
-ProximitySensor 接近度感應器
+`ProximitySensor` 接近度感應器
 
 可用來量測與裝置螢幕接近程度（單位為公分）的感應器元件。本元件一般來說是用來偵測裝置是否靠近人耳（講電話），但也可用來判斷某個物體與裝置之間的距離。
 
@@ -18,7 +18,7 @@ Available
 
 回傳本裝置是否具備接近度感應器硬體(boolean)。
 
-AccelerometerSensor.Available：取得是否具備接近度感應器。
+`AccelerometerSensor.Available`：取得是否具備接近度感應器。
 
 KeepRunningOnPause
 
@@ -44,9 +44,9 @@ Enabled
 
 啟動接近度感應器。
 
-AccelerometerSensor.Enabled：取得接近度感應器現在是否可使用(boolean)
+`AccelerometerSensor.Enabled`：取得接近度感應器現在是否可使用(boolean)
 
-Set AccelerometerSensor.Enabled：設定接近度感應器為可/不可使用
+Set `AccelerometerSensor.Enabled`：設定接近度感應器為可/不可使用
 
 ![](/images/31d4b1e4625ecd42.jpg)
 

@@ -8,7 +8,7 @@ title: "WebViewer元件結合GoogleMap V2"
 
 搭配最近App Inventor 新增的[ Slider 元件](https://www.appinventor.tw/slidercolor)，來放大縮小地圖比例。
 
-Designer 頁面的主要元件有WebViewer、各功能的按鈕以及一個Slider，為了能取得自身的位置，也使用了LocationSensor元件。
+Designer 頁面的主要元件有`WebViewer`、各功能的按鈕以及一個`Slider`，為了能取得自身的位置，也使用了`LocationSensor`元件。
 
 ![](/images/838cd9253820ed40.png)
 
@@ -20,15 +20,15 @@ Designer 頁面的主要元件有WebViewer、各功能的按鈕以及一個Slide
 
 ![](/images/cfbc2e06cac9e419.png)
 
-本程式在的關鍵在於 updateMap 副程式，您可以看到就是把更新後的各文字內容更新之後，再呼叫WebViewer元件來重新載入畫面。
+本程式在的關鍵在於 `updateMap` 副程式，您可以看到就是把更新後的各文字內容更新之後，再呼叫`WebViewer`元件來重新載入畫面。
 
 ![](/images/71cb11b42ba14e7f.png)
 
-Slider 元件被拖動時，我們把他的 thumbvalue 切成四等分，分別去改動地圖的 zoom 為10, 13, 17, 20。
+`Slider` 元件被拖動時，我們把他的 thumbvalue 切成四等分，分別去改動地圖的 zoom 為10, 13, 17, 20。
 
 ![](/images/3574589270da40e7.png)
 
-不同的地理座標按鈕會更新 gps 的變數內容，再傳入 updateMap 副程式。TP101、CKS、SunMoon 等變數內容都是經緯度座標
+不同的地理座標按鈕會更新 gps 的變數內容，再傳入 `updateMap` 副程式。TP101、CKS、SunMoon 等變數內容都是經緯度座標
 
 ![](/images/b648b0de6ba369ba.png)
 

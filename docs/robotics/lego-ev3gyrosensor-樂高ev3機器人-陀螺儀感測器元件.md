@@ -20,9 +20,9 @@ SetRateMode
 
 ![](/images/932b366f6d6b6010.png)
 
-BluetoothClient
+`BluetoothClient`
 
-設定本元件所連結的BluetoothClient元件，也就是EV3主機
+設定本元件所連結的`BluetoothClient`元件，也就是EV3主機
 
 事件
 
@@ -36,7 +36,7 @@ Mode
 
 讀取陀螺儀感測器現在的模式
 
-設定陀螺儀感測器的模式，以字串指定為"rate"或"angle"，效果等同於SetAngleMode與SetRateMode這兩個副函式
+設定陀螺儀感測器的模式，以字串指定為`rate`或`angle`，效果等同於SetAngleMode與SetRateMode這兩個副函式
 
 方法
 

@@ -14,7 +14,7 @@ false
 
 not
 
-邏輯運算的 not。輸入 true 或條件判斷為 true 則回傳 false，反之回傳 true。
+邏輯運算的 not。輸入 `true` 或條件判斷為 true 則回傳 false，反之回傳 true。
 
 以下兩個指令位於同一選單中。
 

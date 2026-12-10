@@ -10,7 +10,7 @@ This article is going to teach you how to use your Android phone to read Arduino
 
 [SOURCE CODE PLEASE CLICK ME](https://www.appinventor.tw/filepool/AI2_Arduino.zip?attredirects=0&d=1)
 
-file name：ReceiveDatafromArduino.aia
+file name：`ReceiveDatafromArduino.aia`
 
 Part List
 
@@ -34,15 +34,15 @@ And for variable resistor. Here, we got three wires. The first goes to ground fr
 
 App Inventor Designer:
 
-it’s quite easy interface with one of ListPicker, one TextBox and one Button components. And one Bluetooth client components for Bluetooth communication. Please check the description below:
+it’s quite easy interface with one of `ListPicker`, one `TextBox` and one `Button` components. And one Bluetooth client components for Bluetooth communication. Please check the description below:
 
 1. BTList (LIstPicker): It shows all the paired devices and the app will connect to the device that user selected.
 
-2. (TextBox):It shows the information of Arduino analog pins.
+2. (`TextBox`):It shows the information of Arduino analog pins.
 
-3. Disconnect (Button): To disconnect from Arduino.
+3. Disconnect (`Button`): To disconnect from Arduino.
 
-Note: Please change Clock1’s TimerInterval to 10, which updates every 0.01 seconds. As a result, it won’t miss the information signal of Arduino.
+Note: Please change `Clock1`’s TimerInterval to 10, which updates every 0.01 seconds. As a result, it won’t miss the information signal of Arduino.
 
 How to play:
 
@@ -56,17 +56,17 @@ App Inventor Blocks:
 
 STEP1: Initialize global “number” to “0”, and global “text” to “  ”.
 
-STEP2: Within Screen1.Initialize event, only BTList is enabled, and other textbox and button are both disabled. What’s more, the clock’s timer is disabled as well.  It enforces the user to select the device they want to use, otherwise, sending out Bluetooth message without connecting will result in errors on your screen (annoying...).
+STEP2: Within `Screen1.Initialize` event, only BTList is enabled, and other textbox and button are both disabled. What’s more, the clock’s timer is disabled as well.  It enforces the user to select the device they want to use, otherwise, sending out Bluetooth message without connecting will result in errors on your screen (annoying...).
 
-STEP3: Within ListPicker1.BeforePicking event, we set the BTList.Elements to BluetoothClient1.AddressAndNames. Therefore we can put paired devices pist into this ListPicker.  
+STEP3: Within `ListPicker1.BeforePicking` event, we set the `BTList.Elements` to `BluetoothClient1.AddressAndNames`. Therefore we can put paired devices pist into this `ListPicker`.  
 
 STEP4: Within ListPicker1.AfterPicking event, we first use an if statement to check whether the connection is established (BluetoothClient1.Connect -&gt; BTList.Selection). If yes, then flip the textbox ,button and clock’s timer to be enabled, BTList to be disabled. (You CAN NOT connect again while you are connected, right? )
 
-STEP5: In Clock.Timer event, it will send a confirmation code, which will be“49”. After that, Arduino will receive this data and start processing to transfer data.
+STEP5: In `Clock.Timer` event, it will send a confirmation code, which will be“49”. After that, Arduino will receive this data and start processing to transfer data.
 
 The range of Arduino A0 pin’s values are 0 to 1023, but the packet is 8 bits (1 Byte) per unit, so we should combine the value that is set to be 8 bits per unit, and stored in “global number”.
 
-Finally, you will see the global number displayed on TextBox.
+Finally, you will see the global number displayed on `TextBox`.
 
 STEP6: Click Disconnect button will disconnect the connection of your phone and bluetooth module. And flip all visible components to their initial settings.
 
@@ -76,4 +76,4 @@ Arduino code is quite straightforward as well. First import necessary libraries:
 
 In setup(), we set the communication speed of Serial Monitor (USB, 9600) and Arduino (Bluetooth, 9600).
 
-In loop(), first we set i = analogRead(A0), which reads sensor’s value. And an array Data[] will save ‘a’, i/256 and i%256. If the serialA gets the number 49, the I2CBT will send back the datas of array Data[].
+In loop(), first we set i = `analogRead`(A0), which reads sensor’s value. And an array Data[] will save ‘a’, i/256 and i%256. If the `serialA` gets the number 49, the I2CBT will send back the datas of array Data[].

@@ -58,17 +58,17 @@ new!! [PIC視覺功能結合 LinkIt 7697 機器人](/ai-vision/linkit-7697-雙�
 
 [[LinkIt 7697] BLE LED control](/iot-hardware/app-inventor-iot-led-blink-with-linkit-7697)   ([中文請按我](https://blog.cavedu.com/2017/11/08/appinventor-ble-linkit-7697-ledblink/))
 
-[[LinkIt 7697] BLE analog pin status moisture sensor](/iot-hardware/ble_analogread_7697)  ([中文請按我](https://blog.cavedu.com/programming-language/appinventor/app-inventor-iot-linkit-7697%e4%bd%bf%e7%94%a8ble%ef%bc%88%e8%97%8d%e7%89%994-0%ef%bc%89%e5%82%b3%e9%80%81%e5%85%89%e6%84%9f%e6%b8%ac%e5%99%a8%e6%95%b8%e5%80%bc/))
+[[LinkIt 7697] BLE analog pin status moisture sensor](`/iot-hardware/ble_analogread_7697`)  ([中文請按我](https://blog.cavedu.com/programming-language/appinventor/app-inventor-iot-linkit-7697%e4%bd%bf%e7%94%a8ble%ef%bc%88%e8%97%8d%e7%89%994-0%ef%bc%89%e5%82%b3%e9%80%81%e5%85%89%e6%84%9f%e6%b8%ac%e5%99%a8%e6%95%b8%e5%80%bc/))
 
-[[LinkIt 7697] 4-servo robotarm](/robotics/ble_robotarm_7697) ([中文請按我](https://blog.cavedu.com/programming-language/appinventor/app-inventor-iot-linkit-7697%e4%bd%bf%e7%94%a8-ble%ef%bc%88%e8%97%8d%e7%89%994-0%ef%bc%89%e6%8e%a7%e5%88%b6%e4%bc%ba%e6%9c%8d%e9%a6%ac%e9%81%94/))
+[[LinkIt 7697] 4-servo robotarm](`/robotics/ble_robotarm_7697`) ([中文請按我](https://blog.cavedu.com/programming-language/appinventor/app-inventor-iot-linkit-7697%e4%bd%bf%e7%94%a8-ble%ef%bc%88%e8%97%8d%e7%89%994-0%ef%bc%89%e6%8e%a7%e5%88%b6%e4%bc%ba%e6%9c%8d%e9%a6%ac%e9%81%94/))
 
 [[LinkIt 7697] BLE 2-wheel robot](/robotics/wheeled-robot-control-with-linkit-7697ble)
 
-[[LinkIt 7697] BLE OTTO](/iot-hardware/ble_otto_7697)
+[[LinkIt 7697] BLE OTTO](`/iot-hardware/ble_otto_7697`)
 
 [[LinkIt 7697] Wi-Fi RGB LED control](/iot-hardware/app-inventor-iot-rgb-led-control-through-wi-fi-with-linkit-7697)   ([中文請按我](/iot-hardware/linkit-7697-wifi-led控制))
 
-new!! [[micro:bit] 控制與讀取micro:bit溫度感測器](/iot-hardware/app-inventor-控制與讀取-microbit)
+new!! [[micro:bit] 控制與讀取micro:bit溫度感測器](`/iot-hardware/app-inventor-`控制與讀取-microbit)
 
 [Lego EV3 機器人]
 

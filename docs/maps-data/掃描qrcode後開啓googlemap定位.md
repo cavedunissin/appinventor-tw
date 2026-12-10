@@ -4,7 +4,7 @@ title: "掃描QRCode後開啓GoogleMap定位"
 
 # 掃描QRCode後開啓GoogleMap定位
 
-使用 BarcodeScanner元件呼叫預先安裝的條碼掃瞄程式，條碼內容是地理座標格式（geo:緯度,  經度)。掃瞄完成之後跳轉到Google Map並根據座標將畫面置中。程式原始碼於本頁最下方。
+使用 `BarcodeScanner`元件呼叫預先安裝的條碼掃瞄程式，條碼內容是地理座標格式（geo:緯度,  經度)。掃瞄完成之後跳轉到Google Map並根據座標將畫面置中。程式原始碼於本頁最下方。
 
 ![](/images/207e8b39c7957153.png)
 
@@ -32,7 +32,7 @@ title: "掃描QRCode後開啓GoogleMap定位"
 
 （點左圖可看大圖）  
 
-在Notifier.Afterchoosing事件中，如果使用者點選（choice）為 "OK"，則將條碼掃瞄結果（就是座標啦~）設定為ActivityStarter元件的DataUri內容之後，啟動Activity（Google Map
+在`Notifier.Afterchoosing`事件中，如果使用者點選（choice）為 `OK`，則將條碼掃瞄結果（就是座標啦~）設定為`ActivityStarter`元件的`DataUri`內容之後，啟動Activity（Google Map
 
 ![](/images/f7387f308f651622.png)
 

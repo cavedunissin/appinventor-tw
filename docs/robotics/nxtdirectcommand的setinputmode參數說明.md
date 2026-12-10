@@ -8,7 +8,7 @@ title: "NxtDirectCommand的SetInputMode參數說明"
 
 一般的使用情況下，我們都是使用感應器的預設模式來讀取資料，例如觸碰感應器就是0或1，聲音或光感應器則是0~100的整數值。但如果要進一步設定也是可以的，這時候就要借重SetInputMode指令了。
 
-一 般我們會使用NxtLightSensor.GetLightLevel就能順利讀取光感應器值，但App Inventor會讀取的是raw值，而非我們所習慣看到的百分比。或者也可以用SetInputMode指令，將sensorType設為 5，sensorMode設為128，設定完成後再使用GetInputValue指令，這樣就能讀取光感應器的百分比值了。
+一 般我們會使用`NxtLightSensor.GetLightLevel`就能順利讀取光感應器值，但App Inventor會讀取的是raw值，而非我們所習慣看到的百分比。或者也可以用SetInputMode指令，將`sensorType`設為 5，`sensorMode`設為128，設定完成後再使用GetInputValue指令，這樣就能讀取光感應器的百分比值了。
 
 對於樂高官方的感應器來說，當然直接使用GetOOO指令是最方便的。但如果我今天拿到一個其他的感應器，就能這樣利用來讀取資料，不用再看App Inventor的臉色啦。
 
@@ -22,7 +22,7 @@ title: "NxtDirectCommand的SetInputMode參數說明"
 
 ====================================================
 
-sensorType（感應器類型）：
+`sensorType`（感應器類型）：
 
 1：觸碰感應器（RCX / NXT）
 
@@ -56,7 +56,7 @@ sensorType（感應器類型）：
 
 17：樂高顏色感應器，不亮燈
 
-sensorMode（感應器模式，0x代表 16進位表示法）
+`sensorMode`（感應器模式，0x代表 16進位表示法）
 
 0：(0x00)原始資料 raw
 

@@ -8,32 +8,32 @@ title: "ActivityStarter"
 
 要呼叫Android裝置上的照相機，需設定以下欄位：
 
-Action：android.intent.action.MAIN
+`Action`：`android.intent.action.MAIN`
 
-ActivityPackage：com.google.android.camera
+`ActivityPackage`：`com.google.android.camera`
 
-ActivityClass：com.android.camera.Camera
+`ActivityClass`：`com.android.camera.Camera`
 
-我們也可以直接使用App Invevntor的Camera元件，這裡只是說明如何利用ActivityStarter來呼叫它。
+我們也可以直接使用App Invevntor的`Camera`元件，這裡只是說明如何利用`ActivityStarter`來呼叫它。
 
 網路搜尋
 
 為了能在網頁上搜尋特定資料，例如「App Inventor」，需設定以下欄位：
 
-Action：android.intent.action.WEB_SEARCH
+`Action`：`android.intent.action.WEB_SEARCH`
 
 ExtraKey：query
 
 ExtraValue：App Inventor
 
-ActivityPackage：com.google.android.providers.enhancedgooglesearch
+`ActivityPackage`：`com.google.android.providers.enhancedgooglesearch`
 
-ActivityClass：com.google.android.providers.enhancedgooglesearch.Launcher
+`ActivityClass`：`com.google.android.providers.enhancedgooglesearch.Launcher`
 
 開啟網頁
 
-要透過ActivityStarter元件來開啟指定網頁，需設定以下欄位：
+要透過`ActivityStarter`元件來開啟指定網頁，需設定以下欄位：
 
-Action：android.intent.action.VIEW
+`Action`：`android.intent.action.VIEW`
 
-DataUri：https://www.appinventor.tw （可自由更改）
+`DataUri`：https://www.appinventor.tw （可自由更改）

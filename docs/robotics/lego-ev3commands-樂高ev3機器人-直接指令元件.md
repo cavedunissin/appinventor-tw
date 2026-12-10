@@ -10,7 +10,7 @@ EV3機器人- 直接指令元件
 
 GetBatteryCurrent
 
-取得EV3主機目前的電流消耗狀況，單位為毫安培(mA)
+取得EV3主機目前的電流消耗狀況，單位為毫安培(`mA`)
 
 GetOSBuild
 
@@ -26,7 +26,7 @@ GetOSVersion
 
 GetBatteryVoltage
 
-取得EV3主機目前的電壓狀態，單位為毫伏特(mV)
+取得EV3主機目前的電壓狀態，單位為毫伏特(`mV`)
 
 ![](/images/4342b6bc3e711631.png)
 
@@ -44,9 +44,9 @@ GetFirmwareBuild
 
 ![](/images/f9df3ddffb0f144d.png)
 
-BluetoothClient
+`BluetoothClient`
 
-設定本元件所連結的BluetoothClient元件，也就是EV3主機
+設定本元件所連結的`BluetoothClient`元件，也就是EV3主機
 
 GetFirmwareVersion
 

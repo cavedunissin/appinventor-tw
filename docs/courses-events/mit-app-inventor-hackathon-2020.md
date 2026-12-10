@@ -26,10 +26,8 @@ A Global App Hackathon for Good
 
 本次黑客松共有五種報名分級：
 
-- 
-
-  - 青年個人(Individual youth) - 單人且小於18歲。
-  - 青年團隊(Team youth) - 兩人以上，皆小於18歲。
+- 青年個人(Individual youth) - 單人且小於18歲。
+- 青年團隊(Team youth) - 兩人以上，皆小於18歲。
 
 - 混齡團隊(Mixed team) - 由各年齡層組成之隊伍，但至少有一位小於18歲，另外至少一位大於18歲
 - 成年個人(Individual adult) - 單人且大於18歲
@@ -37,7 +35,7 @@ A Global App Hackathon for Good
 
 ### 交件需求
 
-隊伍必須提交該組 app 的 .aia 專題檔，以及一支影片(不可超過 2 分鐘) 來說明 app 的運作方式。
+隊伍必須提交該組 app 的 `.aia` 專題檔，以及一支影片(不可超過 2 分鐘) 來說明 app 的運作方式。
 
 #### 影片相關資訊
 
@@ -45,7 +43,7 @@ A Global App Hackathon for Good
 
 #### App 相關資訊
 
-App 須以 App Inventor 匯出之 .aia 格式來交件，且必須是該隊隊員所親自完成的作品。評審會把您提交的檔案匯入 App Inventor 來評分。如果需要登入帳號才能使用您的 app，請用最終交件表單中的對應欄位來提供登入相關的細節。
+App 須以 App Inventor 匯出之 `.aia` 格式來交件，且必須是該隊隊員所親自完成的作品。評審會把您提交的檔案匯入 App Inventor 來評分。如果需要登入帳號才能使用您的 app，請用最終交件表單中的對應欄位來提供登入相關的細節。
 
 請勿在您提交的檔案中使用任何有版權素材，除非您可以提供書面文件來證明您確實取得授權來使用這些素材。像是 Creative Commons 這類的許可性授權是沒問題的，但請在 app 中註明素材來源。
 
@@ -55,13 +53,11 @@ App 須以 App Inventor 匯出之 .aia 格式來交件，且必須是該隊隊�
 
 以下為評審標準：
 
-- 
-
-  - 創意 Creativity - 您的 app 夠創新嗎？是否在混搭各種科技上有獨到之處？
-  - 設計 Design - 使用者如何與 app 互動？這個 app 在美學觀點上是否使其更具親和力？
-  - 可能用途 Potential Usefulness - 這個 app 可能的影響為何？是否能有效幫助其目標使用者？
-  - 技術能力 Technical Skill - app 是否具備良好設計的資料結構？程式是否妥善管理且詳細註解？是否用到進階功能，例如 “any component (任意元件)” 指令？
-  - 呈現 Presentation (影片與相關素材) - 創作團隊如何呈現這個作品？觀看影片的人是否能感受到這個 app 的重要性與意義？
+- 創意 Creativity - 您的 app 夠創新嗎？是否在混搭各種科技上有獨到之處？
+- 設計 Design - 使用者如何與 app 互動？這個 app 在美學觀點上是否使其更具親和力？
+- 可能用途 Potential Usefulness - 這個 app 可能的影響為何？是否能有效幫助其目標使用者？
+- 技術能力 Technical Skill - app 是否具備良好設計的資料結構？程式是否妥善管理且詳細註解？是否用到進階功能，例如 “any component (任意元件)” 指令？
+- 呈現 Presentation (影片與相關素材) - 創作團隊如何呈現這個作品？觀看影片的人是否能感受到這個 app 的重要性與意義？
 
 評審總共進行 2 輪。第一輪中，所有交件的 app 都會被至少兩位評審來審查，並在各隊伍分級中選選出前五名。最後從這五個作品中，選出第一、第二、第三與榮譽獎(honorable)等獎項。
 
@@ -96,4 +92,4 @@ App 須以 App Inventor 匯出之 .aia 格式來交件，且必須是該隊隊�
 
 如果您個人或您的組織單位有意願贊助本次黑客松，請來信 [hack-2020@appinventor.mit.edu](mailto:hack-2020@appinventor.mit.edu?subject=Summit%20sponsorship) 與主辦單位聯絡。
 
-### 與好朋友組隊寫 app，參加 MIT App Inventor 的 "Hackathon for Good" 黑客松活動。與我們一同慶祝 app 全球開發之民主化運動，同時還能解決各種富挑戰性的複雜問題！
+### 與好朋友組隊寫 app，參加 MIT App Inventor 的 `Hackathon for Good` 黑客松活動。與我們一同慶祝 app 全球開發之民主化運動，同時還能解決各種富挑戰性的複雜問題！

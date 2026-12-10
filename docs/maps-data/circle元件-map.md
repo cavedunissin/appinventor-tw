@@ -34,7 +34,7 @@ StrokeWidthSets or gets the width of the stroke used to outline the circle.
 
 TitleSets or gets the title displayed in the info window that appears when the user clicks on the map feature.
 
-TypeGets the type of the feature. For Circle, this will always be "Circle",
+TypeGets the type of the feature. For Circle, this will always be `Circle`,
 
 VisibleSets or gets whether the component should be visible on the screen. Value is true if the component is showing and false if hidden.
 
@@ -68,7 +68,7 @@ Runs after a drag operation completes. Use this to save the new position of the 
 
 方法
 
-number DistanceToFeature(component mapFeature, boolean centroids)Computes the distance between the Circle and the given mapFeature. If centroids is true, the computation is done between the centroids of the two features. Otherwise, the distance will be computed between the two features based on the closest points. Further, when centroids is false, this method will return 0 if the circle intersects or contains the mapFeature. If an error occurs, this method will return -1.number 
+number DistanceToFeature(component `mapFeature`, boolean centroids)Computes the distance between the Circle and the given `mapFeature`. If centroids is true, the computation is done between the centroids of the two features. Otherwise, the distance will be computed between the two features based on the closest points. Further, when centroids is false, this method will return 0 if the circle intersects or contains the `mapFeature`. If an error occurs, this method will return -1.number 
 
 DistanceToPoint(number latitude, number longitude, boolean centroids)Computes the distance between the Circle and the given latitude and longitude. If centroids is true, the distance is computed from the center of the circle to the given point. Otherwise, the distance is computed from the closest point on the circle to the given point. Further, this method will return 0 if centroids is false and the point is in the circle. If an error occurs, -1 will be returned.
 

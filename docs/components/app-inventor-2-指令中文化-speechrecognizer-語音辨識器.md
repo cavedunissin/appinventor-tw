@@ -12,13 +12,13 @@ Speech-Recognizer
 
 Result 
 
-SpeechRecognizer.Result : 辨識器產生的最後一段文字資料。
+`SpeechRecognizer.Result` : 辨識器產生的最後一段文字資料。
 
 事件
 
 AfterGetting(Text result) 
 
-SpeechRecognizer.AfterGetting : 在辨識器產生文字資料之後發出訊號，這個參數代表產生的文字資料。
+`SpeechRecognizer.AfterGetting` : 在辨識器產生文字資料之後發出訊號，這個參數代表產生的文字資料。
 
 ![](/images/4fb9ac96c6085548.png)
 
@@ -28,13 +28,13 @@ SpeechRecognizer.AfterGetting : 在辨識器產生文字資料之後發出訊號
 
 GetText()
 
-SpeechRecognizer.GetText : 請使用者發言，並將語音資料轉換為文字資料。
+`SpeechRecognizer.GetText` : 請使用者發言，並將語音資料轉換為文字資料。
 
-當有結果可用時，會發出 AfterGettingText事件訊號。
+當有結果可用時，會發出 `AfterGettingText`事件訊號。
 
 BeforeGettingText()
 
-SpeechRecognizer.BeforeGettingText : 在辨識器呼叫之前發出訊號。
+`SpeechRecognizer.BeforeGettingText` : 在辨識器呼叫之前發出訊號。
 
 ![](/images/da195b7318395d1e.png)
 

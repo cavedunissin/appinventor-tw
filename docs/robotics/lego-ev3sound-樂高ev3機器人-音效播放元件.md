@@ -20,8 +20,8 @@ StopSound
 
 ![](/images/d3ccefbf16fa9d00.png)
 
-BluetoothClient
+`BluetoothClient`
 
-設定本元件所連結的BluetoothClient元件，也就是EV3主機
+設定本元件所連結的`BluetoothClient`元件，也就是EV3主機
 
 ![](/images/08fd4c69dba1450e.png)

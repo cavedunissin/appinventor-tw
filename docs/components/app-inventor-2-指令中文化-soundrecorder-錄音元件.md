@@ -4,13 +4,13 @@ title: "App Inventor 2 指令中文化  SoundRecorder 錄音元件"
 
 # App Inventor 2 指令中文化  SoundRecorder 錄音元件
 
-SoundRecorder 錄音元件
+`SoundRecorder` 錄音元件
 
 可錄製聲音檔的多媒體元件
 
 事件
 
-AfterSoundRecorded(text sound)
+`AfterSoundRecorded`(text sound)
 
 回傳剛錄好聲音檔的路徑。
 

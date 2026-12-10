@@ -14,7 +14,7 @@ AllowCookies
 
 設定是否可儲存網頁回應的 cookies，並用於後續的網路要求。只有 Android 2.3 版以後才支援 cookie。.
 
-HtmlTextDecode(text htmlText)
+HtmlTextDecode(text `htmlText`)
 
 對指定 HTML 文字進行解碼。像&amp;amp;、&amp;lt;、&amp;gt;、&amp;apos; 以及 &amp;quot; 這樣的 HTML字元會被解析為 &amp;, &lt;, &gt;, ', 與 "。像 &amp;#xhhhh 與 &amp;#nnnn 會被解析為對應的字元。
 
@@ -22,7 +22,7 @@ HtmlTextDecode(text htmlText)
 
 ![](/images/9f540a4080ec3ea7.png)
 
-JsonTextDecode(text jsonText)
+JsonTextDecode(text `jsonText`)
 
 解碼指定的 JSON 物件以產生對應的 AppInventor 值。一個 JSON 清單 [x, y, z] 會被解碼為 (x y z) 這樣的清單。
 
@@ -68,7 +68,7 @@ SaveResponse
 
 Url
 
-網路要求的 URL 路徑。
+網路要求的 `URL` 路徑。
 
 PostTextWithEncoding(text text, text encoding)
 
@@ -80,7 +80,7 @@ ResponseFileName 屬性可用來指定該檔案檔名。如果 SaveResponse 屬�
 
 事件
 
-GotFile(text url, number responseCode, text responseType, text fileName)
+GotFile(text url, number `responseCode`, text `responseType`, text `fileName`)
 
 執行完一次網路取得檔案之後，呼叫本事件。
 
@@ -94,7 +94,7 @@ PutFile(text path)
 
 ResponseFileName 屬性可用來指定該檔案檔名。如果 SaveResponse 屬性為 false，就會呼叫 GotText 事件。
 
-GotText(text url, number responseCode, text responseType, text responseContent)
+GotText(text url, number `responseCode`, text `responseType`, text `responseContent`)
 
 執行完一次網路取得文字檔案之後，呼叫本事件。
 
@@ -126,7 +126,7 @@ ResponseFileName 屬性可用來指定該檔案檔名。如果 SaveResponse 屬�
 
 ClearCookies()
 
-清除本 Web 元件的所有 cookies。
+清除本 `Web` 元件的所有 cookies。
 
 ![](/images/0b67a4cddf8f0961.png)
 
@@ -140,7 +140,7 @@ ResponseFileName 屬性可用來指定該檔案檔名。如果 SaveResponse 屬�
 
 text UriEncode(text text)
 
-將指定文字進行編碼，讓它可用在 URL之中。
+將指定文字進行編碼，讓它可用在 `URL`之中。
 
 ![](/images/48440f7f02ea458b.png)
 

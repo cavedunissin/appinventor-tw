@@ -4,7 +4,7 @@ title: "App Inventor 2 指令中文化 TextToSpeech 語音文字"
 
 # App Inventor 2 指令中文化 TextToSpeech 語音文字
 
-TextToSpeech語音文字
+`TextToSpeech`語音文字
 
 使您的裝置能念出文字資料。要使這項元件得以運作，您的裝置必須要裝有 Eyes-Free 
 
@@ -18,7 +18,7 @@ Project 建置的 TTS Extended Service app，在 https://code.google.com/p/eyes-
 
 Country 
 
-TextToSpeech.Country : 語音輸出的國家代碼。
+`TextToSpeech.Country` : 語音輸出的國家代碼。
 
 deu (German) 德語
 
@@ -112,19 +112,19 @@ o ZWE
 
 Language 
 
-TextToSpeech.Language : 語音輸出的語言代碼。
+`TextToSpeech.Language` : 語音輸出的語言代碼。
 
 ![](/images/4b63384dfc80e678.png)
 
 Result 
 
-TextToSpeech.Result : 詳細資訊 。
+`TextToSpeech.Result` : 詳細資訊 。
 
 ![](/images/2707757108ba9a90.png)
 
 Pitch
 
-TextToSpeech.Pitch : 音調。
+`TextToSpeech.Pitch` : 音調。
 
 設定TTS的音調高低，數字介於0~2，值越低音調越低，反之則越高
 
@@ -134,7 +134,7 @@ TextToSpeech.Pitch : 音調。
 
 Speak(Text message) 
 
-TextToSpeech.Speak : 發送指定文字資料。
+`TextToSpeech.Speak` : 發送指定文字資料。
 
 ![](/images/03a91323138f96ea.png)
 
@@ -142,13 +142,13 @@ TextToSpeech.Speak : 發送指定文字資料。
 
 AfterSpeaking(Text result) 
 
-TextToSpeech.AfterSpeaking : 文字資料發送後的信號，該參數是依文字資料的結果產生的。
+`TextToSpeech.AfterSpeaking` : 文字資料發送後的信號，該參數是依文字資料的結果產生的。
 
 ![](/images/ad40f9cbf9cc0837.png)
 
 BeforeSpeaking()
 
-TextToSpeech.BeforeSpeaking : 在文字資料發出前發出的信號。
+`TextToSpeech.BeforeSpeaking` : 在文字資料發出前發出的信號。
 
 ![](/images/dde7b158eb673c0b.png)
 

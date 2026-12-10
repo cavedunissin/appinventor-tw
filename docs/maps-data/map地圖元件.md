@@ -114,9 +114,9 @@ HeightPercent
 
 ![](/images/a34eea561de485f9.png)
 
-LoadError(text url, number responseCode, text errorMessage)
+LoadError(text url, number `responseCode`, text `errorMessage`)
 
-當在一個給予的url處理一份功能收集文件（feature collection document）產生了錯誤，此項事件就會執行。「responseCode」參數將包含一份HTTP狀態碼，而「errorMessage」參數將包含一份詳細的錯誤訊息。
+當在一個給予的url處理一份功能收集文件（feature collection document）產生了錯誤，此項事件就會執行。「`responseCode`」參數將包含一份HTTP狀態碼，而「`errorMessage`」參數將包含一份詳細的錯誤訊息。
 
 Latitude
 
@@ -130,7 +130,7 @@ LongPressAtPoint(number latitude, number longitude)
 
 當使用者在地圖上長按壓某一個點，此項事件就會執行。緯度和經度指出長按壓位置在地圖上的座標。注意，若「EnablePan」屬性為真，那麼此項事件就不會產生，而是產生一項平移事件。
 
-LocationSensor
+`LocationSensor`
 
 使用提供的位置感測器以感測使用者位置資料，而非內建的位置提供器。
 
@@ -192,21 +192,15 @@ FeatureFromDescription(list description)
 
 根據所提供的描述，回覆一個新的元件。如果在屬性中有一項錯誤，例如，錯誤格式的資料，那麼這個方法將會回覆描述這項錯誤的文字。使用「is-text?」程式塊，來測試是否你獲得一個錯誤。請使用下列首個字母由小寫轉成大寫的資料映對，將地圖功能屬性轉換為App Inventor的屬性。
 
-- 
-
-  - 
-
-    - 
-
-      - description → Description
-      - draggable → Draggable
-      - infobox → EnableInfobox
-      - fill → FillColor
-      - image → ImageAsset
-      - stroke → StrokeColor
-      - stroke-width → StrokeWidth
-      - title → Title
-      - visible → Visible
+- description → Description
+- draggable → Draggable
+- infobox → EnableInfobox
+- fill → FillColor
+- image → ImageAsset
+- stroke → StrokeColor
+- stroke-width → StrokeWidth
+- title → Title
+- visible → Visible
 
 ShowZoom
 
@@ -228,7 +222,7 @@ UserLongitude
 
 LoadFromURL(text url)
 
-當從一個URL(包括檔案的URL)加載一項功能的集合，就會呼叫此項方法。如果此項事件成功執行，那麼「功能描述」將以串列的形式，傳遞給「GotFeatures」事件。如果此項事件執行失敗，「LoadError」事件將被執行。在這個時刻，GeoJSON將會是唯一被支援的格式。
+當從一個`URL`(包括檔案的URL)加載一項功能的集合，就會呼叫此項方法。如果此項事件成功執行，那麼「功能描述」將以串列的形式，傳遞給「GotFeatures」事件。如果此項事件執行失敗，「LoadError」事件將被執行。在這個時刻，GeoJSON將會是唯一被支援的格式。
 
 ![](/images/337825cf2e9f808d.png)
 

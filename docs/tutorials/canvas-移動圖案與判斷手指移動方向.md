@@ -6,15 +6,15 @@ title: "Canvas 移動圖案與判斷手指移動方向"
 
 [請先閱讀本篇來理解 Canvas的 Flung(揮過) 事件。](/tutorials/canvas的flung揮過事件)
 
-使用 Canvas的 Flung事件來判斷手指移動的方向。當手指頭移動時，鋼鐵人icon (ImageSprite) 會跟著移動，並會跟著軌跡畫線。
+使用 `Canvas`的 `Flung`事件來判斷手指移動的方向。當手指頭移動時，鋼鐵人icon (`ImageSprite`) 會跟著移動，並會跟著軌跡畫線。
 
-使用Flung事件中的X方向速度 (xvel) 與 Y方向速度 (yvel) 來判斷手指頭移動方向，並顯示 Up, Down, Right, Left 等資訊。
+使用`Flung`事件中的`X`方向速度 (xvel) 與 Y方向速度 (yvel) 來判斷手指頭移動方向，並顯示 Up, Down, Right, Left 等資訊。
 
 ![](/images/43fdbf4c748fd9b0.png)
 
 ![](/images/a32e252fa48bc339.png)
 
-在Dragged事件中來畫線 ( DrawLine指令) 並移動 ImageSprite元件 (MoveTo指令).
+在`Dragged`事件中來畫線 ( DrawLine指令) 並移動 `ImageSprite`元件 (MoveTo指令).
 
 ![](/images/f70494eac413da27.png)
 
@@ -22,7 +22,7 @@ title: "Canvas 移動圖案與判斷手指移動方向"
 
 接續判斷 xvel 如果大於0，代表手指頭由左往右移動，此時判斷為向右移動，顯示[Right]字樣。
 
-使用 Notifier 在手指頭往上移動時，跳出一個視窗來顯示資訊 (ShowMessageDialog) 。
+使用 `Notifier` 在手指頭往上移動時，跳出一個視窗來顯示資訊 (ShowMessageDialog) 。
 
 ![](/images/b0c1dde7295844af.png)
 

@@ -26,19 +26,19 @@ make color 指令接受的參數格式為一個 3或4個元素的數字清單。
 
 split color 拆開顏色
 
-本指令功能與 make color 相反。它會將顏色（顏色方塊、包含顏色的變數或某個元件的顏色屬性）拆開，並回傳一個包含該顏色 RGB 值的清單。
+本指令功能與 `make` color 相反。它會將顏色（顏色方塊、包含顏色的變數或某個元件的顏色屬性）拆開，並回傳一個包含該顏色 RGB 值的清單。
 
 簡易範例
 
 這是一個簡單的範例說明 App Inventor 的顏色運作模式，程式碼在本頁下方。請參考[ App Inventor 官方提供的色碼表](https://appinventor.mit.edu/explore/app-inventor-color-chart.html)，您會發現所有的顏色都是一個負整數。運算公式是這樣的：
 
-color = R + opacity * 256
+`color = R` + opacity * 256
 
-color = G + color * 256
+`color = G` + color * 256
 
-color = B + color * 256
+`color = B` + color * 256
 
-color = color - top (16^8)
+`color = color` - `top` (16^8)
 
 因此如果我們的 RGB透明度設為 (160, 32, 240 , 255)時，計算結果就是 -6283024，是漂亮的正紫色喲！執行結果在右邊。
 
@@ -48,7 +48,7 @@ color = color - top (16^8)
 
 ![](/images/6104a64037d48fba.png)
 
-如果覺得很麻煩的話，也可以直接使用 make color 指令直接指定 RGB 與透明度四個參數就可以了，效果是一樣的。
+如果覺得很麻煩的話，也可以直接使用 `make` color 指令直接指定 RGB 與透明度四個參數就可以了，效果是一樣的。
 
 ![](/images/d15a8a41e330ffef.png)
 

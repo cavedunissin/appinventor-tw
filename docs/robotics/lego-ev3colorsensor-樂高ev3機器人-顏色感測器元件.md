@@ -28,9 +28,9 @@ BottomOfRange
 
 ![](/images/c40522323ee05a03.png)
 
-BluetoothClient
+`BluetoothClient`
 
-設定本元件所連結的BluetoothClient元件，也就是EV3主機
+設定本元件所連結的`BluetoothClient`元件，也就是EV3主機
 
 事件
 

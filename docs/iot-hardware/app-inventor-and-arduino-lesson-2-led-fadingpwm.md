@@ -8,7 +8,7 @@ Continuing from last [[App Inventor and Arduino: Lesson 1: LED Blink]](/iot-hard
 
 Below are all lessons of how to interact with your Arduino with App Inventor, just try it~
 
-SOURCE CODE PLEASE CLICK ME filename: SlideControlLED.aia
+SOURCE CODE PLEASE CLICK ME filename: `SlideControlLED.aia`
 
 <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/_GhtpDEe5lY" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
@@ -40,15 +40,15 @@ And for LED, please connect a LED to Arduino digital pin #9 or other pins suppor
 
 App Inventor Designer:
 
-Quite easy interface with one of one ListPicker and two Button components. And one Bluetooth client components for Bluetooth communication. Please check the description below:
+Quite easy interface with one of one `ListPicker` and two `Button` components. And one Bluetooth client components for Bluetooth communication. Please check the description below:
 
 1. BTList (LIstPicker): To show all the paired devices. The app will connect to the device that user selected.
 
-2. Slider1 (Slider): Analog control component, which will determine the brightness of LED. 
+2. `Slider1` (`Slider`): Analog control component, which will determine the brightness of LED. 
 
-3. Clock1 (Clock): Send our Bluetooth message regularly according to slider component's thumb position, which is disabled when you first start the app. 
+3. `Clock1` (`Clock`): Send our Bluetooth message regularly according to slider component's thumb position, which is disabled when you first start the app. 
 
-4. Disconnect (Button): Disconnect from Arduino.
+4. Disconnect (`Button`): Disconnect from Arduino.
 
 How to play:
 
@@ -62,13 +62,13 @@ Please click the name of your module, it should take 1~2 seconds to connect and 
 
 App Inventor Blocks:
 
-STEP1: Within Screen1.Initialize event, we set that only BTList is enabled, all other components are disabled. It enforce the user must to select the device they want to use, otherwise sending out Bluetooth message without connecting will cause error on your screen (annoying...).
+STEP1: Within `Screen1.Initialize` event, we set that only BTList is enabled, all other components are disabled. It enforce the user must to select the device they want to use, otherwise sending out Bluetooth message without connecting will cause error on your screen (annoying...).
 
-STEP2: In the ListPicker1.BeforePicking event, we set the BTList.Elements toBluetoothClient1.AddressAndNames, therefore we can put paired devices pist into this ListPicker.  
+STEP2: In the `ListPicker1.BeforePicking` event, we set the `BTList.Elements` `toBluetoothClient1.AddressAndNames`, therefore we can put paired devices pist into this `ListPicker`.  
 
 STEP3: In the ListPicker1.AfterPicking event, we first use an if statement to check whether the connection is established (BluetoothClient1.Connect -&gt; BTList.Selection). If yes, then flip other components to be enabled, BTList to be disabled.
 
-STEP4: In Clock.Timer event, we are sending out the current thumb position of the Slider, by using BluetoothClient.SendText command very 0.01 second(10 ms) .
+STEP4: In `Clock.Timer` event, we are sending out the current thumb position of the Slider, by using `BluetoothClient.SendText` command very 0.01 second(10 ms) .
 
 At the last, press the Disconnect button will disconnect the connection of your phone and bluetooth module and flip all visible components to their initial settings.  
 

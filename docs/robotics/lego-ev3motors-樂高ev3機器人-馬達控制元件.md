@@ -22,7 +22,7 @@ RotateSyncDuration
 
 註：馬達應該只會受到影響而變慢，應該不會變快啦...
 
-turnRatio參數代表馬達的轉彎百分比(或稱舵向)，數值範圍為 -100~100之間的整數。0代表直走，-100代表原地左轉，100代表原地右轉。請注意正負號所代表的轉彎方向與您機體組裝方式有關。
+`turnRatio`參數代表馬達的轉彎百分比(或稱舵向)，數值範圍為 -100~100之間的整數。0代表直走，-100代表原地左轉，100代表原地右轉。請注意正負號所代表的轉彎方向與您機體組裝方式有關。
 
 ![](/images/9f746f6618ddc076.png)
 
@@ -46,7 +46,7 @@ RotateSyncTachoCounts
 
 請注意樂高對於 power 100 的定義為每秒轉動 900度，
 
-getTachoCount
+`getTachoCount`
 
 讀取編碼器讀數，單位為度 (degree)
 
@@ -60,7 +60,7 @@ RotateSyncIndefinitely
 
 Stop
 
-馬達停止轉動，並可由 useBrake 參數設定是否使用剎車(施加反向電流讓馬達立刻停下)，true為啟動，false為關閉
+馬達停止轉動，並可由 `useBrake` 參數設定是否使用剎車(施加反向電流讓馬達立刻停下)，true為啟動，false為關閉
 
 ResetTachocount
 
@@ -82,9 +82,9 @@ RotateInDistance
 
 ![](/images/45c1609e50d77801.png)
 
-BluetoothClient
+`BluetoothClient`
 
-設定本元件所連結的BluetoothClient元件，也就是EV3主機。
+設定本元件所連結的`BluetoothClient`元件，也就是EV3主機。
 
 RotateInDuration
 
@@ -102,7 +102,7 @@ EnableSpeedRegulatioin
 
 RotateInTachoCounts
 
-讓馬達轉動指定編碼器值，(單位:度)。例如在 tachoCounts 欄位指定 3000 就會讓馬達轉動 3000度，也就是8圈多。
+讓馬達轉動指定編碼器值，(單位:度)。例如在 `tachoCounts` 欄位指定 3000 就會讓馬達轉動 3000度，也就是8圈多。
 
 ReverseDirection
 

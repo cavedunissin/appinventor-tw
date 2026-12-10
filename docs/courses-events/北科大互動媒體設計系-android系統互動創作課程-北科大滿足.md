@@ -16,9 +16,9 @@ title: "北科●大滿足"
 
 簡介:
 
-本專題使用到的AppInventor元件有Button、ListPicker與Canvas，利用Button來進入資訊頁，
+本專題使用到的AppInventor元件有`Button`、`ListPicker`與`Canvas`，利用Button來進入資訊頁，
 
-並結合ListPicker更換Canvas的圖片資訊。
+並結合`ListPicker`更換`Canvas`的圖片資訊。
 
 ![](/images/1f88dd9ceb5c4b1f.jpg)
 

@@ -6,7 +6,7 @@ title: "lesson5"
 
 本日主題
 
-Clock: 使用Clock元件來繪製類比式時鐘
+`Clock`: 使用`Clock`元件來繪製類比式時鐘
 
 Curve: 點選清單後繪製圓形與拋物線. 可自由指定參數來得到不同的效果.
 
@@ -14,11 +14,11 @@ LissajousCurves: [https://en.wikipedia.org/wiki/Lissajous_curve](https://en.wiki
 
 回家作業: 
 
-1. Clock: 增加鬧鐘功能, 時間寫在程式裡
+1. `Clock`: 增加鬧鐘功能, 時間寫在程式裡
 
-2. Clock: 增加鬧鐘功能, 時間可由textbox or listpicker來選
+2. `Clock`: 增加鬧鐘功能, 時間可由textbox or listpicker來選
 
-3. Clock: 增加鬧鐘功能, 每小時換一次圖([圖檔範例請按我](https://dl.dropbox.com/u/11288673/pics.rar)).
+3. `Clock`: 增加鬧鐘功能, 每小時換一次圖([圖檔範例請按我](https://dl.dropbox.com/u/11288673/pics.rar)).
 
 4. Curve: 請新增一種幾何圖形.
 

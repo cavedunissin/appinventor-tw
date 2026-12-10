@@ -6,9 +6,7 @@ title: "羅盤程式"
 
 張貼日期：Nov 06, 2011 6:37:33 AM
 
-- 
-
-  - 用 OrientationSesor 寫的羅盤程式，不知道對不對。
+- 用 OrientationSesor 寫的羅盤程式，不知道對不對。
 
 ![](/images/3bca0a33babedbe8.gif)
 

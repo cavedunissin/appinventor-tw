@@ -4,7 +4,7 @@ title: "Canvas運用之兩點觸控畫方形"
 
 # Canvas運用之兩點觸控畫方形
 
-說明:點擊Canvas 兩處，自動畫出一個長方形
+說明:點擊`Canvas` 兩處，自動畫出一個長方形
 
 ![](/images/e7e099fba50ef51d.png)
 
@@ -16,7 +16,7 @@ title: "Canvas運用之兩點觸控畫方形"
 
 以下列舉一程式寫法:
 
-1. 使用Canvas的功能，計算移動量，作為判斷是否發生拖曳事件 
+1. 使用`Canvas`的功能，計算移動量，作為判斷是否發生拖曳事件 
 
 2. 將螢幕清空 
 
@@ -40,19 +40,19 @@ title: "Canvas運用之兩點觸控畫方形"
 
 ![](/images/9b9e48c530e6a9dd.png)
 
-圓形寫法:(r=sqrt(|x1-x|2+|y1-y|2)；兩個變數設定皆須歸零重新作判斷
+圓形寫法:(`r=sqrt`(|x1-x|2+|y1-y|2)；兩個變數設定皆須歸零重新作判斷
 
 ![](/images/6ded95957c4d5560.png)
 
 延伸功能: 存取與顯示及橡皮擦
 
-利用Canvas.SaveAs寫下資料夾與檔名存下，並把路徑記下即可顯示
+利用`Canvas.SaveAs`寫下資料夾與檔名存下，並把路徑記下即可顯示
 
 ![](/images/4d76175ab035b043.png)
 
 ![](/images/94b57fe134c5148e.png)
 
-用Canvas.Dragged作橡皮擦拖曳的動作，並將設定與畫布同顏色即可作擦布的動作。
+用`Canvas.Dragged`作橡皮擦拖曳的動作，並將設定與畫布同顏色即可作擦布的動作。
 
 與Goolge map作結合
 
@@ -64,7 +64,7 @@ title: "Canvas運用之兩點觸控畫方形"
 
 ![](/images/b94a4f1f0d0de76e.png)
 
-使用LocationSensor定位，並用WebViewer連到Goolge Map的網頁；右邊為用RGB設定畫筆顏色
+使用`LocationSensor`定位，並用`WebViewer`連到Goolge Map的網頁；右邊為用RGB設定畫筆顏色
 
 ![](/images/321b99f6698989c6.png)
 

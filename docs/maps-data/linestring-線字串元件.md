@@ -80,9 +80,9 @@ PointsFromString 點字串
 
 #### Methods 方法
 
-DistanceToFeature(component mapFeature, boolean centroids) 到功能的距離（地圖功能（元件）,重心（布林值） ）
+DistanceToFeature(component `mapFeature`, boolean centroids) 到功能的距離（地圖功能（元件）,重心（布林值） ）
 
-計算線字串與被指定的地圖功能（mapFeature）之間的距離。若多個重心（centroids）為真，計算出來的結果會是兩項功能的重心之間的距離。否則，會根據兩項功能最接近的點進行計算。此外，當重心為否，這個方法會回傳0，如果線字串與地圖功能相交或包含。如果一項錯誤產生，此項方法將會回傳-1。
+計算線字串與被指定的地圖功能（`mapFeature`）之間的距離。若多個重心（centroids）為真，計算出來的結果會是兩項功能的重心之間的距離。否則，會根據兩項功能最接近的點進行計算。此外，當重心為否，這個方法會回傳0，如果線字串與地圖功能相交或包含。如果一項錯誤產生，此項方法將會回傳-1。
 
 StrokeColor 畫線顏色
 

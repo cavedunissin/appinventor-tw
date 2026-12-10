@@ -4,23 +4,23 @@ title: "BMI計算程式 - 畫面切換功能"
 
 # BMI計算程式 - 畫面切換功能
 
-App Inventor 可以切換畫面(Screen)，並可在畫面之間傳值。我們使用常見的 BMI 程式來說明。程式碼在本頁面最下方。
+App Inventor 可以切換畫面(`Screen`)，並可在畫面之間傳值。我們使用常見的 BMI 程式來說明。程式碼在本頁面最下方。
 
-首先點選[Add Screen] 來新增螢幕，新增Screen 時可以自行設定Screen 的名稱，但是最初的 Screen1 則無法重新命名。
+首先點選[Add Screen] 來新增螢幕，新增`Screen` 時可以自行設定`Screen` 的名稱，但是最初的 `Screen1` 則無法重新命名。
 
 ![](/images/51a8da6582c37d7f.png)
 
-我們在Screen1 放置了兩個 TextBox 來輸入身高與體重，按下按鈕之後會關閉Screen1 並切換到Screen2。重點在於如何將Screen1 的計算結果傳到Screen2 來顯示。
+我們在`Screen1` 放置了兩個 `TextBox` 來輸入身高與體重，按下按鈕之後會關閉`Screen1` 並切換到`Screen2`。重點在於如何將`Screen1` 的計算結果傳到`Screen2` 來顯示。
 
 ![](/images/f52fd9585940a6ba.png)
 
 ![](/images/3201fd0ca1a93666.png)
 
-[Screen1]  按鈕之後，先檢查 TextBoxHeight 與 TextBoxWeight 的內容是否為數字，皆為數字的話則呼叫 open another screen with start value 指令，將BMI 的計算結果 ( 體重 / (身高^2) ) 送出至Screen2。在這裡我們輸入身高的單位為公分，因此要除以100 轉成公尺。
+[`Screen1`]  按鈕之後，先檢查 TextBoxHeight 與 TextBoxWeight 的內容是否為數字，皆為數字的話則呼叫 open another screen with start value 指令，將BMI 的計算結果 ( 體重 / (身高^2) ) 送出至`Screen2`。在這裡我們輸入身高的單位為公分，因此要除以100 轉成公尺。
 
 ![](/images/3d315ca8b2ec5a1e.png)
 
-Screen2 開啟之後，可以使用 get start value 指令來接收從 Screen1 傳過來的值，再將所收到的值在LabelResult 上顯示出來。
+`Screen2` 開啟之後，可以使用 get start value 指令來接收從 `Screen1` 傳過來的值，再將所收到的值在LabelResult 上顯示出來。
 
 ![](/images/96a42eeed1222361.png)
 

@@ -6,11 +6,11 @@ title: "Fusion_Tables 統計地圖"
 
 功能說明
 
-運用[ Google Fusion Tables](https://support.google.com/fusiontables/answer/2571232) 來儲存資料(Date、Note)，並使用WebViewer 元件來顯示 Google Fusion Tables。Google Fusion Tables 讓您能以更簡易的方式建立各類 GIS 統計地圖。
+運用[ Google Fusion Tables](https://support.google.com/fusiontables/answer/2571232) 來儲存資料(Date、Note)，並使用`WebViewer` 元件來顯示 Google Fusion Tables。Google Fusion Tables 讓您能以更簡易的方式建立各類 GIS 統計地圖。
 
 畫面製作說明
 
-Label（標籤）、WebViewer、FusiontablesControl、TextBox（文字輸入塊）、Button（按鈕）
+`Label`（標籤）、`WebViewer`、`FusiontablesControl`、`TextBox`（文字輸入塊）、`Button`（按鈕）
 
 ![](/images/d572592ace746c6d.jpg)
 
@@ -18,11 +18,11 @@ Label（標籤）、WebViewer、FusiontablesControl、TextBox（文字輸入塊�
 
 Step1 宣告變數。
 
-TABLE_URL：Fusion Tables的公開網址
+`TABLE_URL`：Fusion Tables的公開網址
 
-TABLE_ID：Fusion Tables的ID
+`TABLE_ID`：Fusion Tables的ID
 
-API_KEY：Fusion Tables的API密鑰
+`API_KEY`：Fusion Tables的API密鑰
 
 ![](/images/6234c5fdba0ef927.jpg)
 
@@ -52,7 +52,7 @@ API_KEY：Fusion Tables的API密鑰
 
 ![](/images/f360b55a16ada2bb.jpg)
 
-[1p4...Pf4] 此為Fusion Tables的ID
+[1p4...`Pf4`] 此為Fusion Tables的ID
 
 取得Fusion Tables的API密鑰
 
@@ -64,7 +64,7 @@ API_KEY：Fusion Tables的API密鑰
 
 ![](/images/ab2d3f603955ed07.jpg)
 
-Step2：程式初始化時，設定Fusiontables的ApiKey，並設定WebViewer一開始要開啟的網頁 URL。
+Step2：程式初始化時，設定Fusiontables的ApiKey，並設定`WebViewer`一開始要開啟的網頁 `URL`。
 
 ![](/images/e2aba51a6fbe75c3.jpg)
 
@@ -74,7 +74,7 @@ Step3：呼叫 procedure副程式，將值傳送給Fusion Tables 伺服器。
 
 ![](/images/28fd62a36fd99d13.jpg)
 
-Step4：取得Fusion Tables 伺服器回傳的訊息並顯示在 WebViewer中。
+Step4：取得Fusion Tables 伺服器回傳的訊息並顯示在 `WebViewer`中。
 
 ![](/images/ecb3a38a43f6a345.jpg)
 

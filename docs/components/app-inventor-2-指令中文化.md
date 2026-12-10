@@ -138,7 +138,7 @@ Storage
 
 [TinyWebDB 網路微型資料庫](/components/app-inventor-2-指令中文化-tinywebdb-網路微型資料庫)
 
-FirebaseDB 網路資料庫
+`FirebaseDB` 網路資料庫
 
 Connectivity  
 
@@ -230,6 +230,6 @@ LEGO MINDSTORMS NXT
 
 Experimental
 
-CloudDB
+`CloudDB`
 
-  FirebaseDB
+  `FirebaseDB`

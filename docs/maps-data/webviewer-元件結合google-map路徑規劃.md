@@ -6,7 +6,7 @@ title: "WebViewer 元件結合Google Map路徑規劃"
 
 ![](/images/e029a3d04b5f31f0.jpg)
 
-來來來，今天的WebViewer 元件結合Google Map教學內容是路徑規劃，輸入起點座標與終點座標之後，送出給GoogleMap取得路徑規劃，並呈現在App Inventor的WebViewer元件上。
+來來來，今天的`WebViewer` 元件結合Google Map教學內容是路徑規劃，輸入起點座標與終點座標之後，送出給GoogleMap取得路徑規劃，並呈現在App Inventor的`WebViewer`元件上。
 
 整個程式就這麼簡單！點選下列連結來從台北101 走到 中正紀念堂吧。
 
@@ -18,7 +18,7 @@ saddr ： 起點座標
 
 daddr：終點座標
 
-以上兩個參數我們使用TextBox1與TextBox2的內容來取代就可以了。在點擊「前往」按鈕之後，使用WebViewer 元件的 GoToUrl 指令來載入這個超連結。
+以上兩個參數我們使用`TextBox1`與`TextBox2`的內容來取代就可以了。在點擊「前往」按鈕之後，使用`WebViewer` 元件的 GoToUrl 指令來載入這個超連結。
 
 ![](/images/863b4331d3c492f2.jpg)
 

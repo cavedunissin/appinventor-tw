@@ -18,11 +18,11 @@ Designer頁面相當簡單，按下Scan按鈕會開啟條碼掃瞄程式，掃�
 
 ![](/images/d8215fd6ed12635e.png)
 
-在BarcodeScanner.AfterScan事件中，我們將掃描結果以逗號來切開，也就是一個內容為[B,50,10,C,50,10]的清單，編號由1到6。
+在`BarcodeScanner.AfterScan`事件中，我們將掃描結果以逗號來切開，也就是一個內容為[B,50,10,C,50,10]的清單，編號由1到6。
 
 ![](/images/d7a9428c602914b4.png)
 
-按下Go按鈕之後，會呼要NxtDriveForward指令，將先前拆出來的清單內容第1、2、3項指定為sensorPort(A)、power(50)、distance(10)。
+按下Go按鈕之後，會呼要NxtDriveForward指令，將先前拆出來的清單內容第1、2、3項指定為`sensorPort`(A)、power(50)、distance(10)。
 
 ![](/images/0da1897dc62fd264.png)
 
