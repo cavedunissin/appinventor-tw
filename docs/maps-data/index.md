@@ -12,7 +12,6 @@ Map/GPS、Google API、`TinyDB`/`CloudDB` 與台灣開放資料應用（共 48 �
 - [Circle元件 / Map](/maps-data/circle元件-map)
 - [CloudDB](/maps-data/clouddb)
 - [CloudDB](/maps-data/clouddb_1)
-- [custom_tinyWebDB](/maps-data/custom_tinywebdb)
 - [Gogoro 電動機車充電站查詢](/maps-data/gogoro-電動機車充電站查詢)
 - [Google Chart API 雲端圖表工具-動態更新](/maps-data/google-chart-api-dynamic-update)
 - [Google Chart 隨機產生折線圖](/maps-data/google-chart-隨機產生折線圖)
